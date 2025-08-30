@@ -40,7 +40,7 @@ Download the project archive via this Google Drive link : [https://drive.google.
 Then, extract it.
 
 <div align="center">
-<img src="./doc/archiveContent.png"></br>
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/doc/archiveContent.png"></br>
 Archive content
 </div>
 
