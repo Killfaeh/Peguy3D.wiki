@@ -1,5 +1,3 @@
-# Basic use
-
 Here is how looks the interface.</br>
 
 <div align="center">
