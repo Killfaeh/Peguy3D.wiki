@@ -1,5 +1,3 @@
-# Installation
-
 ## Install Node.js
 
 You need to install Node.js to run Péguy 3D.
