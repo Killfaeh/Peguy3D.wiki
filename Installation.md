@@ -41,7 +41,8 @@ Then, extract it.
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/doc/archiveContent.png"></br>
-</br>
+</div>
+<div align="center">
 Archive content
 </div>
 
