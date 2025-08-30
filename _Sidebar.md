@@ -26,4 +26,4 @@ Transformations
 
 Materials
 
-Vectorial assets
+[Vectorial assets](https://github.com/Killfaeh/Peguy3D/wiki/Vectorial-assets)
