@@ -28,4 +28,6 @@ Materials
 
 [Vectorial assets](https://github.com/Killfaeh/Peguy3D/wiki/Vectorial-assets)
 
-Plugins
+### Plugins
+
+Create plugins
