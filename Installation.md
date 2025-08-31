@@ -38,7 +38,7 @@ Download the project archive via this Google Drive link : [https://drive.google.
 Then, extract it.
 
 <div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/doc/archiveContent.png"></br>
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/Start/Installation/00-installation.png"></br>
 </div>
 <div align="center">
 Archive content
