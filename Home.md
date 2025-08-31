@@ -16,7 +16,7 @@ Document
 
 3D elements
 
-Path
+Paths and curves
 
 Points
 
