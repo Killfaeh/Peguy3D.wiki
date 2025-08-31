@@ -2,6 +2,22 @@
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/icone-travaux.png?raw=true">
 </div>
 
+## Table of Contents
+
+1. [Sphere](#sphere)
+2. [Ellipsoid](#ellipsoid)
+3. [Cube](#cube)
+4. [Cuboid](#cuboid)
+5. [Cylinder](#cylinder)
+6. [Cone](#cone)
+7. [Pipe](#pipe)
+8. [Pyramid](#pyramid)
+9. [Pyramid from polygon](#pyramid-from-polygon)
+10. [Prism revolution](#prism-revolution)
+11. [Extrude curve](#extrude-curve)
+12. [Revolution](#revolution)
+13. [Pipe from curve](#pipe-from-curve)
+
 ## Sphere
 
 <div align="center">
