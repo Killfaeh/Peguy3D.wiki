@@ -22,7 +22,7 @@
 
 [Points](https://github.com/Killfaeh/Peguy3D/wiki/Points)
 
-Groups and instances
+[Groups and instances](https://github.com/Killfaeh/Peguy3D/wiki/Groups-and-instances)
 
 [Transformations](https://github.com/Killfaeh/Peguy3D/wiki/Transformations)
 
