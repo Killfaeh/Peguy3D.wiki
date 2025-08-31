@@ -14,7 +14,7 @@ Export
 
 Document
 
-2D elements
+[2D elements](https://github.com/Killfaeh/Peguy3D/wiki/2D-elements)
 
 3D elements
 
