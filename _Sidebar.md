@@ -32,4 +32,4 @@
 
 ### Plugins
 
-Create plugins
+[Create plugins](https://github.com/Killfaeh/Peguy3D/wiki/Create-plugins)
