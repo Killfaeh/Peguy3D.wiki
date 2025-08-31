@@ -16,7 +16,7 @@
 
 [3D elements](https://github.com/Killfaeh/Peguy3D/wiki/3D-elements)
 
-Paths and curves
+[Paths and curves](https://github.com/Killfaeh/Peguy3D/wiki/Paths-and-curves)
 
 Points
 
