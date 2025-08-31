@@ -15,9 +15,22 @@
 
 ## Circle
 
+```javascript
+var circle = new Circle(1.0);
+
+Doc.add(circle);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/circle-01.png?raw=true">
 </div>
+
+```javascript
+var circle = new Circle(1.0);
+circle.angle(200.0);
+
+Doc.add(circle);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/circle-02.png?raw=true">
@@ -25,9 +38,22 @@
 
 ## Ellipse
 
+```javascript
+var ellipse = new Ellipse(2.0, 1.0);
+
+Doc.add(ellipse);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/ellipse-01.png?raw=true">
 </div>
+
+```javascript
+var ellipse = new Ellipse(2.0, 1.0);
+ellipse.angle(200.0);
+
+Doc.add(ellipse);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/ellipse-02.png?raw=true">
@@ -35,9 +61,22 @@
 
 ## Ring
 
+```javascript
+var ring = new Ring(0.5, 1.0);
+
+Doc.add(ring);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/ring-01.png?raw=true">
 </div>
+
+```javascript
+var ring = new Ring(0.5, 1.0);
+ring.angl(200.0);
+
+Doc.add(ring);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/ring-02.png?raw=true">
