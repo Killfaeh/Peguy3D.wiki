@@ -20,7 +20,7 @@
 
 [Paths and curves](https://github.com/Killfaeh/Peguy3D/wiki/Paths-and-curves)
 
-Points
+[Points](https://github.com/Killfaeh/Peguy3D/wiki/Points)
 
 Groups and instances
 
