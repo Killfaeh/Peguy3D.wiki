@@ -14,14 +14,70 @@
 
 ## Ellipse
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/ellipse-01.png?raw=true">
+</div>
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/ellipse-02.png?raw=true">
+</div>
+
 ## Ring
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/ring-01.png?raw=true">
+</div>
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/ring-02.png?raw=true">
+</div>
 
 ## Square
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/square-01.png?raw=true">
+</div>
+
 ## Rectangle
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/rect-01.png?raw=true">
+</div>
 
 ## Polygon
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/polygon-01.png?raw=true">
+</div>
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/polygon-02.png?raw=true">
+</div>
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/polygon-03.png?raw=true">
+</div>
+
 ## Regular polygon
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/regularPolygon.png?raw=true">
+</div>
+
 ## Ribbon from curve
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/ribbonFromCurve-01.png?raw=true">
+</div>
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/ribbonFromCurve-02.png?raw=true">
+</div>
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/ribbonFromCurve-03.png?raw=true">
+</div>
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/ribbonFromCurve-04.png?raw=true">
+</div>
