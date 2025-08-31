@@ -73,7 +73,7 @@ Doc.add(ring);
 
 ```javascript
 var ring = new Ring(0.5, 1.0);
-ring.angl(200.0);
+ring.angle(200.0);
 
 Doc.add(ring);
 ```
@@ -84,11 +84,23 @@ Doc.add(ring);
 
 ## Square
 
+```javascript
+var square = new Square(1.0);
+
+Doc.add(square);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/square-01.png?raw=true">
 </div>
 
 ## Rectangle
+
+```javascript
+var rect = new Rect(1.0, 0.5);
+
+Doc.add(rect);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/rect-01.png?raw=true">
@@ -96,13 +108,37 @@ Doc.add(ring);
 
 ## Polygon
 
+```javascript
+var points = [[-0.75, -0.75], [0.75, -0.75], [0.0, 0.75]];
+
+var polygon = new Polygon(points, 'z');
+
+Doc.add(polygon);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/polygon-01.png?raw=true">
 </div>
 
+```javascript
+var points = [[-0.75, -0.75], [0.75, -0.75], [0.0, 0.75]];
+
+var polygon = new Polygon(points, 'y');
+
+Doc.add(polygon);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/polygon-02.png?raw=true">
 </div>
+
+```javascript
+var points = [[-0.75, -0.75], [0.75, -0.75], [0.0, 0.75]];
+
+var polygon = new Polygon(points, 'x');
+
+Doc.add(polygon);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/polygon-03.png?raw=true">
@@ -110,23 +146,77 @@ Doc.add(ring);
 
 ## Regular polygon
 
+```javascript
+var polygon = new RegularPolygon(1.0, 5);
+
+Doc.add(polygon);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/regularPolygon.png?raw=true">
 </div>
 
 ## Ribbon from curve
 
+```javascript
+var path = new Path([]);
+path.moveTo([-1.0, 0.0]);
+path.bezierQ([-0.3, 0.3], [0.0, 2.0]);
+path.bezierQ([0.3, 0.3], [1.0, 0.0]);
+
+var ribbon = new RibbonFromCurve(path, 0.1, 'z', 0, 0);
+
+Doc.add(ribbon);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/ribbonFromCurve-01.png?raw=true">
 </div>
+
+```javascript
+var path = new Path([]);
+path.moveTo([-1.0, 0.0]);
+path.bezierQ([-0.3, 0.3], [0.0, 2.0]);
+path.bezierQ([0.3, 0.3], [1.0, 0.0]);
+
+var ribbon = new RibbonFromCurve(path, 0.1, 'z', 1, 30.0);
+
+Doc.add(ribbon);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/ribbonFromCurve-02.png?raw=true">
 </div>
 
+```javascript
+var path = new Path([]);
+path.moveTo([-1.0, 0.0]);
+path.bezierQ([-0.3, 0.3], [0.0, 2.0]);
+path.bezierQ([0.3, 0.3], [1.0, 0.0]);
+
+var ribbon = new RibbonFromCurve(path, 0.1, 'z', 2, 30.0);
+
+Doc.add(ribbon);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/ribbonFromCurve-03.png?raw=true">
 </div>
+
+```javascript
+var path = new Path([]);
+path.moveTo([-1.0, 0.0]);
+path.bezierQ([-0.3, 0.3], [0.0, 2.0]);
+path.bezierQ([0.3, 0.3], [1.0, 0.0]);
+
+var width = new Path([]);
+width.moveTo([0.0, 0.01]);
+width.bezierC([0.33, 1.0], [0.66, 1.0], [1.0, 0.01]);
+
+var ribbon = new RibbonFromCurve(path, width, 'z', 0, 0);
+
+Doc.add(ribbon);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/ribbonFromCurve-04.png?raw=true">
