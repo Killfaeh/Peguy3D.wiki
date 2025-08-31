@@ -2,6 +2,17 @@
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/icone-travaux.png?raw=true">
 </div>
 
+## Table of Contents
+
+1. [Circle](#circle)
+2. [Ellipse](#ellipse)
+3. [Ring](#ring)
+4. [Square](#square)
+5. [Rectangle](#rectangle)
+6. [Polygon](#polygon)
+7. [Regular polygon](#regular-polygon)
+8. [Ribbon from curve](#ribbon-from-curve)
+
 ## Circle
 
 <div align="center">
