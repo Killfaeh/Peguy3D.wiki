@@ -211,7 +211,7 @@ path.bezierQ([0.3, 0.3], [1.0, 0.0]);
 
 var width = new Path([]);
 width.moveTo([0.0, 0.01]);
-width.bezierC([0.33, 1.0], [0.66, 1.0], [1.0, 0.01]);
+width.bezierC([0.33, 0.2], [0.66, 0.2], [1.0, 0.01]);
 
 var ribbon = new RibbonFromCurve(path, width, 'z', 0, 0);
 
