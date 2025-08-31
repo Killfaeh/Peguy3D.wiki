@@ -16,7 +16,7 @@ Document
 
 [2D elements](https://github.com/Killfaeh/Peguy3D/wiki/2D-elements)
 
-3D elements
+[3D elements](https://github.com/Killfaeh/Peguy3D/wiki/3D-elements)
 
 Paths and curves
 
