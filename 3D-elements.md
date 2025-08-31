@@ -20,17 +20,45 @@
 
 ## Sphere
 
+```javascript
+var sphere = new Sphere(1.0);
+
+Doc.add(sphere);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/sphere-01.png?raw=true">
 </div>
+
+```javascript
+var sphere = new Sphere(1.0);
+sphere.theta(200.0);
+
+Doc.add(sphere);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/sphere-02.png?raw=true">
 </div>
 
+```javascript
+var sphere = new Sphere(1.0);
+sphere.phi(135.0);
+
+Doc.add(sphere);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/sphere-03.png?raw=true">
 </div>
+
+```javascript
+var sphere = new Sphere(1.0);
+sphere.phi(90.0);
+sphere.offsetPhi(45.0);
+
+Doc.add(sphere);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/sphere-04.png?raw=true">
@@ -38,11 +66,23 @@
 
 ## Ellipsoid
 
+```javascript
+var ellipsoid = new Ellipsoid(2.0, 1.0, 0.5);
+
+Doc.add(ellipsoid);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/ellipsoid-01.png?raw=true">
 </div>
 
 ## Cube
+
+```javascript
+var cube = new Cube(1.0);
+
+Doc.add(cube);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/cube-01.png?raw=true">
@@ -50,27 +90,77 @@
 
 ## Cuboid
 
+```javascript
+var cuboid = new Cuboid(2.0, 1.0, 0.5);
+
+Doc.add(cuboid);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/cuboid-01.png?raw=true">
 </div>
 
 ## Cylinder
 
+```javascript
+var cylinder = new Cylinder(1.0, 0.75, 2.0);
+
+Doc.add(cylinder);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/cylinder-01.png?raw=true">
 </div>
+
+```javascript
+var cylinder = new Cylinder(1.0, 0.75, 2.0);
+cylinder.angle(200.0);
+
+Doc.add(cylinder);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/cylinder-02.png?raw=true">
 </div>
 
+```javascript
+var cylinder = new Cylinder(1.0, 0.75, 2.0);
+cylinder.angle(200.0);
+cylinder.deltaX(0.5);
+cylinder.deltaY(0.25);
+
+Doc.add(cylinder);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/cylinder-03.png?raw=true">
 </div>
 
+```javascript
+var cylinder = new Cylinder(1.0, 0.75, 2.0);
+cylinder.angle(200.0);
+cylinder.deltaX(0.5);
+cylinder.deltaY(0.25);
+cylinder.fill(false);
+
+Doc.add(cylinder);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/cylinder-04.png?raw=true">
 </div>
+
+```javascript
+var cylinder = new Cylinder(1.0, 0.75, 2.0);
+cylinder.angle(200.0);
+cylinder.deltaX(0.5);
+cylinder.deltaY(0.25);
+cylinder.fill(false);
+cylinder.bottomClosed(false);
+cylinder.topClosed(false);
+
+Doc.add(cylinder);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/cylinder-05.png?raw=true">
@@ -78,21 +168,64 @@
 
 ## Cone
 
+```javascript
+var cone = new Cone(1.0, 2.0);
+
+Doc.add(cone);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/cone-01.png?raw=true">
 </div>
+
+```javascript
+var cone = new Cone(1.0, 2.0);
+cone.angle(200.0);
+
+Doc.add(cone);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/cone-02.png?raw=true">
 </div>
 
+```javascript
+var cone = new Cone(1.0, 2.0);
+cone.angle(200.0);
+cone.deltaX(0.5);
+cone.deltaY(0.25);
+
+Doc.add(cone);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/cone-03.png?raw=true">
 </div>
 
+```javascript
+var cone = new Cone(1.0, 2.0);
+cone.angle(200.0);
+cone.deltaX(0.5);
+cone.deltaY(0.25);
+cone.fill(false);
+
+Doc.add(cone);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/cone-04.png?raw=true">
 </div>
+
+```javascript
+var cone = new Cone(1.0, 2.0);
+cone.angle(200.0);
+cone.deltaX(0.5);
+cone.deltaY(0.25);
+cone.fill(false);
+cone.bottomClosed(false);
+
+Doc.add(cone);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/cone-05.png?raw=true">
@@ -100,21 +233,65 @@
 
 ## Pipe
 
+```javascript
+var pipe = new Pipe(1.0, 1.5, 1.0, 0.5, 2.0);
+
+Doc.add(pipe);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pipe-01.png?raw=true">
 </div>
+
+```javascript
+var pipe = new Pipe(1.0, 1.5, 1.0, 0.5, 2.0);
+pipe.angle(200.0);
+
+Doc.add(pipe);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pipe-02.png?raw=true">
 </div>
 
+```javascript
+var pipe = new Pipe(1.0, 1.5, 1.0, 0.5, 2.0);
+pipe.angle(200.0);
+pipe.deltaX(0.5);
+pipe.deltaY(0.25);
+
+Doc.add(pipe);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pipe-03.png?raw=true">
 </div>
 
+```javascript
+var pipe = new Pipe(1.0, 1.5, 1.0, 0.5, 2.0);
+pipe.angle(200.0);
+pipe.deltaX(0.5);
+pipe.deltaY(0.25);
+pipe.fill(false);
+
+Doc.add(pipe);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pipe-04.png?raw=true">
 </div>
+
+```javascript
+var pipe = new Pipe(1.0, 1.5, 1.0, 0.5, 2.0);
+pipe.angle(200.0);
+pipe.deltaX(0.5);
+pipe.deltaY(0.25);
+pipe.fill(false);
+pipe.bottomClosed(false);
+pipe.topClosed(false);
+
+Doc.add(pipe);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pipe-05.png?raw=true">
@@ -122,21 +299,64 @@
 
 ## Pyramid
 
+```javascript
+var pyramid = new Pyramid(1.0, 2.0, 5);
+
+Doc.add(pyramid);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pyramid-01.png?raw=true">
 </div>
+
+```javascript
+var pyramid = new Pyramid(1.0, 2.0, 5);
+pyramid.angle(200.0);
+
+Doc.add(pyramid);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pyramid-02.png?raw=true">
 </div>
 
+```javascript
+var pyramid = new Pyramid(1.0, 2.0, 5);
+pyramid.angle(200.0);
+pyramid.deltaX(0.5);
+pyramid.deltaY(-0.25);
+
+Doc.add(pyramid);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pyramid-03.png?raw=true">
 </div>
 
+```javascript
+var pyramid = new Pyramid(1.0, 2.0, 5);
+pyramid.angle(200.0);
+pyramid.deltaX(0.5);
+pyramid.deltaY(-0.25);
+pyramid.fill(false);
+
+Doc.add(pyramid);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pyramid-04.png?raw=true">
 </div>
+
+```javascript
+var pyramid = new Pyramid(1.0, 2.0, 5);
+pyramid.angle(200.0);
+pyramid.deltaX(0.5);
+pyramid.deltaY(-0.25);
+pyramid.fill(false);
+pyramid.bottomClosed(false);
+
+Doc.add(pyramid);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pyramid-05.png?raw=true">
