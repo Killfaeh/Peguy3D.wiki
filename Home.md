@@ -10,7 +10,7 @@
 
 ## Coding with Péguy 3D
 
-Document
+[Document](https://github.com/Killfaeh/Peguy3D/wiki/Document)
 
 [2D elements](https://github.com/Killfaeh/Peguy3D/wiki/2D-elements)
 
