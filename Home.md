@@ -24,7 +24,7 @@
 
 [Transformations](https://github.com/Killfaeh/Peguy3D/wiki/Transformations)
 
-Materials
+[Materials](https://github.com/Killfaeh/Peguy3D/wiki/Materials)
 
 [Vectorial assets](https://github.com/Killfaeh/Peguy3D/wiki/Vectorial-assets)
 
