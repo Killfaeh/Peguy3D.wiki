@@ -99,6 +99,8 @@ Doc.add(ring);
 
 ## Square
 
+The <i>Square</i> object takes only one parameter when it is created: its size.<br/>
+
 ```javascript
 var square = new Square(1.0);
 
@@ -110,6 +112,8 @@ Doc.add(square);
 </div>
 
 ## Rectangle
+
+The <i>Rect</i> object takes 2 parameters when it is created: its size on the x axis and its size on the y axis.<br/>
 
 ```javascript
 var rect = new Rect(1.0, 0.5);
