@@ -71,6 +71,8 @@ Doc.add(ellipse);
 
 ## Ring
 
+The <i>Ring</i> object takes 2 parameter when it is created: the inner radius and the outer radius. The order of the two parameters does not matter.<br/>
+
 ```javascript
 var ring = new Ring(0.5, 1.0);
 
@@ -80,6 +82,9 @@ Doc.add(ring);
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/ring-01.png?raw=true">
 </div>
+
+<br/>
+You can draw a portion of a ring by defining an angle in a second step using the <i>angle</i> method. The value must be entered in degrees.<br/><br/>
 
 ```javascript
 var ring = new Ring(0.5, 1.0);
