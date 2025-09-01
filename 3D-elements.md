@@ -131,6 +131,9 @@ Doc.add(cylinder);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/cylinder-01.png?raw=true">
 </div>
 
+<br/>
+It is possible to display a portion of a cylinder around using the <i>angle</i> method. The angle value must be entered in degrees.<br/><br/>
+
 ```javascript
 var cylinder = new Cylinder(1.0, 0.75, 2.0);
 cylinder.angle(200.0);
@@ -141,6 +144,9 @@ Doc.add(cylinder);
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/cylinder-02.png?raw=true">
 </div>
+
+<br/>
+It is possible to deform a cylinder using the <i>deltaX</i> and <i>deltaY</i> methods.<br/><br/>
 
 ```javascript
 var cylinder = new Cylinder(1.0, 0.75, 2.0);
@@ -155,6 +161,9 @@ Doc.add(cylinder);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/cylinder-03.png?raw=true">
 </div>
 
+<br/>
+You can delete internal fill plans using the <i>fill</i> method by passing it the value <i>false</i> as a parameter.<br/><br/>
+
 ```javascript
 var cylinder = new Cylinder(1.0, 0.75, 2.0);
 cylinder.angle(200.0);
@@ -168,6 +177,9 @@ Doc.add(cylinder);
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/cylinder-04.png?raw=true">
 </div>
+
+<br/>
+You can also remove the bottom and top covers using the <i>bottomClosed</i> and <i>topClosed</i> methods by passing them the value false as a parameter.<br/><br/>
 
 ```javascript
 var cylinder = new Cylinder(1.0, 0.75, 2.0);
