@@ -119,6 +119,8 @@ Doc.add(cuboid);
 
 ## Cylinder
 
+The <i>Cylinder</i> object takes 3 parameters when it is created: its bottom radius, its top radius and its height.<br/>
+
 ```javascript
 var cylinder = new Cylinder(1.0, 0.75, 2.0);
 
@@ -185,6 +187,8 @@ Doc.add(cylinder);
 
 ## Cone
 
+The <i>Cone</i> object takes 2 parameters when it is created: its bottom radius and its height.<br/>
+
 ```javascript
 var cone = new Cone(1.0, 2.0);
 
@@ -249,6 +253,8 @@ Doc.add(cone);
 </div>
 
 ## Pipe
+
+The <i>Cone</i> object takes 5 parameters when it is created: The first two parameters specify the inner and outer radii of the bottom (they are interchangeable) and the next two specify the inner and outer radii of the top (also interchangeable), while the fifth parameter specifies the height.<br/>
 
 ```javascript
 var pipe = new Pipe(1.0, 1.5, 1.0, 0.5, 2.0);
@@ -316,6 +322,8 @@ Doc.add(pipe);
 
 ## Pyramid
 
+The <i>Pyramid</i> object takes 3 parameters when it is created: its bottom radius, its height and its number of sides.<br/>
+
 ```javascript
 var pyramid = new Pyramid(1.0, 2.0, 5);
 
@@ -381,10 +389,12 @@ Doc.add(pyramid);
 
 ## Pyramid from polygon
 
+The <i>PyramidFromPolygon</i> object takes 3 parameters when it is created: the list of points of the base polygon, the height and the axis.<br/>
+
 ```javascript
 var points = [[-0.75, -0.75], [0.75, -0.75], [0.0, 0.75]];
 
-var prism = new PrismFromPolygon(points, 2.0, 'z');
+var prism = new PyramidFromPolygon(points, 2.0, 'z');
 
 Doc.add(prism);
 ```
@@ -392,6 +402,9 @@ Doc.add(prism);
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pyramidFromPolygon-01.png?raw=true">
 </div>
+
+<br/>
+The list of points can be replaced by a path.<br/><br/>
 
 ```javascript
 var path = new Path([]);
