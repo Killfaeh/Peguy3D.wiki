@@ -127,6 +127,8 @@ Doc.add(rect);
 
 ## Polygon
 
+The <i>Polygon</i> object takes 2 parameters when it is created: the list of 2D points of the polygon and the axis perpendicular to the polygon.<br/>
+
 ```javascript
 var points = [[-0.75, -0.75], [0.75, -0.75], [0.0, 0.75]];
 
@@ -139,6 +141,9 @@ Doc.add(polygon);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/polygon-01.png?raw=true">
 </div>
 
+<br/>
+Example with y axis.<br/><br/>
+
 ```javascript
 var points = [[-0.75, -0.75], [0.75, -0.75], [0.0, 0.75]];
 
@@ -150,6 +155,10 @@ Doc.add(polygon);
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/polygon-02.png?raw=true">
 </div>
+
+<br/>
+Example with x axis.<br/><br/>
+
 
 ```javascript
 var points = [[-0.75, -0.75], [0.75, -0.75], [0.0, 0.75]];
