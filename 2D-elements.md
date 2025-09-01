@@ -174,6 +174,8 @@ Doc.add(polygon);
 
 ## Regular polygon
 
+The <i>RegularPolygon</i> object takes 2 parameters when it is created: its radius and its number of sides.<br/>
+
 ```javascript
 var polygon = new RegularPolygon(1.0, 5);
 
@@ -185,6 +187,9 @@ Doc.add(polygon);
 </div>
 
 ## Ribbon from curve
+
+The <i>RibbonFromCurve</i> object takes 5 parameters when it is created: the path along which the ribbon is traced, the width of the ribbon, the perpendicular axis, the smoothing corner mode, the threshold angle to smooth corner.<br/>
+When the smoothing corner mode is 0 the corner retains its natural shape.
 
 ```javascript
 var path = new Path([]);
@@ -201,6 +206,9 @@ Doc.add(ribbon);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/ribbonFromCurve-01.png?raw=true">
 </div>
 
+<br/>
+When the smoothing corner mode is 1 the corner is beveled.<br/><br/>
+
 ```javascript
 var path = new Path([]);
 path.moveTo([-1.0, 0.0]);
@@ -216,6 +224,9 @@ Doc.add(ribbon);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/ribbonFromCurve-02.png?raw=true">
 </div>
 
+<br/>
+When the smoothing corner mode is 2 the corner is rounded.<br/><br/>
+
 ```javascript
 var path = new Path([]);
 path.moveTo([-1.0, 0.0]);
@@ -230,6 +241,9 @@ Doc.add(ribbon);
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/ribbonFromCurve-03.png?raw=true">
 </div>
+
+<br />
+The width of the ribbon can be replaced by a curve to vary the width of the ribbon.<br/><br/>
 
 ```javascript
 var path = new Path([]);
