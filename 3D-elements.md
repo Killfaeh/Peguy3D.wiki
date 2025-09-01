@@ -211,6 +211,9 @@ Doc.add(cone);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/cone-01.png?raw=true">
 </div>
 
+<br/>
+It is possible to display a portion of a cone around using the angle method. The angle value must be entered in degrees.<br/><br/>
+
 ```javascript
 var cone = new Cone(1.0, 2.0);
 cone.angle(200.0);
@@ -221,6 +224,9 @@ Doc.add(cone);
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/cone-02.png?raw=true">
 </div>
+
+<br/>
+It is possible to deform a cone using the <i>deltaX</i> and <i>deltaY</i> methods.<br/><br/>
 
 ```javascript
 var cone = new Cone(1.0, 2.0);
@@ -235,6 +241,9 @@ Doc.add(cone);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/cone-03.png?raw=true">
 </div>
 
+<br/>
+You can delete internal fill plans using the <i>fill</i> method by passing it the value <i>false</i> as a parameter.<br/><br/>
+
 ```javascript
 var cone = new Cone(1.0, 2.0);
 cone.angle(200.0);
@@ -248,6 +257,8 @@ Doc.add(cone);
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/cone-04.png?raw=true">
 </div>
+
+You can also remove the bottom cover using the <i>bottomClosed</i> method by passing it the value <i>false</i> as a parameter.
 
 ```javascript
 var cone = new Cone(1.0, 2.0);
@@ -278,6 +289,9 @@ Doc.add(pipe);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pipe-01.png?raw=true">
 </div>
 
+<br/>
+It is possible to display a portion of a pipe around using the <i>angle</i> method. The angle value must be entered in degrees.<br/><br/>
+
 ```javascript
 var pipe = new Pipe(1.0, 1.5, 1.0, 0.5, 2.0);
 pipe.angle(200.0);
@@ -288,6 +302,9 @@ Doc.add(pipe);
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pipe-02.png?raw=true">
 </div>
+
+<br/>
+It is possible to deform a pipe using the <i>deltaX</i> and <i>deltaY</i> methods.<br/><br/>
 
 ```javascript
 var pipe = new Pipe(1.0, 1.5, 1.0, 0.5, 2.0);
@@ -302,6 +319,9 @@ Doc.add(pipe);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pipe-03.png?raw=true">
 </div>
 
+<br/>
+You can delete internal fill plans using the <i>fill</i> method by passing it the value <i>false</i> as a parameter.<br/><br/>
+
 ```javascript
 var pipe = new Pipe(1.0, 1.5, 1.0, 0.5, 2.0);
 pipe.angle(200.0);
@@ -315,6 +335,9 @@ Doc.add(pipe);
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pipe-04.png?raw=true">
 </div>
+
+<br/>
+You can also remove the bottom and top covers using the <i>bottomClosed</i> and <i>topClosed</i> methods by passing them the value <i>false</i> as a parameter.<br/><br/>
 
 ```javascript
 var pipe = new Pipe(1.0, 1.5, 1.0, 0.5, 2.0);
@@ -346,6 +369,9 @@ Doc.add(pyramid);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pyramid-01.png?raw=true">
 </div>
 
+<br/>
+It is possible to display a portion of a pyramid using the <i>angle</i> method. The angle value must be entered in degrees.<br/><br/>
+
 ```javascript
 var pyramid = new Pyramid(1.0, 2.0, 5);
 pyramid.angle(200.0);
@@ -356,6 +382,9 @@ Doc.add(pyramid);
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pyramid-02.png?raw=true">
 </div>
+
+<br/>
+It is possible to deform a pyramid using the <i>deltaX</i> and <i>deltaY</i> methods.<br/><br/>
 
 ```javascript
 var pyramid = new Pyramid(1.0, 2.0, 5);
@@ -370,6 +399,9 @@ Doc.add(pyramid);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pyramid-03.png?raw=true">
 </div>
 
+<br/>
+You can delete internal fill plans using the <i>fill</i> method by passing it the value <i>false</i> as a parameter.<br/><br/>
+
 ```javascript
 var pyramid = new Pyramid(1.0, 2.0, 5);
 pyramid.angle(200.0);
@@ -383,6 +415,9 @@ Doc.add(pyramid);
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pyramid-04.png?raw=true">
 </div>
+
+<br/>
+You can also remove the bottom cover using the <i>bottomClosed</i> method by passing it the value <i>false</i> as a parameter.<br/><br/>
 
 ```javascript
 var pyramid = new Pyramid(1.0, 2.0, 5);
@@ -433,6 +468,9 @@ Doc.add(pyramid);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pyramidFromPolygon-02.png?raw=true">
 </div>
 
+<br/>
+Example around y-axis.<br/><br/>
+
 ```javascript
 var path = new Path([]);
 path.moveTo([-1.0, 0.0]);
@@ -448,6 +486,9 @@ Doc.add(pyramid);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pyramidFromPolygon-03.png?raw=true">
 </div>
 
+<br/>
+Example around x-axis.<br/><br/>
+
 ```javascript
 var path = new Path([]);
 path.moveTo([-1.0, 0.0]);
@@ -462,6 +503,9 @@ Doc.add(pyramid);
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pyramidFromPolygon-04.png?raw=true">
 </div>
+
+<br/>
+It is possible to deform a pyramid extruded from polygon using the <i>deltaX</i> and <i>deltaY</i> methods.<br/><br/>
 
 ```javascript
 var path = new Path([]);
@@ -479,6 +523,9 @@ Doc.add(pyramid);
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pyramidFromPolygon-05.png?raw=true">
 </div>
+
+<br/>
+You can also remove the bottom and top covers using the <i>bottomClosed</i> method by passing it the value <i>false</i> as a parameter.<br/><br/>
 
 ```javascript
 var path = new Path([]);
@@ -514,6 +561,9 @@ Doc.add(revolution);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/prismRevolution-01.png?raw=true">
 </div>
 
+<br/>
+The list of points can be replaced by a path.<br/><br/>
+
 ```javascript
 var path = new Path([]);
 path.moveTo([0, 0.572]);
@@ -535,6 +585,9 @@ Doc.add(revolution);
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/prismRevolution-02.png?raw=true">
 </div>
+
+<br/>
+It is possible to display a portion of a prism revolution using the <i>angle</i> method. The angle value must be entered in degrees.<br/><br/>
 
 ```javascript
 var path = new Path([]);
