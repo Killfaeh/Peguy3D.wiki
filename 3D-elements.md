@@ -364,25 +364,93 @@ Doc.add(pyramid);
 
 ## Pyramid from polygon
 
+```javascript
+var points = [[-0.75, -0.75], [0.75, -0.75], [0.0, 0.75]];
+
+var prism = new PrismFromPolygon(points, 2.0, 'z');
+
+Doc.add(prism);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pyramidFromPolygon-01.png?raw=true">
 </div>
+
+```javascript
+var path = new Path([]);
+path.moveTo([-1.0, 0.0]);
+path.bezierQ([-0.3, 0.3], [0.0, 2.0]);
+path.bezierQ([0.3, 0.3], [1.0, 0.0]);
+
+var prism = new PrismFromPolygon(path, 2.0, 'z');
+
+Doc.add(prism);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pyramidFromPolygon-02.png?raw=true">
 </div>
 
+```javascript
+var path = new Path([]);
+path.moveTo([-1.0, 0.0]);
+path.bezierQ([-0.3, 0.3], [0.0, 2.0]);
+path.bezierQ([0.3, 0.3], [1.0, 0.0]);
+
+var prism = new PrismFromPolygon(path, 2.0, 'y');
+
+Doc.add(prism);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pyramidFromPolygon-03.png?raw=true">
 </div>
+
+```javascript
+var path = new Path([]);
+path.moveTo([-1.0, 0.0]);
+path.bezierQ([-0.3, 0.3], [0.0, 2.0]);
+path.bezierQ([0.3, 0.3], [1.0, 0.0]);
+
+var prism = new PrismFromPolygon(path, 2.0, 'x');
+
+Doc.add(prism);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pyramidFromPolygon-04.png?raw=true">
 </div>
 
+```javascript
+var path = new Path([]);
+path.moveTo([-1.0, 0.0]);
+path.bezierQ([-0.3, 0.3], [0.0, 2.0]);
+path.bezierQ([0.3, 0.3], [1.0, 0.0]);
+
+var prism = new PrismFromPolygon(path, 2.0, 'z');
+prism.deltaX(0.5);
+prism.deltaY(0.25);
+
+Doc.add(prism);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pyramidFromPolygon-05.png?raw=true">
 </div>
+
+```javascript
+var path = new Path([]);
+path.moveTo([-1.0, 0.0]);
+path.bezierQ([-0.3, 0.3], [0.0, 2.0]);
+path.bezierQ([0.3, 0.3], [1.0, 0.0]);
+
+var prism = new PrismFromPolygon(path, 2.0, 'z');
+prism.deltaX(0.5);
+prism.deltaY(0.25);
+prism.bottomClosed(false);
+
+Doc.add(prism);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pyramidFromPolygon-06.png?raw=true">
@@ -390,13 +458,58 @@ Doc.add(pyramid);
 
 ## Prism revolution
 
+```javascript
+var points = [[0.5, 0.0], [0.75, 0.75], [1.0, 0.0]];
+
+var revolution = new PrismRevolution(points, 5, 30.0);
+
+Doc.add(revolution);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/prismRevolution-01.png?raw=true">
 </div>
 
+```javascript
+var path = new Path([]);
+path.moveTo([0, 0.572]);
+path.lineTo([0, 0]);
+path.lineTo([0.051, 0]);
+path.bezierC([0.051, 0.063], [0.056, 0.118], [0.077, 0.148]);
+path.bezierC([0.102, 0.182], [0.11, 0.22], [0.088, 0.253]);
+path.bezierC([0.099, 0.263], [0.104, 0.27], [0.104, 0.286]);
+path.bezierC([0.104, 0.303], [0.099, 0.31], [0.088, 0.32]);
+path.bezierC([0.11, 0.352], [0.102, 0.39], [0.077, 0.424]);
+path.bezierC([0.056, 0.454], [0.051, 0.509], [0.051, 0.572]);
+path.lineTo([0, 0.572]);
+
+var revolution = new PrismRevolution(path, 5, 30.0);
+
+Doc.add(revolution);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/prismRevolution-02.png?raw=true">
 </div>
+
+```javascript
+var path = new Path([]);
+path.moveTo([0, 0.572]);
+path.lineTo([0, 0]);
+path.lineTo([0.051, 0]);
+path.bezierC([0.051, 0.063], [0.056, 0.118], [0.077, 0.148]);
+path.bezierC([0.102, 0.182], [0.11, 0.22], [0.088, 0.253]);
+path.bezierC([0.099, 0.263], [0.104, 0.27], [0.104, 0.286]);
+path.bezierC([0.104, 0.303], [0.099, 0.31], [0.088, 0.32]);
+path.bezierC([0.11, 0.352], [0.102, 0.39], [0.077, 0.424]);
+path.bezierC([0.056, 0.454], [0.051, 0.509], [0.051, 0.572]);
+path.lineTo([0, 0.572]);
+
+var revolution = new PrismRevolution(path, 5, 30.0);
+revolution.angle(200.0);
+
+Doc.add(revolution);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/prismRevolution-03.png?raw=true">
@@ -404,29 +517,107 @@ Doc.add(pyramid);
 
 ## Extrude curve
 
+```javascript
+var points = [[-0.5, 0.0], [0.0, 0.5], [0.5, 0.0]];
+
+var extrusion = new ExtrudeCurve(points, 2.0, 0.1, 'z', 0, 0);
+
+Doc.add(extrusion);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/extrudCurve-01.png?raw=true">
 </div>
+
+```javascript
+var path = new Path([]);
+path.moveTo([-1.0, 0.0]);
+path.bezierQ([-0.3, 0.3], [0.0, 2.0]);
+path.bezierQ([0.3, 0.3], [1.0, 0.0]);
+
+var extrusion = new ExtrudeCurve(path, 2.0, 0.1, 'z', 0, 0);
+
+Doc.add(extrusion);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/extrudCurve-02.png?raw=true">
 </div>
 
+```javascript
+var path = new Path([]);
+path.moveTo([-1.0, 0.0]);
+path.bezierQ([-0.3, 0.3], [0.0, 2.0]);
+path.bezierQ([0.3, 0.3], [1.0, 0.0]);
+
+var extrusion = new ExtrudeCurve(path, 2.0, 0.1, 'y', 0, 0);
+
+Doc.add(extrusion);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/extrudCurve-03.png?raw=true">
 </div>
+
+```javascript
+var path = new Path([]);
+path.moveTo([-1.0, 0.0]);
+path.bezierQ([-0.3, 0.3], [0.0, 2.0]);
+path.bezierQ([0.3, 0.3], [1.0, 0.0]);
+
+var extrusion = new ExtrudeCurve(path, 2.0, 0.1, 'x', 0, 0);
+
+Doc.add(extrusion);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/extrudCurve-04.png?raw=true">
 </div>
 
+```javascript
+var path = new Path([]);
+path.moveTo([-1.0, 0.0]);
+path.bezierQ([-0.3, 0.3], [0.0, 2.0]);
+path.bezierQ([0.3, 0.3], [1.0, 0.0]);
+
+var extrusion = new ExtrudeCurve(path, 2.0, 0.1, 'z', 1, 30.0);
+
+Doc.add(extrusion);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/extrudCurve-05.png?raw=true">
 </div>
 
+```javascript
+var path = new Path([]);
+path.moveTo([-1.0, 0.0]);
+path.bezierQ([-0.3, 0.3], [0.0, 2.0]);
+path.bezierQ([0.3, 0.3], [1.0, 0.0]);
+
+var extrusion = new ExtrudeCurve(path, 2.0, 0.1, 'z', 2, 30.0);
+
+Doc.add(extrusion);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/extrudCurve-06.png?raw=true">
 </div>
+
+```javascript
+var path = new Path([]);
+path.moveTo([-1.0, 0.0]);
+path.bezierQ([-0.3, 0.3], [0.0, 2.0]);
+path.bezierQ([0.3, 0.3], [1.0, 0.0]);
+
+var width = new Path([]);
+width.moveTo([0.0, 0.01]);
+width.bezierC([0.33, 0.2], [0.66, 0.2], [1.0, 0.01]);
+
+var extrusion = new ExtrudeCurve(path, 2.0, width, 'z', 0, 0);
+
+Doc.add(extrusion);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/extrudCurve-07.png?raw=true">
@@ -434,13 +625,58 @@ Doc.add(pyramid);
 
 ## Revolution
 
+```javascript
+var points = [[0.5, 0.0], [0.75, 0.75], [1.0, 0.0]];
+
+var revolution = new Revolution(points, 5, 30.0);
+
+Doc.add(revolution);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/revolution-01.png?raw=true">
 </div>
 
+```javascript
+var path = new Path([]);
+path.moveTo([0, 0.572]);
+path.lineTo([0, 0]);
+path.lineTo([0.051, 0]);
+path.bezierC([0.051, 0.063], [0.056, 0.118], [0.077, 0.148]);
+path.bezierC([0.102, 0.182], [0.11, 0.22], [0.088, 0.253]);
+path.bezierC([0.099, 0.263], [0.104, 0.27], [0.104, 0.286]);
+path.bezierC([0.104, 0.303], [0.099, 0.31], [0.088, 0.32]);
+path.bezierC([0.11, 0.352], [0.102, 0.39], [0.077, 0.424]);
+path.bezierC([0.056, 0.454], [0.051, 0.509], [0.051, 0.572]);
+path.lineTo([0, 0.572]);
+
+var revolution = new Revolution(path, 32, 30.0);
+
+Doc.add(revolution);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/revolution-02.png?raw=true">
 </div>
+
+```javascript
+var path = new Path([]);
+path.moveTo([0, 0.572]);
+path.lineTo([0, 0]);
+path.lineTo([0.051, 0]);
+path.bezierC([0.051, 0.063], [0.056, 0.118], [0.077, 0.148]);
+path.bezierC([0.102, 0.182], [0.11, 0.22], [0.088, 0.253]);
+path.bezierC([0.099, 0.263], [0.104, 0.27], [0.104, 0.286]);
+path.bezierC([0.104, 0.303], [0.099, 0.31], [0.088, 0.32]);
+path.bezierC([0.11, 0.352], [0.102, 0.39], [0.077, 0.424]);
+path.bezierC([0.056, 0.454], [0.051, 0.509], [0.051, 0.572]);
+path.lineTo([0, 0.572]);
+
+var revolution = new Revolution(path, 32, 30.0);
+revolution.angle(200.0);
+
+Doc.add(revolution);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/revolution-03.png?raw=true">
@@ -448,22 +684,54 @@ Doc.add(pyramid);
 
 ## Pipe from curve
 
-<div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pipe-01.png?raw=true">
-</div>
+```javascript
+var path = new Path([]);
+path.moveTo([0.0, 0.0, 0.0]);
+path.arc([1.0, 3.0], 0, 0, 0, [1.0, 0.0, 1.0]);
+path.arc([1.0, 2.0], 0, 0, 1, [-1.0, 0.0, 2.0]);
+path.arc([1.0, 2.0], 0, 0, 0, [2.0, 0.0, 3.0]);
+
+var profile = new Path([]);
+profile.moveTo([-0.175, -0.13]);
+profile.bezierC([-0.12, -0.195, [-0.05, -0.21], [-0.02, -0.193]);
+profile.bezierC([0.06, -0.18], [0.1, -0.15], [0.12, -0.11]);
+profile.bezierC([0.25, 0.07], [0.07, -0.04], [0.04, 0.07]);
+profile.bezierC([0.003, 0.16], [-0.17, 0.07], [-0.19, 0.01]);
+profile.bezierC([-0.2, -0.05], [-0.2, -0.1], [-0.18, -0.14]);
+
+var pipe = new PipeFromCurve(path, profile);
+
+Doc.add(pipe);
+```
 
 <div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pipe-02.png?raw=true">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pipeFromCurve-01.png?raw=true">
 </div>
 
-<div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pipe-03.png?raw=true">
-</div>
+```javascript
+var path = new Path([]);
+path.moveTo([0.0, 0.0, 0.0]);
+path.arc([1.0, 3.0], 0, 0, 0, [1.0, 0.0, 1.0]);
+path.arc([1.0, 2.0], 0, 0, 1, [-1.0, 0.0, 2.0]);
+path.arc([1.0, 2.0], 0, 0, 0, [2.0, 0.0, 3.0]);
+
+var profile = new Path([]);
+profile.moveTo([-0.175, -0.13]);
+profile.bezierC([-0.12, -0.195, [-0.05, -0.21], [-0.02, -0.193]);
+profile.bezierC([0.06, -0.18], [0.1, -0.15], [0.12, -0.11]);
+profile.bezierC([0.25, 0.07], [0.07, -0.04], [0.04, 0.07]);
+profile.bezierC([0.003, 0.16], [-0.17, 0.07], [-0.19, 0.01]);
+profile.bezierC([-0.2, -0.05], [-0.2, -0.1], [-0.18, -0.14]);
+
+var width = new Path([]);
+width.moveTo([0.0, 0.01]);
+width.bezierC([0.33, 1.0], [0.66, 1.0], [1.0, 0.01]);
+
+var pipe = new PipeFromCurve(path, profile, width);
+
+Doc.add(pipe);
+```
 
 <div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pipe-04.png?raw=true">
-</div>
-
-<div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pipe-05.png?raw=true">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pipeFromCurve-02.png?raw=true">
 </div>
