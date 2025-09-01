@@ -394,9 +394,9 @@ The <i>PyramidFromPolygon</i> object takes 3 parameters when it is created: the 
 ```javascript
 var points = [[-0.75, -0.75], [0.75, -0.75], [0.0, 0.75]];
 
-var prism = new PyramidFromPolygon(points, 2.0, 'z');
+var pyramid = new PyramidFromPolygon(points, 2.0, 'z');
 
-Doc.add(prism);
+Doc.add(pyramid);
 ```
 
 <div align="center">
@@ -412,9 +412,9 @@ path.moveTo([-1.0, 0.0]);
 path.bezierQ([-0.3, 0.3], [0.0, 2.0]);
 path.bezierQ([0.3, 0.3], [1.0, 0.0]);
 
-var prism = new PrismFromPolygon(path, 2.0, 'z');
+var pyramid = new PyramidFromPolygon(path, 2.0, 'z');
 
-Doc.add(prism);
+Doc.add(pyramid);
 ```
 
 <div align="center">
@@ -427,9 +427,9 @@ path.moveTo([-1.0, 0.0]);
 path.bezierQ([-0.3, 0.3], [0.0, 2.0]);
 path.bezierQ([0.3, 0.3], [1.0, 0.0]);
 
-var prism = new PrismFromPolygon(path, 2.0, 'y');
+var pyramid = new PyramidFromPolygon(path, 2.0, 'y');
 
-Doc.add(prism);
+Doc.add(pyramid);
 ```
 
 <div align="center">
@@ -442,9 +442,9 @@ path.moveTo([-1.0, 0.0]);
 path.bezierQ([-0.3, 0.3], [0.0, 2.0]);
 path.bezierQ([0.3, 0.3], [1.0, 0.0]);
 
-var prism = new PrismFromPolygon(path, 2.0, 'x');
+var pyramid = new PyramidFromPolygon(path, 2.0, 'x');
 
-Doc.add(prism);
+Doc.add(pyramid);
 ```
 
 <div align="center">
@@ -457,11 +457,11 @@ path.moveTo([-1.0, 0.0]);
 path.bezierQ([-0.3, 0.3], [0.0, 2.0]);
 path.bezierQ([0.3, 0.3], [1.0, 0.0]);
 
-var prism = new PrismFromPolygon(path, 2.0, 'z');
-prism.deltaX(0.5);
-prism.deltaY(0.25);
+var pyramid = new PyramidFromPolygon(path, 2.0, 'z');
+pyramid.deltaX(0.5);
+pyramid.deltaY(0.25);
 
-Doc.add(prism);
+Doc.add(pyramid);
 ```
 
 <div align="center">
@@ -474,12 +474,12 @@ path.moveTo([-1.0, 0.0]);
 path.bezierQ([-0.3, 0.3], [0.0, 2.0]);
 path.bezierQ([0.3, 0.3], [1.0, 0.0]);
 
-var prism = new PrismFromPolygon(path, 2.0, 'z');
-prism.deltaX(0.5);
-prism.deltaY(0.25);
-prism.bottomClosed(false);
+var pyramid = new PyramidFromPolygon(path, 2.0, 'z');
+pyramid.deltaX(0.5);
+pyramid.deltaY(0.25);
+pyramid.bottomClosed(false);
 
-Doc.add(prism);
+Doc.add(pyramid);
 ```
 
 <div align="center">
@@ -487,6 +487,8 @@ Doc.add(prism);
 </div>
 
 ## Prism revolution
+
+The <i>PrismRevolution</i> object takes 3 parameters when it is created: the list of points of the base polygon, the number of sides and the smoothing angle (degrees).<br/>
 
 ```javascript
 var points = [[0.5, 0.0], [0.75, 0.75], [1.0, 0.0]];
@@ -547,17 +549,8 @@ Doc.add(revolution);
 
 ## Extrude curve
 
-```javascript
-var points = [[-0.5, 0.0], [0.0, 0.5], [0.5, 0.0]];
-
-var extrusion = new ExtrudeCurve(points, 2.0, 0.1, 'z', 0, 0);
-
-Doc.add(extrusion);
-```
-
-<div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/extrudCurve-01.png?raw=true">
-</div>
+The <i>ExtrudeCurve</i> object takes 6 parameters when it is created: the path along which the ribbon is traced, the width of the ribbon, the height, the extrusion axis, the smoothing corner mode, the threshold angle to smooth corner.
+When the smoothing corner mode is 0 the corner retains its natural shape.<br/>
 
 ```javascript
 var path = new Path([]);
@@ -574,6 +567,24 @@ Doc.add(extrusion);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/extrudCurve-02.png?raw=true">
 </div>
 
+<br/>
+A polygon list of points can be used instead of a path.<br/><br/>
+
+```javascript
+var points = [[-0.5, 0.0], [0.0, 0.5], [0.5, 0.0]];
+
+var extrusion = new ExtrudeCurve(points, 2.0, 0.1, 'z', 0, 0);
+
+Doc.add(extrusion);
+```
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/extrudCurve-01.png?raw=true">
+</div>
+
+<br/>
+Example extruted along the y-axis.<br/><br/>
+
 ```javascript
 var path = new Path([]);
 path.moveTo([-1.0, 0.0]);
@@ -588,6 +599,9 @@ Doc.add(extrusion);
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/extrudCurve-03.png?raw=true">
 </div>
+
+<br/>
+Example extruted along the x-axis.<br/><br/>
 
 ```javascript
 var path = new Path([]);
@@ -604,6 +618,9 @@ Doc.add(extrusion);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/extrudCurve-04.png?raw=true">
 </div>
 
+<br/>
+When the smoothing corner mode is 1 the corner is beveled.<br/>
+
 ```javascript
 var path = new Path([]);
 path.moveTo([-1.0, 0.0]);
@@ -619,6 +636,9 @@ Doc.add(extrusion);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/extrudCurve-05.png?raw=true">
 </div>
 
+<br/>
+When the smoothing corner mode is 2 the corner is rounded.<br/><br/>
+
 ```javascript
 var path = new Path([]);
 path.moveTo([-1.0, 0.0]);
@@ -633,6 +653,9 @@ Doc.add(extrusion);
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/extrudCurve-06.png?raw=true">
 </div>
+
+<br/>
+The width of the ribbon can be replaced by a curve to vary the width of the ribbon.<br/><br/>
 
 ```javascript
 var path = new Path([]);
@@ -655,10 +678,12 @@ Doc.add(extrusion);
 
 ## Revolution
 
+The <i>Revolution</i> object takes 3 parameters when it is created: the list of points of the base polygon, the resolution and the smoothing angle (degrees).<br/>
+
 ```javascript
 var points = [[0.5, 0.0], [0.75, 0.75], [1.0, 0.0]];
 
-var revolution = new Revolution(points, 5, 30.0);
+var revolution = new Revolution(points, 32, 30.0);
 
 Doc.add(revolution);
 ```
@@ -714,6 +739,8 @@ Doc.add(revolution);
 
 ## Pipe from curve
 
+The <i>PipeFromCurve</i> object takes at least 3 parameters when it is created: the path that the pipe will follow and the base shape of the pipe.<br/>
+
 ```javascript
 var path = new Path([]);
 path.moveTo([0.0, 0.0, 0.0]);
@@ -737,6 +764,9 @@ Doc.add(pipe);
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/pipeFromCurve-01.png?raw=true">
 </div>
+
+<br/>
+It is possible to add another path as a third parameter to vary the thickness of the pipe.<br/><br/>
 
 ```javascript
 var path = new Path([]);
