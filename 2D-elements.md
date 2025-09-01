@@ -28,7 +28,7 @@ Doc.add(circle);
 </div>
 
 <br/>
-You can draw a portion of a circle by defining an angle in a second step using the _angle_ method. The value must be entered in degrees.<br/><br/>
+You can draw a portion of a circle by defining an angle in a second step using the <i>angle</i> method. The value must be entered in degrees.<br/><br/>
 
 ```javascript
 var circle = new Circle(1.0);
