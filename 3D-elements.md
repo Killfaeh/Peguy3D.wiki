@@ -32,6 +32,9 @@ Doc.add(sphere);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/sphere-01.png?raw=true">
 </div>
 
+<br/>
+It is possible to display a portion of a sphere around the z-axis using the <i>theta</i> method. The angle value must be entered in degrees.<br/><br/>
+
 ```javascript
 var sphere = new Sphere(1.0);
 sphere.theta(200.0);
@@ -43,6 +46,9 @@ Doc.add(sphere);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/sphere-02.png?raw=true">
 </div>
 
+<br/>
+It is also possible to open the sphere at the top using the <i>phi</i> method. The angle value must be entered in degrees.<br/><br/>
+
 ```javascript
 var sphere = new Sphere(1.0);
 sphere.phi(135.0);
@@ -53,6 +59,9 @@ Doc.add(sphere);
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/sphere-03.png?raw=true">
 </div>
+
+<br/>
+It is also possible to open the sphere from the bottom by combining the phi method with the offsetPhi method. The angle value must be entered in degrees.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(1.0);
@@ -68,6 +77,8 @@ Doc.add(sphere);
 
 ## Ellipsoid
 
+The <i>Ellipsoid</i> object takes 3 parameters when it is created: its radius along the x-axis, its radius along the y-axis, and its radius along the z-axis.<br/>
+
 ```javascript
 var ellipsoid = new Ellipsoid(2.0, 1.0, 0.5);
 
@@ -80,6 +91,8 @@ Doc.add(ellipsoid);
 
 ## Cube
 
+The <i>Cube</i> object takes only one parameter when it is created: its size.<br/>
+
 ```javascript
 var cube = new Cube(1.0);
 
@@ -91,6 +104,8 @@ Doc.add(cube);
 </div>
 
 ## Cuboid
+
+The <i>Cuboid</i> object takes 3 parameters when it is created: its size along the x-axis, its size along the y-axis, and its size along the z-axis.<br/>
 
 ```javascript
 var cuboid = new Cuboid(2.0, 1.0, 0.5);
