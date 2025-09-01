@@ -20,6 +20,8 @@
 
 ## Sphere
 
+The <i>Sphere</i> object takes only one parameter when it is created: its radius.<br/>
+
 ```javascript
 var sphere = new Sphere(1.0);
 
