@@ -27,7 +27,7 @@ Doc.add(circle);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/circle-01.png?raw=true">
 </div>
 
-
+<br/><br/>
 You can draw a portion of a circle by defining an angle in a second step using the _angle_ method. The value must be entered in degrees.
 
 ```javascript
