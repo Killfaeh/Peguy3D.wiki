@@ -43,6 +43,8 @@ Doc.add(circle);
 
 ## Ellipse
 
+The <i>Ellipse</i> object takes 2 parameter when it is created: the radius on the x axis and the radius on the y axis.<br/><br/>
+
 ```javascript
 var ellipse = new Ellipse(2.0, 1.0);
 
@@ -52,6 +54,9 @@ Doc.add(ellipse);
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/2Delements/ellipse-01.png?raw=true">
 </div>
+
+<br/>
+You can draw a portion of an ellipse by defining an angle in a second step using the <i>angle</i> method. The value must be entered in degrees.<br/><br/>
 
 ```javascript
 var ellipse = new Ellipse(2.0, 1.0);
