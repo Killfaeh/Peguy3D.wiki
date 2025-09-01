@@ -43,7 +43,7 @@ Doc.add(circle);
 
 ## Ellipse
 
-The <i>Ellipse</i> object takes 2 parameter when it is created: the radius on the x axis and the radius on the y axis.<br/><br/>
+The <i>Ellipse</i> object takes 2 parameter when it is created: the radius on the x axis and the radius on the y axis.<br/>
 
 ```javascript
 var ellipse = new Ellipse(2.0, 1.0);
