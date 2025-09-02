@@ -16,14 +16,14 @@ Intro
 
 ## Path
 
-# Move to
+### Move to
 
-# Line to
+### Line to
 
-# Quadratic Bézier curve
+### Quadratic Bézier curve
 
-# Cubic Bézier curve
+### Cubic Bézier curve
 
-# Arc
+### Arc
 
-# Close
+### Close
