@@ -550,10 +550,10 @@ Doc.add(pyramid);
 
 ## Prism
 
-The <i>Prism</i> object takes 3 parameters when it is created: its bottom radius, its height and its number of sides.<br/>
+The <i>Prism</i> object takes 4 parameters when it is created: its bottom radius, its top radius, its height and its number of sides.<br/>
 
 ```javascript
-var prism = new Prism(1.0, 2.0, 5);
+var prism = new Prism(1.0, 0.75, 2.0, 5);
 
 Doc.add(prism);
 ```
@@ -566,7 +566,7 @@ Doc.add(prism);
 It is possible to display a portion of a prism using the <i>angle</i> method. The angle value must be entered in degrees.<br/><br/>
 
 ```javascript
-var prism = new Prism(1.0, 2.0, 5);
+var prism = new Prism(1.0, 0.75, 2.0, 5);
 prism.angle(200.0);
 
 Doc.add(prism);
@@ -580,7 +580,7 @@ Doc.add(prism);
 It is possible to deform a prism using the <i>deltaX</i> and <i>deltaY</i> methods.<br/><br/>
 
 ```javascript
-var prism = new Prism(1.0, 2.0, 5);
+var prism = new Prism(1.0, 0.75, 2.0, 5);
 prism.angle(200.0);
 prism.deltaX(0.5);
 prism.deltaY(-0.25);
@@ -596,7 +596,7 @@ Doc.add(prism);
 You can delete internal fill plans using the <i>fill</i> method by passing it the value <i>false</i> as a parameter.<br/><br/>
 
 ```javascript
-var prism = new Prism(1.0, 2.0, 5);
+var prism = new Prism(1.0, 0.75, 2.0, 5);
 prism.angle(200.0);
 prism.deltaX(0.5);
 prism.deltaY(-0.25);
@@ -613,7 +613,7 @@ Doc.add(prism);
 You can also remove the bottom cover using the <i>bottomClosed</i> method by passing it the value <i>false</i> as a parameter.<br/><br/>
 
 ```javascript
-var prism = new Prism(1.0, 2.0, 5);
+var prism = new Prism(1.0, 0.75, 2.0, 5);
 prism.angle(200.0);
 prism.deltaX(0.5);
 prism.deltaY(-0.25);
@@ -645,6 +645,36 @@ Doc.add(prism);
 </div>
 
 <br/>
+Example extruded along y-axis.<br/><br/>
+
+```javascript
+var points = [[-0.75, -0.75], [0.75, -0.75], [0.0, 0.75]];
+
+var prism = new PrismFromPolygon(points, 2.0, 'y');
+
+Doc.add(prism);
+```
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/prismFromPolygon-02.png?raw=true">
+</div>
+
+<br/>
+Example around x-axis.<br/><br/>
+
+```javascript
+var points = [[-0.75, -0.75], [0.75, -0.75], [0.0, 0.75]];
+
+var prism = new PrismFromPolygon(path, 2.0, 'x');
+
+Doc.add(prism);
+```
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/prismFromPolygon-03.png?raw=true">
+</div>
+
+<br/>
 The list of points can be replaced by a path.<br/><br/>
 
 ```javascript
@@ -659,47 +689,11 @@ Doc.add(prism);
 ```
 
 <div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/prismFromPolygon-02.png?raw=true">
-</div>
-
-<br/>
-Example around y-axis.<br/><br/>
-
-```javascript
-var path = new Path([]);
-path.moveTo([-1.0, 0.0]);
-path.bezierQ([-0.3, 0.3], [0.0, 2.0]);
-path.bezierQ([0.3, 0.3], [1.0, 0.0]);
-
-var prism = new PrismFromPolygon(path, 2.0, 'y');
-
-Doc.add(prism);
-```
-
-<div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/prismFromPolygon-03.png?raw=true">
-</div>
-
-<br/>
-Example around x-axis.<br/><br/>
-
-```javascript
-var path = new Path([]);
-path.moveTo([-1.0, 0.0]);
-path.bezierQ([-0.3, 0.3], [0.0, 2.0]);
-path.bezierQ([0.3, 0.3], [1.0, 0.0]);
-
-var prism = new PrismFromPolygon(path, 2.0, 'x');
-
-Doc.add(prism);
-```
-
-<div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/prismFromPolygon-04.png?raw=true">
 </div>
 
 <br/>
-It is possible to deform a pyramid extruded from polygon using the <i>deltaX</i> and <i>deltaY</i> methods.<br/><br/>
+It is possible to change the size of the bottom and top covers using the <i>radius1</i> (bottom) and <i>radius2</i> (top) methods. The value indicates how far away the furthest point will be from the center of gravity.<br/><br/>
 
 ```javascript
 var path = new Path([]);
@@ -708,14 +702,36 @@ path.bezierQ([-0.3, 0.3], [0.0, 2.0]);
 path.bezierQ([0.3, 0.3], [1.0, 0.0]);
 
 var prism = new PrismFromPolygon(path, 2.0, 'z');
-prism.deltaX(0.5);
-prism.deltaY(0.25);
+prism.radius1(1.5);
+prism.radius2(0.75);
 
 Doc.add(prism);
 ```
 
 <div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/prismFromPolygon-05.png?raw=true">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/prismFromPolygon-07.png?raw=true">
+</div>
+
+<br/>
+It is possible to deform a prism extruded from polygon using the <i>deltaX</i> and <i>deltaY</i> methods.<br/><br/>
+
+```javascript
+var path = new Path([]);
+path.moveTo([-1.0, 0.0]);
+path.bezierQ([-0.3, 0.3], [0.0, 2.0]);
+path.bezierQ([0.3, 0.3], [1.0, 0.0]);
+
+var prism = new PrismFromPolygon(path, 2.0, 'z');
+prism.radius1(1.5);
+prism.radius2(0.75);
+prism.deltaX(0.5);
+prism.deltaY(-0.25);
+
+Doc.add(prism);
+```
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/prismFromPolygon-08.png?raw=true">
 </div>
 
 <br/>
@@ -728,8 +744,10 @@ path.bezierQ([-0.3, 0.3], [0.0, 2.0]);
 path.bezierQ([0.3, 0.3], [1.0, 0.0]);
 
 var prism = new PrismFromPolygon(path, 2.0, 'z');
+prism.radius1(1.5);
+prism.radius2(0.75);
 prism.deltaX(0.5);
-prism.deltaY(0.25);
+prism.deltaY(-0.25);
 prism.bottomClosed(false);
 prism.topClosed(false);
 
