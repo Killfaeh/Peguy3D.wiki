@@ -1,5 +1,7 @@
 [Home](https://github.com/Killfaeh/Peguy3D/wiki)
 
+Demos
+
 ### Start
 
 [Installation](https://github.com/Killfaeh/Peguy3D/wiki/Installation)
