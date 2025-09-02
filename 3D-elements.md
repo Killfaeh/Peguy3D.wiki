@@ -628,7 +628,7 @@ Doc.add(prism);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/prism-05.png?raw=true">
 </div>
 
-## Prim from polygon
+## Prism from polygon
 
 The <i>PrismFromPolygon</i> object takes 3 parameters when it is created: the list of points of the base polygon, the height and the axis.<br/>
 
