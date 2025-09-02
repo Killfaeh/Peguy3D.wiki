@@ -60,6 +60,38 @@ Il prend 5 paramètres : le premier est un tableau 2D qui renseigne le rayon en 
 [Exemple de code]
 
 <br/>
+Exemple sans décalage des axes de l'ellipse.<br/><br/>
 
+[Exemple]
+
+<br/>
+Exemple avec décalage des axes de l'ellipse. Le paramètre 2 applique une rotation autour de l'axe z.<br/><br/>
+
+[Exemple]
+
+<br/>
+Le paramètre 2 peut aussi être un tableau à 2 nombres : le premier renseigne la rotation de l'ellipse autour de l'axe z, le second renseigne la rotation autour de l'axe constitué par le point de départ et le point d'arrivée.<br/><br/>
+
+[Exemple]
+
+<br/>
+Exemple de portion dont l'angle est inférieur à 180°.<br/><br/>
+
+[Exemple]
+
+<br/>
+Exemple de portion dont l'angle est supérieur à 180°.<br/><br/>
+
+[Exemple]
+
+<br/>
+Exemple de portion dessinée dans le sens anti-horaire<br/><br/>
+
+[Exemple]
+
+<br/>
+Exemple de portion dessinée dans le sens horaire<br/><br/>
+
+[Exemple]
 
 ### Close
