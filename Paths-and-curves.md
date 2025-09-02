@@ -53,4 +53,6 @@ Ces opérations peuvent être écrites sous 2 formes : sous forme de tableaux ou
 
 ### Arc
 
+L'arc est une portion d'ellipse. C'est le type d'opération le plus complexe.<br/>
+
 ### Close
