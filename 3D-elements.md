@@ -47,7 +47,7 @@ Doc.add(sphere);
 </div>
 
 <br/>
-It is also possible to open the sphere at the top using the <i>phi</i> method. The angle value must be entered in degrees.<br/><br/>
+It is also possible to open the sphere at the top using the <i>phi</i> method. The angle value must be entered in degrees. Its max value is 180.0<br/><br/>
 
 ```javascript
 var sphere = new Sphere(1.0);
@@ -61,7 +61,7 @@ Doc.add(sphere);
 </div>
 
 <br/>
-It is also possible to open the sphere from the bottom by combining the phi method with the offsetPhi method. The angle value must be entered in degrees.<br/><br/>
+It is also possible to open the sphere from the bottom by combining the <i>phi</i> method with the <i>offsetPhi</i> method. The angle value must be entered in degrees.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(1.0);
@@ -132,7 +132,7 @@ Doc.add(cylinder);
 </div>
 
 <br/>
-It is possible to display a portion of a cylinder around using the <i>angle</i> method. The angle value must be entered in degrees.<br/><br/>
+It is possible to display a portion of a cylinder using the <i>angle</i> method. The angle value must be entered in degrees.<br/><br/>
 
 ```javascript
 var cylinder = new Cylinder(1.0, 0.75, 2.0);
@@ -179,7 +179,7 @@ Doc.add(cylinder);
 </div>
 
 <br/>
-You can also remove the bottom and top covers using the <i>bottomClosed</i> and <i>topClosed</i> methods by passing them the value false as a parameter.<br/><br/>
+You can also remove the bottom and top covers using the <i>bottomClosed</i> and <i>topClosed</i> methods by passing them the value <i>false</i> as a parameter.<br/><br/>
 
 ```javascript
 var cylinder = new Cylinder(1.0, 0.75, 2.0);
@@ -212,7 +212,7 @@ Doc.add(cone);
 </div>
 
 <br/>
-It is possible to display a portion of a cone around using the angle method. The angle value must be entered in degrees.<br/><br/>
+It is possible to display a portion of a cone using the <i>angle</i> method. The angle value must be entered in degrees.<br/><br/>
 
 ```javascript
 var cone = new Cone(1.0, 2.0);
@@ -258,7 +258,8 @@ Doc.add(cone);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/cone-04.png?raw=true">
 </div>
 
-You can also remove the bottom cover using the <i>bottomClosed</i> method by passing it the value <i>false</i> as a parameter.
+<br/>
+You can also remove the bottom cover using the <i>bottomClosed</i> method by passing it the value <i>false</i> as a parameter.<br/><br/>
 
 ```javascript
 var cone = new Cone(1.0, 2.0);
@@ -290,7 +291,7 @@ Doc.add(pipe);
 </div>
 
 <br/>
-It is possible to display a portion of a pipe around using the <i>angle</i> method. The angle value must be entered in degrees.<br/><br/>
+It is possible to display a portion of a pipe using the <i>angle</i> method. The angle value must be entered in degrees.<br/><br/>
 
 ```javascript
 var pipe = new Pipe(1.0, 1.5, 1.0, 0.5, 2.0);
@@ -612,9 +613,76 @@ Doc.add(revolution);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/prismRevolution-03.png?raw=true">
 </div>
 
+## Revolution
+
+The <i>Revolution</i> object takes 3 parameters when it is created: the list of points of the base polygon, the resolution and the smoothing angle (degrees).<br/>
+
+```javascript
+var points = [[0.5, 0.0], [0.75, 0.75], [1.0, 0.0]];
+
+var revolution = new Revolution(points, 32, 30.0);
+
+Doc.add(revolution);
+```
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/revolution-01.png?raw=true">
+</div>
+
+<br/>
+The list of points can be replaced by a path.<br/><br/>
+
+```javascript
+var path = new Path([]);
+path.moveTo([0, 0.572]);
+path.lineTo([0, 0]);
+path.lineTo([0.051, 0]);
+path.bezierC([0.051, 0.063], [0.056, 0.118], [0.077, 0.148]);
+path.bezierC([0.102, 0.182], [0.11, 0.22], [0.088, 0.253]);
+path.bezierC([0.099, 0.263], [0.104, 0.27], [0.104, 0.286]);
+path.bezierC([0.104, 0.303], [0.099, 0.31], [0.088, 0.32]);
+path.bezierC([0.11, 0.352], [0.102, 0.39], [0.077, 0.424]);
+path.bezierC([0.056, 0.454], [0.051, 0.509], [0.051, 0.572]);
+path.lineTo([0, 0.572]);
+
+var revolution = new Revolution(path, 32, 30.0);
+
+Doc.add(revolution);
+```
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/revolution-02.png?raw=true">
+</div>
+
+<br/>
+It is possible to display a portion of a prism revolution using the <i>angle</i> method. The angle value must be entered in degrees.<br/><br/>
+
+```javascript
+var path = new Path([]);
+path.moveTo([0, 0.572]);
+path.lineTo([0, 0]);
+path.lineTo([0.051, 0]);
+path.bezierC([0.051, 0.063], [0.056, 0.118], [0.077, 0.148]);
+path.bezierC([0.102, 0.182], [0.11, 0.22], [0.088, 0.253]);
+path.bezierC([0.099, 0.263], [0.104, 0.27], [0.104, 0.286]);
+path.bezierC([0.104, 0.303], [0.099, 0.31], [0.088, 0.32]);
+path.bezierC([0.11, 0.352], [0.102, 0.39], [0.077, 0.424]);
+path.bezierC([0.056, 0.454], [0.051, 0.509], [0.051, 0.572]);
+path.lineTo([0, 0.572]);
+
+var revolution = new Revolution(path, 32, 30.0);
+revolution.angle(200.0);
+
+Doc.add(revolution);
+```
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/revolution-03.png?raw=true">
+</div>
+
 ## Extrude curve
 
-The <i>ExtrudeCurve</i> object takes 6 parameters when it is created: the path along which the ribbon is traced, the width of the ribbon, the height, the extrusion axis, the smoothing corner mode, the threshold angle to smooth corner.
+The <i>ExtrudeCurve</i> object takes 6 parameters when it is created: the path along which the ribbon is traced, the width of the ribbon, the height of the extrusion, the extrusion axis, the smoothing corner mode, the threshold angle to smooth corner.
 When the smoothing corner mode is 0 the corner retains its natural shape.<br/>
 
 ```javascript
@@ -684,7 +752,7 @@ Doc.add(extrusion);
 </div>
 
 <br/>
-When the smoothing corner mode is 1 the corner is beveled.<br/>
+When the smoothing corner mode is 1 the corner is beveled.<br/><br/>
 
 ```javascript
 var path = new Path([]);
@@ -739,67 +807,6 @@ Doc.add(extrusion);
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/extrudCurve-07.png?raw=true">
-</div>
-
-## Revolution
-
-The <i>Revolution</i> object takes 3 parameters when it is created: the list of points of the base polygon, the resolution and the smoothing angle (degrees).<br/>
-
-```javascript
-var points = [[0.5, 0.0], [0.75, 0.75], [1.0, 0.0]];
-
-var revolution = new Revolution(points, 32, 30.0);
-
-Doc.add(revolution);
-```
-
-<div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/revolution-01.png?raw=true">
-</div>
-
-```javascript
-var path = new Path([]);
-path.moveTo([0, 0.572]);
-path.lineTo([0, 0]);
-path.lineTo([0.051, 0]);
-path.bezierC([0.051, 0.063], [0.056, 0.118], [0.077, 0.148]);
-path.bezierC([0.102, 0.182], [0.11, 0.22], [0.088, 0.253]);
-path.bezierC([0.099, 0.263], [0.104, 0.27], [0.104, 0.286]);
-path.bezierC([0.104, 0.303], [0.099, 0.31], [0.088, 0.32]);
-path.bezierC([0.11, 0.352], [0.102, 0.39], [0.077, 0.424]);
-path.bezierC([0.056, 0.454], [0.051, 0.509], [0.051, 0.572]);
-path.lineTo([0, 0.572]);
-
-var revolution = new Revolution(path, 32, 30.0);
-
-Doc.add(revolution);
-```
-
-<div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/revolution-02.png?raw=true">
-</div>
-
-```javascript
-var path = new Path([]);
-path.moveTo([0, 0.572]);
-path.lineTo([0, 0]);
-path.lineTo([0.051, 0]);
-path.bezierC([0.051, 0.063], [0.056, 0.118], [0.077, 0.148]);
-path.bezierC([0.102, 0.182], [0.11, 0.22], [0.088, 0.253]);
-path.bezierC([0.099, 0.263], [0.104, 0.27], [0.104, 0.286]);
-path.bezierC([0.104, 0.303], [0.099, 0.31], [0.088, 0.32]);
-path.bezierC([0.11, 0.352], [0.102, 0.39], [0.077, 0.424]);
-path.bezierC([0.056, 0.454], [0.051, 0.509], [0.051, 0.572]);
-path.lineTo([0, 0.572]);
-
-var revolution = new Revolution(path, 32, 30.0);
-revolution.angle(200.0);
-
-Doc.add(revolution);
-```
-
-<div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/revolution-03.png?raw=true">
 </div>
 
 ## Pipe from curve
