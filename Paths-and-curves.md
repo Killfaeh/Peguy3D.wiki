@@ -27,7 +27,7 @@ C'est points peuvent aussi bien être des points 2D que des points 3D. Si vous e
 
 ## Polyline
 
-L'objet [i]Polyline[/i] prend un seul paramètre à sa création : une liste de points.<br/>
+L'objet <i>Polyline</i> prend un seul paramètre à sa création : une liste de points.<br/>
 Le polyline dessine des lignes droites entre chaque points passé en paramètre.<br/>
 Les points peuvent aussi bien être des points 2D que des points 3D. Si vous entrez des points 2D, la figure sera dessinée dans le plan xy.<br/>
 
