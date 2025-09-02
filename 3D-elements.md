@@ -583,7 +583,7 @@ It is possible to deform a prism using the <i>deltaX</i> and <i>deltaY</i> metho
 var prism = new Prism(1.0, 0.75, 2.0, 5);
 prism.angle(200.0);
 prism.deltaX(0.5);
-prism.deltaY(-0.25);
+prism.deltaY(0.25);
 
 Doc.add(prism);
 ```
@@ -599,7 +599,7 @@ You can delete internal fill plans using the <i>fill</i> method by passing it th
 var prism = new Prism(1.0, 0.75, 2.0, 5);
 prism.angle(200.0);
 prism.deltaX(0.5);
-prism.deltaY(-0.25);
+prism.deltaY(0.25);
 prism.fill(false);
 
 Doc.add(prism);
@@ -616,7 +616,7 @@ You can also remove the bottom cover using the <i>bottomClosed</i> method by pas
 var prism = new Prism(1.0, 0.75, 2.0, 5);
 prism.angle(200.0);
 prism.deltaX(0.5);
-prism.deltaY(-0.25);
+prism.deltaY(0.25);
 prism.fill(false);
 prism.bottomClosed(false);
 prism.topClosed(false);
@@ -755,7 +755,7 @@ Doc.add(prism);
 ```
 
 <div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/prismFromPolygon-06.png?raw=true">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/3Delements/prismFromPolygon-09.png?raw=true">
 </div>
 
 ## Prism revolution
