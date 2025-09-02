@@ -14,8 +14,8 @@
 8. [Pyramid](#pyramid)
 9. [Pyramid from polygon](#pyramid-from-polygon)
 10. [Prism revolution](#prism-revolution)
-11. [Extrude curve](#extrude-curve)
-12. [Revolution](#revolution)
+11. [Revolution](#revolution)
+12. [Extrude curve](#extrude-curve)
 13. [Pipe from curve](#pipe-from-curve)
 
 ## Sphere
