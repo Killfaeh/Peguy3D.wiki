@@ -15,3 +15,15 @@ Intro
 ## Polyline
 
 ## Path
+
+# Move to
+
+# Line to
+
+# Quadratic Bézier curve
+
+# Cubic Bézier curve
+
+# Arc
+
+# Close
