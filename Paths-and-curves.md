@@ -37,6 +37,12 @@ Les points peuvent aussi bien être des points 2D que des points 3D. Si vous ent
 
 ## Path
 
+L'objet <i>Path</i> est une courbe composite qui peut comporter une suite de ligne droite, d'arc d'ellipse et de courbes de Bézier.<br/>
+Il prend un seul paramètre : la liste de portions du chemin qui sont nommées "operations".<br/>
+Ces opérations peuvent être écrites sous 2 formes : sous forme de tableaux ou sous forme de fonctions.<br/>
+
+[2 exemples complets]
+
 ### Move to
 
 ### Line to
