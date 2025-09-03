@@ -88,6 +88,9 @@ La commande move to prend un seul paramètre : le point de départ du chemin.<br
 var path = new Path([]);
 path.moveTo([-0.5, -0.75, 0.0]);
 ```
+```javascript
+var path = new Path(['M', [-0.5, -0.75, 0.0]]);
+```
 
 ### Line to
 
