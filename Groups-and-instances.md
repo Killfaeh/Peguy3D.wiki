@@ -11,7 +11,22 @@
 
 ## Instance
 
+Les instances permettent d'afficher un même objet plusieurs fois à des positions et tailles différentes au lieu de créer plusieurs objets différents. Cela permet d'économiser de la mémoire.<br/>
+
+[Exemples]
+
 ## Group
+
+Les groupes permettent de regrouper un ensemble objets (ou groupes) et de leur appliquer des transformations en une seules fois.<br/><br/>
+
+Vous pouvez ajouter des objets à un groupe lors de sa création.<br/>
+
+[Exemple]
+
+<br/>
+Ou les ajouter après coup.<br/><br/>
+
+[Exemple]
 
 ## Stack
 
