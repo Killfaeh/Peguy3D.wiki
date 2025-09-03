@@ -2,6 +2,9 @@
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/icone-travaux.png?raw=true"></br>
 </div>
 
+Les transformations permettent de déplacer, faire pivoter ou même redimensionner des objets ou des groupes d'objets.<br/>
+Il existe 3 types de transformations : la translation, la rotation et le changement d'échelle.<br/>
+
 ## Table of Contents
 
 1. [Translation](#translation)
