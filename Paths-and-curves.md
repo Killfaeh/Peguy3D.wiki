@@ -26,7 +26,15 @@ La plupart des éléments 2D héritent de l'objet Path et peuvent donc aussi ser
 L'objet <i>Line</i> prend 2 paramètres à sa création : le point de départ et le point d'arrivé.<br/>
 C'est points peuvent aussi bien être des points 2D que des points 3D. Si vous entrez des points 2D, la ligne sera dessinée dans le plan xy.<br/>
 
-[Code]
+```javascript
+var line = new Line([-1.0, -1.0, 0.0], [1.0, 1.0, 1.0]);
+
+var profile = new Circle(0.1);
+
+var pipe = new PipeFromCurve(line, profile);
+
+Doc.add(pipe);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-03.png?raw=true"></br>
@@ -38,7 +46,15 @@ L'objet <i>Polyline</i> prend un seul paramètre à sa création : une liste de 
 Le polyline dessine des lignes droites entre chaque points passé en paramètre.<br/>
 Les points peuvent aussi bien être des points 2D que des points 3D. Si vous entrez des points 2D, la figure sera dessinée dans le plan xy.<br/>
 
-[Code]
+```javascript
+var polyline = new Polyline([[-1.0, -1.0, 0.5], [1.0, -1.0, 1.0], [0.0, 1.0, 1.5], [-1.0, -1.0, 2.0]]);
+
+var profile = new Circle(0.1);
+
+var pipe = new PipeFromCurve(polyline, profile);
+
+Doc.add(pipe);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-04.png?raw=true"></br>
@@ -68,13 +84,26 @@ Sous la forme tableau, le premier élément indique le type de commande.
 La commande move to sert à renseigner le point de départ d'un chemin. La première commande du chemin doit toujours être un "move to".<br/>
 La commande move to prend un seul paramètre : le point de départ du chemin.<br/>
 
-[Exemple]
+```javascript
+var path = new Path([]);
+path.moveTo([-0.5, -0.75, 0.0]);
+```
 
 ### Line to
 
 La commande line to sert à tracer une ligne droite entre le point d'arrivée de la commande précédente et le point d'arrivée renseigné avec cette commande. Elle prend un seul paramètre : le point d'arrivée.<br/>
 
-[Exemple]
+```javascript
+var path = new Path([]);
+path.moveTo([-0.5, -0.75, 0.0]);
+path.lineTo([0.5, 0.75, 2.0]);
+
+var profile = new Circle(0.1);
+
+var pipe = new PipeFromCurve(path, profile);
+
+Doc.add(pipe);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-07.png?raw=true"></br>
@@ -84,7 +113,17 @@ La commande line to sert à tracer une ligne droite entre le point d'arrivée de
 
 La commande courbe de Bézier quadratique prend 2 paramètres : le point de contrôle qui agit sur la courbure et le point d'arrivée. Le point de départ est le point d'arrivée de la commande précédente.<br/>
 
-[Exemple]
+```javascript
+var path = new Path([]);
+path.moveTo([-0.5, -0.75, 0.0]);
+path.bezierQ([1.0, -1.0, 1.0], [0.5, 0.75, 2.0]);
+
+var profile = new Circle(0.1);
+
+var pipe = new PipeFromCurve(path, profile);
+
+Doc.add(pipe);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-08.png?raw=true"></br>
@@ -94,7 +133,17 @@ La commande courbe de Bézier quadratique prend 2 paramètres : le point de cont
 
 La commande courbe de Bézier cubique prend 3 paramètres : les 2 points de contrôle qui agissent sur la courbure et le point d'arrivée. Le point de départ est le point d'arrivée de la commande précédente.<br/>
 
-[Exemple]
+```javascript
+var path = new Path([]);
+path.moveTo([-0.5, -0.75, 0.0]);
+path.bezierC([1.0, -1.0, 0.75], [-1.0, 1.0, 1.25], [0.5, 0.75, 2.0]);
+
+var profile = new Circle(0.1);
+
+var pipe = new PipeFromCurve(path, profile);
+
+Doc.add(pipe);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-09.png?raw=true"></br>
@@ -105,12 +154,20 @@ La commande courbe de Bézier cubique prend 3 paramètres : les 2 points de cont
 L'arc est une portion d'ellipse. C'est le type de commande le plus complexe.<br/>
 Il prend 5 paramètres : le premier est un tableau 2D qui renseigne le rayon en x et le rayon en y de l'ellipse, le second est un angle entrée en degrés qui renseigne le décale des axes de l'ellipse par rapport aux axes x et y, le troisième vaut 0 ou 1 et renseigne si on dessine la portion dont l'angle est inférieur à 180° (0) ou la portion dont l'angle est supérieur à 180°, le quatrième vaut 0 ou 1 et renseigne si on trace l'arc dans le sens anti-horaire (0) ou dans le sens horaire (1), et enfin, le cinquième paramètre est un point 2D ou 3D qui renseigne le point d'arrivé de l'arc.<br/>
 
-[Exemple de code]
-
 <br/>
 Exemple sans décalage des axes de l'ellipse.<br/><br/>
 
-[Exemple]
+```javascript
+var path = new Path([]);
+path.moveTo([-0.5, -0.75, 0.0]);
+path.arc([2.0, 1.0], 0, 0, 0, [0.5, 0.75, 0.0]);
+
+var profile = new Circle(0.1);
+
+var pipe = new PipeFromCurve(path, profile);
+
+Doc.add(pipe);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-10.png?raw=true"></br>
@@ -119,7 +176,17 @@ Exemple sans décalage des axes de l'ellipse.<br/><br/>
 <br/>
 Exemple avec décalage des axes de l'ellipse. Le paramètre 2 applique une rotation autour de l'axe z.<br/><br/>
 
-[Exemple]
+```javascript
+var path = new Path([]);
+path.moveTo([-0.5, -0.75, 0.0]);
+path.arc([2.0, 1.0], 20.0, 0, 0, [0.5, 0.75, 0.0]);
+
+var profile = new Circle(0.1);
+
+var pipe = new PipeFromCurve(path, profile);
+
+Doc.add(pipe);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-11.png?raw=true"></br>
@@ -133,7 +200,17 @@ Le paramètre 2 peut aussi être un tableau à 2 nombres : le premier renseigne 
 <br/>
 Exemple de portion dont l'angle est supérieur à 180°.<br/><br/>
 
-[Exemple]
+```javascript
+var path = new Path([]);
+path.moveTo([-0.5, -0.75, 0.0]);
+path.arc([2.0, 1.0], 0, 1, 0, [0.5, 0.75, 0.0]);
+
+var profile = new Circle(0.1);
+
+var pipe = new PipeFromCurve(path, profile);
+
+Doc.add(pipe);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-12.png?raw=true"></br>
@@ -142,7 +219,17 @@ Exemple de portion dont l'angle est supérieur à 180°.<br/><br/>
 <br/>
 Exemple de portion dessinée dans le sens horaire<br/><br/>
 
-[Exemple]
+```javascript
+var path = new Path([]);
+path.moveTo([-0.5, -0.75, 0.0]);
+path.arc([2.0, 1.0], 0, 0, 1, [0.5, 0.75, 0.0]);
+
+var profile = new Circle(0.1);
+
+var pipe = new PipeFromCurve(path, profile);
+
+Doc.add(pipe);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-13.png?raw=true"></br>
@@ -152,7 +239,18 @@ Exemple de portion dessinée dans le sens horaire<br/><br/>
 
 Si le dernier point d'arrivé du chemin ne coïncide pas avec le point de départ entré avec la commande move to, vous pouvez le fermer avec la commande close qui tracera automatiquement une ligne droite entre les deux.<br/>
 
-[Exemple de code]
+```javascript
+var path = new Path([]);
+path.moveTo([-0.5, -0.75, 0.0]);
+path.bezierQ([1.0, -1.0, 1.0], [0.5, 0.75, 2.0]);
+path.close();
+
+var profile = new Circle(0.1);
+
+var pipe = new PipeFromCurve(path, profile);
+
+Doc.add(pipe);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-14.png?raw=true"></br>
