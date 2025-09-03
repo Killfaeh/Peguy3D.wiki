@@ -282,7 +282,7 @@ L'idée de base lorsque j'ai créé cet objet, c'était de pouvoir empiler les �
 Vous pouvez créer automatiquement des instances sur la base d'une liste de points avec la méthode instancesToPoints que possèdent tous les objets affichables.<br/>
 
 ```javascript
-var sphere = Sphere(0.5);
+var sphere = new Sphere(0.5);
 
 var points = [[-1.0, -1.0, -1.0], [1.0, -1.0, -1.0], [1.0, 1.0, -1.0], [-1.0, 1.0, -1.0],
 				[-1.0, -1.0, 1.0], [1.0, -1.0, 1.0], [1.0, 1.0, 1.0], [-1.0, 1.0, 1.0]];
