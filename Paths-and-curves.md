@@ -4,11 +4,15 @@
 
 Les chemins et autres éléments de type courbe ne sont pas des éléments affichables mais servent de guide pour dessiner d'autres formes (comme des extrusions, des révolutions ou des tuyaux...).
 
-[Captures d'exemples]
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-01.jpg?raw=true"></br>
+</div>
 
 La plupart des éléments 2D héritent de l'objet Path et peuvent donc aussi servir de guide pour dessiner des éléments 3D (comme le cercle, l'ellipse ou le carré...).
 
-[Captures d'exemples]
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-02.jpg?raw=true"></br>
+</div>
 
 ## Table of Contents
 
@@ -23,7 +27,9 @@ C'est points peuvent aussi bien être des points 2D que des points 3D. Si vous e
 
 [Code]
 
-[Capture]
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-03.jpg?raw=true"></br>
+</div>
 
 ## Polyline
 
@@ -33,7 +39,9 @@ Les points peuvent aussi bien être des points 2D que des points 3D. Si vous ent
 
 [Code]
 
-[Capture]
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-04.jpg?raw=true"></br>
+</div>
 
 ## Path
 
@@ -42,7 +50,17 @@ Il prend un seul paramètre : la liste de portions du chemin qui sont nommées "
 Ces commandes peuvent être écrites sous 2 formes : sous forme de tableaux ou sous forme de fonctions.<br/>
 Sous la forme tableau, le premier élément indique le type de commande.
 
-[2 exemples complets]
+[Code]
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-05.jpg?raw=true"></br>
+</div>
+
+[Code]
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-06.jpg?raw=true"></br>
+</div>
 
 ### Move to
 
@@ -51,11 +69,19 @@ La commande move to prend un seul paramètre : le point de départ du chemin.<br
 
 [Exemple]
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-07.jpg?raw=true"></br>
+</div>
+
 ### Line to
 
 La commande line to sert à tracer une ligne droite entre le point d'arrivée de la commande précédente et le point d'arrivée renseigné avec cette commande. Elle prend un seul paramètre : le point d'arrivée.<br/>
 
 [Exemple]
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-08.jpg?raw=true"></br>
+</div>
 
 ### Quadratic Bézier curve
 
@@ -63,11 +89,19 @@ La commande courbe de Bézier quadratique prend 2 paramètres : le point de cont
 
 [Exemple]
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-09.jpg?raw=true"></br>
+</div>
+
 ### Cubic Bézier curve
 
 La commande courbe de Bézier cubique prend 3 paramètres : les 2 points de contrôle qui agissent sur la courbure et le point d'arrivée. Le point de départ est le point d'arrivée de la commande précédente.<br/>
 
 [Exemple]
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-10.jpg?raw=true"></br>
+</div>
 
 ### Arc
 
@@ -76,15 +110,27 @@ Il prend 5 paramètres : le premier est un tableau 2D qui renseigne le rayon en 
 
 [Exemple de code]
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-11.jpg?raw=true"></br>
+</div>
+
 <br/>
 Exemple sans décalage des axes de l'ellipse.<br/><br/>
 
 [Exemple]
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-12.jpg?raw=true"></br>
+</div>
+
 <br/>
 Exemple avec décalage des axes de l'ellipse. Le paramètre 2 applique une rotation autour de l'axe z.<br/><br/>
 
 [Exemple]
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-13.jpg?raw=true"></br>
+</div>
 
 <!--<br/>
 Le paramètre 2 peut aussi être un tableau à 2 nombres : le premier renseigne la rotation de l'ellipse autour de l'axe z, le second renseigne la rotation autour de l'axe constitué par le point de départ et le point d'arrivée.<br/><br/>
@@ -96,23 +142,43 @@ Exemple de portion dont l'angle est inférieur à 180°.<br/><br/>
 
 [Exemple]
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-14.jpg?raw=true"></br>
+</div>
+
 <br/>
 Exemple de portion dont l'angle est supérieur à 180°.<br/><br/>
 
 [Exemple]
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-15.jpg?raw=true"></br>
+</div>
 
 <br/>
 Exemple de portion dessinée dans le sens anti-horaire<br/><br/>
 
 [Exemple]
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-16.jpg?raw=true"></br>
+</div>
+
 <br/>
 Exemple de portion dessinée dans le sens horaire<br/><br/>
 
 [Exemple]
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-17.jpg?raw=true"></br>
+</div>
 
 ### Close
 
 Si le dernier point d'arrivé du chemin ne coïncide pas avec le point de départ entré avec la commande move to, vous pouvez le fermer avec la commande close qui tracera automatiquement une ligne droite entre les deux.<br/>
 
 [Exemple de code]
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-18.jpg?raw=true"></br>
+</div>
