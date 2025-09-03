@@ -86,10 +86,10 @@ Exemple avec décalage des axes de l'ellipse. Le paramètre 2 applique une rotat
 
 [Exemple]
 
-<br/>
+<!--<br/>
 Le paramètre 2 peut aussi être un tableau à 2 nombres : le premier renseigne la rotation de l'ellipse autour de l'axe z, le second renseigne la rotation autour de l'axe constitué par le point de départ et le point d'arrivée.<br/><br/>
 
-[Exemple]
+[Exemple]-->
 
 <br/>
 Exemple de portion dont l'angle est inférieur à 180°.<br/><br/>
