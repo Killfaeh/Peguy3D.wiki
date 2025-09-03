@@ -5,6 +5,7 @@
 Les transformations permettent de déplacer, faire pivoter ou même redimensionner des objets ou des groupes d'objets.<br/>
 Il existe 3 types de transformations : la translation, la rotation et le changement d'échelle.<br/>
 Les transformation se présentent sous forme d'objets que l'on peut ajouter au objets ou groupes via la méthode add.<br/>
+Vous pouvez cumuler autant de transformations que vous voulez sur un même objet ou un même groupe.
 
 ## Table of Contents
 
