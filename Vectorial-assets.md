@@ -1,3 +1,7 @@
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/icone-travaux.png?raw=true">
+</div>
+
 ## Old
 
 In the Assets menu, you can open and manage the vectors assets library.</br>
@@ -24,3 +28,20 @@ Click on the Ok button and the instruction which builds a 3D object from your ve
 
 ## New
 
+## Manage assets
+
+## Insert code
+
+### Polygon
+
+```javascript
+var circle = new Circle(1.0);
+
+Doc.add(circle);
+```
+
+### Path
+
+### Extrusion
+
+### Revolution
