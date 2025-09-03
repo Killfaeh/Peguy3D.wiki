@@ -51,7 +51,7 @@ Ferrer du côté négatif.<br/><br/>
 [exemple]
 
 <br/>
-Centrer.<br/>
+Centrer.<br/><br/>
 
 [Exemple]
 
