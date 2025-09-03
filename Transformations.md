@@ -18,7 +18,13 @@ Vous pouvez cumuler autant de transformations que vous voulez sur un même objet
 
 L'objet Translation prend 3 paramètres : le déplacement le long de l'axe x, le déplacement le long de l'axe y et le déplacement le long de l'axe z.<br/>
 
-[Exemple]
+```javascript
+var cube = new Cube(1.0);
+
+cube.add(new Translation(0.5, 0.75, 1.5));
+
+Doc.add(cube);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Transformations/transformations-01.png?raw=true"></br>
@@ -28,7 +34,13 @@ L'objet Translation prend 3 paramètres : le déplacement le long de l'axe x, le
 
 L'objet rotation prend 2 paramètres : l'angle de rotation (en degrés) et l'axe autour duquel effectuer la rotation.<br/>
 
-[Exemple]
+```javascript
+var cube = new Cube(1.0);
+
+cube.add(new Rotation(45.0, 'z'));
+
+Doc.add(cube);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Transformations/transformations-02.png?raw=true"></br>
@@ -37,7 +49,13 @@ L'objet rotation prend 2 paramètres : l'angle de rotation (en degrés) et l'axe
 <br/>
 Rotation autour de l'axe y.<br/><br/>
 
-[Exemple]
+```javascript
+var cube = new Cube(1.0);
+
+cube.add(new Rotation(45.0, 'y'));
+
+Doc.add(cube);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Transformations/transformations-03.png?raw=true"></br>
@@ -46,7 +64,13 @@ Rotation autour de l'axe y.<br/><br/>
 <br/>
 Rotation autour de l'axe x.<br/><br/>
 
-[Exemple]
+```javascript
+var cube = new Cube(1.0);
+
+cube.add(new Rotation(45.0, 'x'));
+
+Doc.add(cube);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Transformations/transformations-04.png?raw=true"></br>
@@ -58,7 +82,13 @@ L'objet Scale peut prendre un ou 3 paramètres.<br/><br/>
 
 Si vous n'entrer qu'un seul paramètre, le même redimensionnement sera appliqué sur les trois axes (x, y et z).<br/>
 
-[Exemple]
+```javascript
+var cube = new Cube(1.0);
+
+cube.add(new Scale(2.0));
+
+Doc.add(cube);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Transformations/transformations-05.png?raw=true"></br>
@@ -67,7 +97,13 @@ Si vous n'entrer qu'un seul paramètre, le même redimensionnement sera appliqu�
 <br/>
 Si vous entrez 3 paramètres, le première renseigne la mise à l'échelle selon l'axe x, le second renseigne la mise à l'échelle selon l'axe y et le troisième renseigne la mise à l'échelle selon l'axe z.<br/><br/>
 
-[Exemple]
+```javascript
+var cube = new Cube(1.0);
+
+cube.add(new Scale(0.5, 2.0, 0.75));
+
+Doc.add(cube);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Transformations/transformations-06.png?raw=true"></br>
@@ -79,7 +115,26 @@ Les transformations ne sont pas applicable uniquement aux objets. Elles peuvent 
 
 Cas d'un groupe.<br/>
 
-[Exemple]
+```javascript
+var cube = new Cube(1.0);
+cube.add(new Translation(2.0, 2.0, 0.0));
+
+var sphere = new Sphere(1.0);
+sphere.add(new Translation(2.0, -2.0, 0.0));
+
+var cylinder = new Cylinder(1.0, 0.75, 2.0);
+cylinder.add(new Translation(-2.0, -2.0, 0.0));
+
+var cone = new Cone(1.0, 2.0);
+cone.add(new Translation(-2.0, 2.0, 0.0));
+
+var group = new Group([cube, sphere, cylinder, cone]);
+
+group.add(new Translation(0.0, 0.0, 1.0));
+group.add(new Scale(0.5, 0.25, 0.75));
+
+Doc.add(group);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Transformations/transformations-07.png?raw=true"></br>
@@ -88,7 +143,25 @@ Cas d'un groupe.<br/>
 <br/>
 Cas du document entier.<br/><br/>
 
-[Exemple]
+```javascript
+var cube = new Cube(1.0);
+cube.add(new Translation(2.0, 2.0, 0.0));
+
+var sphere = new Sphere(1.0);
+sphere.add(new Translation(2.0, -2.0, 0.0));
+
+var cylinder = new Cylinder(1.0, 0.75, 2.0);
+cylinder.add(new Translation(-2.0, -2.0, 0.0));
+
+var cone = new Cone(1.0, 2.0);
+cone.add(new Translation(-2.0, 2.0, 0.0));
+
+Doc.add([cube, sphere, cylinder, cone]);
+
+Doc.add(new Translation(0.0, 0.0, 1.0));
+Doc.add(new Scale(0.5, 0.25, 0.75));
+
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Transformations/transformations-08.png?raw=true"></br>
