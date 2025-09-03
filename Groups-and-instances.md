@@ -30,4 +30,39 @@ Ou les ajouter après coup.<br/><br/>
 
 ## Stack
 
+L'objet Stack est une sorte de groupe qui a la particularité d'empiler automatiquement les objets que vous lui passez en paramètre.<br/>
+Il prend 3 paramètres : la liste des objets à empiler, l'axe le long duquel effectuer l'empilement et un drapeau qui indique comment ferrer l'empilement (-1 : côté négatif, 0 centré, 1: côté positif).<br/><br/>
+
+[Exemple]
+
+<br/>
+Il est possible d'ajouter les éléments après la création de l'objet Stack.<br/><br/>
+
+[Exemple]
+
+<br/>
+Vous pouvez appliquer des transformations sur un objet Stack comme sur n'importe quel groupe.<br/><br/>
+
+[Exemple]
+
+<br/>
+Ferrer du côté négatif.<br/><br/>
+
+[exemple]
+
+<br/>
+Centrer.<br/>
+
+[Exemple]
+
+<br/>
+Aligner le long de l'axe x.<br/><br/>
+
+[Exemple]
+
+<br/>
+Aligner le long de l'axe y.<br/><br/>
+
+[Exemple]
+
 ## Create instances on each point of a list
