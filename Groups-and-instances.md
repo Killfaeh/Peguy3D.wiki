@@ -13,7 +13,17 @@
 
 Les instances permettent d'afficher un même objet plusieurs fois à des positions et tailles différentes au lieu de créer plusieurs objets différents. Cela permet d'économiser de la mémoire.<br/>
 
-[Exemples]
+```javascript
+var sphere = Sphere(0.5);
+
+var instance1 = new Instance(sphere);
+instance1.add(new Translation(-1.0, -1.0, 0.0));
+Doc.add(instance1);
+
+var instance2 = new Instance(sphere);
+instance2.add(new Translation(1.0, 1.0, 0.0));
+Doc.add(instance2);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-01.png?raw=true"></br>
@@ -25,16 +35,43 @@ Les groupes permettent de regrouper un ensemble objets (ou groupes) et de leur a
 
 Vous pouvez ajouter des objets à un groupe lors de sa création.<br/>
 
-[Exemple]
+```javascript
+var sphere = Sphere(0.5);
+
+var instance1 = new Instance(sphere);
+instance1.add(new Translation(-1.0, -1.0, 0.0));
+
+var instance2 = new Instance(sphere);
+instance2.add(new Translation(1.0, 1.0, 0.0));
+
+var group = new Group([instance1, instance2]);
+
+group.add(new Translation(0.0, 0.0, 2.0));
+Doc.add(group);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-02.png?raw=true"></br>
 </div>
 
 <br/>
-Ou les ajouter après coup.<br/><br/>
+Ou les ajouter dans un second temps.<br/><br/>
 
-[Exemple]
+```javascript
+var sphere = Sphere(0.5);
+
+var instance1 = new Instance(sphere);
+instance1.add(new Translation(-1.0, -1.0, 0.0));
+
+var instance2 = new Instance(sphere);
+instance2.add(new Translation(1.0, 1.0, 0.0));
+
+var group = new Group();
+group.add(instance1);
+group.add(instance2);
+group.add(new Translation(0.0, 0.0, 2.0));
+Doc.add(group);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-03.png?raw=true"></br>
@@ -45,7 +82,15 @@ Ou les ajouter après coup.<br/><br/>
 L'objet Stack est une sorte de groupe qui a la particularité d'empiler automatiquement les objets que vous lui passez en paramètre.<br/>
 Il prend 3 paramètres : la liste des objets à empiler, l'axe le long duquel effectuer l'empilement et un drapeau qui indique comment ferrer l'empilement (-1 : côté négatif, 0 centré, 1: côté positif).<br/><br/>
 
-[Exemple]
+```javascript
+var cube = new Cube(1.0);
+var sphere = new Sphere(0.5);
+var cone = new Cone(1.0, 1.0);
+
+var stack = new Stack([cube, sphere, cone], "z", 1);
+
+Doc.add(stack);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-04.png?raw=true"></br>
@@ -54,7 +99,28 @@ Il prend 3 paramètres : la liste des objets à empiler, l'axe le long duquel ef
 <br/>
 Il est possible d'ajouter les éléments après la création de l'objet Stack.<br/><br/>
 
-[Exemple]
+```javascript
+var cube = new Cube(1.0);
+var sphere = new Sphere(0.5);
+var cone = new Cone(1.0, 1.0);
+
+var stack = new Stack([], "z", 1);
+stack.add(cube);
+stack.add(sphere);
+stack.add(cone);
+
+Doc.add(stack);
+```
+```javascript
+var cube = new Cube(1.0);
+var sphere = new Sphere(0.5);
+var cone = new Cone(1.0, 1.0);
+
+var stack = new Stack([], "z", 1);
+stack.add([cube, sphere, cone]);
+
+Doc.add(stack);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-05.png?raw=true"></br>
@@ -63,7 +129,17 @@ Il est possible d'ajouter les éléments après la création de l'objet Stack.<b
 <br/>
 Vous pouvez appliquer des transformations sur un objet Stack comme sur n'importe quel groupe.<br/><br/>
 
-[Exemple]
+```javascript
+var cube = new Cube(1.0);
+var sphere = new Sphere(0.5);
+var cone = new Cone(1.0, 1.0);
+
+var stack = new Stack([cube, sphere, cone], "z", 1);
+
+stack.add(new Translation(0.0, 0.0, 1.0));
+
+Doc.add(stack);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-06.png?raw=true"></br>
@@ -72,7 +148,15 @@ Vous pouvez appliquer des transformations sur un objet Stack comme sur n'importe
 <br/>
 Ferrer du côté négatif.<br/><br/>
 
-[exemple]
+```javascript
+var cube = new Cube(1.0);
+var sphere = new Sphere(0.5);
+var cone = new Cone(1.0, 1.0);
+
+var stack = new Stack([cube, sphere, cone], "z", -1);
+
+Doc.add(stack);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-07.png?raw=true"></br>
@@ -81,7 +165,15 @@ Ferrer du côté négatif.<br/><br/>
 <br/>
 Centrer.<br/><br/>
 
-[Exemple]
+```javascript
+var cube = new Cube(1.0);
+var sphere = new Sphere(0.5);
+var cone = new Cone(1.0, 1.0);
+
+var stack = new Stack([cube, sphere, cone], "z", 0);
+
+Doc.add(stack);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-08.png?raw=true"></br>
@@ -90,7 +182,15 @@ Centrer.<br/><br/>
 <br/>
 Aligner le long de l'axe x.<br/><br/>
 
-[Exemple]
+```javascript
+var cube = new Cube(1.0);
+var sphere = new Sphere(0.5);
+var cone = new Cone(1.0, 1.0);
+
+var stack = new Stack([cube, sphere, cone], "x", 1);
+
+Doc.add(stack);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-09.png?raw=true"></br>
@@ -99,7 +199,15 @@ Aligner le long de l'axe x.<br/><br/>
 <br/>
 Aligner le long de l'axe y.<br/><br/>
 
-[Exemple]
+```javascript
+var cube = new Cube(1.0);
+var sphere = new Sphere(0.5);
+var cone = new Cone(1.0, 1.0);
+
+var stack = new Stack([cube, sphere, cone], "y", 1);
+
+Doc.add(stack);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-10.png?raw=true"></br>
@@ -108,7 +216,59 @@ Aligner le long de l'axe y.<br/><br/>
 <br/>
 Il est possible d'ajouter des groupes à l'objet Stack. Chaque groupe sera traiter comme un objet à part entière.<br/><br/>
 
-[Exemple]
+```javascript
+var objectsList = [];
+
+var outerRadius = 3.0;
+
+// Stairs
+
+var n = 5;
+
+for (var i = 0; i < n; i++)
+{
+	var radius = outerRadius - i*0.05;
+	var cylinder = new Cylinder(radius, radius, 0.05);
+	objectsList.push(cylinder);
+}
+
+// Columns
+
+var columnsGroup = new Group();
+
+var nbColumns = 20;
+var height = 2.0
+var columnRadius = 0.15;
+
+var circle = new Circle(outerRadius - n*0.05 - columnRadius);
+var points = circle.samplePoints(nbColumns);
+var column = new Cylinder(columnRadius, columnRadius, height);
+var columns = column.instancesToPoints(points);
+columnsGroup.add(columns);
+objectsList.push(columnsGroup);
+
+// Roof
+
+var radius = outerRadius - (n-2)*0.05;
+var cylinder = new Cylinder(radius, radius, 0.05);
+objectsList.push(cylinder);
+
+radius = outerRadius - n*0.05;
+
+var path = new Path([]);
+path.moveTo([radius, 0.0]);
+path.arc([radius, radius], 0, 0, 0, [0.0, radius]);
+path.lineTo([0.0, 0.0]);
+path.close();
+
+var revolution = new Revolution(path, 64, 30.0);
+
+objectsList.push(revolution);
+
+var stack = new Stack(objectsList, 'z', 1);
+
+Doc.add(stack);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-11.png?raw=true"></br>
@@ -121,7 +281,16 @@ L'idée de base lorsque j'ai créé cet objet, c'était de pouvoir empiler les �
 
 Vous pouvez créer automatiquement des instances sur la base d'une liste de points avec la méthode instancesToPoints que possèdent tous les objets affichables.<br/>
 
-[Exemple]
+```javascript
+var sphere = Sphere(0.5);
+
+var points = [[-1.0, -1.0, -1.0], [1.0, -1.0, -1.0], [1.0, 1.0, -1.0], [-1.0, 1.0, -1.0],
+				[-1.0, -1.0, 1.0], [1.0, -1.0, 1.0], [1.0, 1.0, 1.0], [-1.0, 1.0, 1.0]];
+
+var spheres = sphere.instancesToPoints(points);
+
+Doc.add(spheres);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-12.png?raw=true"></br>
