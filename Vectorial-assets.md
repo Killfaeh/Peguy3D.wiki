@@ -30,9 +30,29 @@ Click on the Ok button and the instruction which builds a 3D object from your ve
 
 ## Manage assets
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-01.png?raw=true">
+</div>
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-02.png?raw=true">
+</div>
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-03.png?raw=true">
+</div>
+
 ## Insert code
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-04.png?raw=true">
+</div>
+
 ### Polygon
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-05.png?raw=true">
+</div>
 
 <br/>
 Inserted code.<br/><br/>
@@ -42,6 +62,10 @@ var polygon = new Polygon();
 
 polygon.loadFromAsset("1703159553020", "17031595530264");
 ```
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-06.png?raw=true">
+</div>
 
 <br/>
 Inserted code.<br/><br/>
@@ -59,6 +83,10 @@ wire.bezierC([308.2164, 104.925], [393.4054, 34.94500000000001], [430.0474000000
 
 ### Path
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-07.png?raw=true">
+</div>
+
 <br/>
 Inserted code.<br/><br/>
 
@@ -69,6 +97,10 @@ path.loadFromAsset("1703159553020", "17031595530264");
 
 path.close();
 ```
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-08.png?raw=true">
+</div>
 
 <br/>
 Inserted code.<br/><br/>
@@ -86,6 +118,10 @@ wire.bezierC([308.2164, 104.925], [393.4054, 34.94500000000001], [430.0474000000
 
 ### Extrusion
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-09.png?raw=true">
+</div>
+
 <br/>
 Inserted code.<br/><br/>
 
@@ -94,6 +130,10 @@ var extrusion = new Extrusion([], 2.0, "z");
 
 extrusion.loadFromAsset("1703159553020", "17031595530264");
 ```
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-10.png?raw=true">
+</div>
 
 <br/>
 Inserted code.<br/><br/>
@@ -113,6 +153,10 @@ var extrusion = new Extrusion(wire.samplePoints(), 2.0, "z");
 
 ### Revolution
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-11.png?raw=true">
+</div>
+
 <br/>
 Inserted code.<br/><br/>
 
@@ -121,6 +165,10 @@ var revolution = new Revolution([], 32, 30.0);
 
 revolution.loadFromAsset("1703159553020", "17031595530264");
 ```
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-12.png?raw=true">
+</div>
 
 <br/>
 Inserted code.<br/><br/>
