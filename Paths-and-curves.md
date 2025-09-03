@@ -46,11 +46,28 @@ Sous la forme tableau, le premier élément indique le type de commande.
 
 ### Move to
 
+La commande move to sert à renseigner le point de départ d'un chemin. La première commande du chemin doit toujours être un "move to".<br/>
+La commande move to prend un seul paramètre : le point de départ du chemin.<br/>
+
+[Exemple]
+
 ### Line to
+
+La commande line to sert à tracer une ligne droite entre le point d'arrivée de la commande précédente et le point d'arrivée renseigné avec cette commande. Elle prend un seul paramètre : le point d'arrivée.<br/>
+
+[Exemple]
 
 ### Quadratic Bézier curve
 
+La commande courbe de Bézier quadratique prend 2 paramètres : le point de contrôle qui agit sur la courbure et le point d'arrivée. Le point de départ est le point d'arrivée de la commande précédente.<br/>
+
+[Exemple]
+
 ### Cubic Bézier curve
+
+La commande courbe de Bézier cubique prend 3 paramètres : les 2 points de contrôle qui agissent sur la courbure et le point d'arrivée. Le point de départ est le point d'arrivée de la commande précédente.<br/>
+
+[Exemple]
 
 ### Arc
 
