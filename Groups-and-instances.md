@@ -70,6 +70,9 @@ Il est possible d'ajouter des groupes à l'objet Stack. Chaque groupe sera trait
 
 [Exemple]
 
+<br/>
+L'idée de base lorsque j'ai créé cet objet, c'était de pouvoir empiler les étages d'une tour rapidement.
+
 ## Create instances on each point of a list
 
 Vous pouvez créer automatiquement des instances sur la base d'une liste de points avec la méthode instancesToPoints que possèdent tous les objets affichables.<br/>
