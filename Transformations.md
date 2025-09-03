@@ -11,9 +11,41 @@ Les transformation se présentent sous forme d'objets que l'on peut ajouter au o
 1. [Translation](#translation)
 2. [Rotation](#rotation)
 3. [Scale](#scale)
+4. [Appliquer les transformations à un groupe ou au document](#appliquer-les-transformations-à-un-groupe-ou-au-document)
 
 ## Translation
 
+L'objet Translation prend 3 paramètres : le déplacement le long de l'axe x, le déplacement le long de l'axe y et le déplacement le long de l'axe z.<br/>
+
+[Exemple]
+
 ## Rotation
 
+L'objet rotation prend 2 paramètres : l'angle de rotation (en degrés) et l'axe autour duquel effectuer la rotation.<br/>
+
+[Exemple]
+
+<br/>
+Rotation autour de l'axe y.<br/><br/>
+
+[Exemple]
+
+<br/>
+Rotation autour de l'axe x.<br/><br/>
+
+[Exemple]
+
 ## Scale
+
+L'objet Scale peut prendre un ou 3 paramètres.<br/><br/>
+
+Si vous n'entrer qu'un seul paramètre, le même redimensionnement sera appliqué sur les trois axes (x, y et z).<br/>
+
+[Exemple]
+
+<br/>
+Si vous entrez 3 paramètres, le première renseigne la mise à l'échelle selon l'axe x, le second renseigne la mise à l'échelle selon l'axe y et le troisième renseigne la mise à l'échelle selon l'axe z.<br/><br/>
+
+[Exemple]
+
+## Appliquer les transformations à un groupe ou au document
