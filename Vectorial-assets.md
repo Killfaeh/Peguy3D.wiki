@@ -34,11 +34,17 @@ Click on the Ok button and the instruction which builds a 3D object from your ve
 
 ### Polygon
 
+<br/>
+Inserted code.<br/><br/>
+
 ```javascript
 var polygon = new Polygon();
 
 polygon.loadFromAsset("1703159553020", "17031595530264");
 ```
+
+<br/>
+Inserted code.<br/><br/>
 
 ```javascript
 var wire = new Path([]);
@@ -53,6 +59,9 @@ wire.bezierC([308.2164, 104.925], [393.4054, 34.94500000000001], [430.0474000000
 
 ### Path
 
+<br/>
+Inserted code.<br/><br/>
+
 ```javascript
 var path = new Path();
 
@@ -60,6 +69,9 @@ path.loadFromAsset("1703159553020", "17031595530264");
 
 path.close();
 ```
+
+<br/>
+Inserted code.<br/><br/>
 
 ```javascript
 var wire = new Path([]);
@@ -74,11 +86,17 @@ wire.bezierC([308.2164, 104.925], [393.4054, 34.94500000000001], [430.0474000000
 
 ### Extrusion
 
+<br/>
+Inserted code.<br/><br/>
+
 ```javascript
 var extrusion = new Extrusion([], 2.0, "z");
 
 extrusion.loadFromAsset("1703159553020", "17031595530264");
 ```
+
+<br/>
+Inserted code.<br/><br/>
 
 ```javascript
 var wire = new Path([]);
@@ -95,11 +113,17 @@ var extrusion = new Extrusion(wire.samplePoints(), 2.0, "z");
 
 ### Revolution
 
+<br/>
+Inserted code.<br/><br/>
+
 ```javascript
 var revolution = new Revolution([], 32, 30.0);
 
 revolution.loadFromAsset("1703159553020", "17031595530264");
 ```
+
+<br/>
+Inserted code.<br/><br/>
 
 ```javascript
 var wire = new Path([]);
