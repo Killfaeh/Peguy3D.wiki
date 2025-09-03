@@ -131,7 +131,7 @@ Le paramètre 2 peut aussi être un tableau à 2 nombres : le premier renseigne 
 [Exemple]-->
 
 <br/>
-Exemple de portion dont l'angle est inférieur à 180°.<br/><br/>
+Exemple de portion dont l'angle est supérieur à 180°.<br/><br/>
 
 [Exemple]
 
@@ -140,30 +140,12 @@ Exemple de portion dont l'angle est inférieur à 180°.<br/><br/>
 </div>
 
 <br/>
-Exemple de portion dont l'angle est supérieur à 180°.<br/><br/>
-
-[Exemple]
-
-<div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-13.png?raw=true"></br>
-</div>
-
-<br/>
-Exemple de portion dessinée dans le sens anti-horaire<br/><br/>
-
-[Exemple]
-
-<div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-14.png?raw=true"></br>
-</div>
-
-<br/>
 Exemple de portion dessinée dans le sens horaire<br/><br/>
 
 [Exemple]
 
 <div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-15.png?raw=true"></br>
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-13.png?raw=true"></br>
 </div>
 
 ### Close
@@ -173,5 +155,5 @@ Si le dernier point d'arrivé du chemin ne coïncide pas avec le point de dépar
 [Exemple de code]
 
 <div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-16.png?raw=true"></br>
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-14.png?raw=true"></br>
 </div>
