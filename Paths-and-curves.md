@@ -9,7 +9,7 @@ Les chemins et autres éléments de type courbe ne sont pas des éléments affic
 </div>
 
 <br/>
-La plupart des éléments 2D héritent de l'objet Path et peuvent donc aussi servir de guide pour dessiner des éléments 3D (comme le cercle, l'ellipse ou le carré...).
+La plupart des éléments 2D héritent de l'objet Path et peuvent donc aussi servir de guide pour dessiner des éléments 3D (comme le cercle, l'ellipse ou le carré...).<br/><br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-02.jpg?raw=true"></br>
