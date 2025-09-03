@@ -89,7 +89,7 @@ var path = new Path([]);
 path.moveTo([-0.5, -0.75, 0.0]);
 ```
 ```javascript
-var path = new Path(['M', [-0.5, -0.75, 0.0]]);
+var path = new Path([['M', [-0.5, -0.75, 0.0]]]);
 ```
 
 ### Line to
@@ -100,6 +100,16 @@ La commande line to sert à tracer une ligne droite entre le point d'arrivée de
 var path = new Path([]);
 path.moveTo([-0.5, -0.75, 0.0]);
 path.lineTo([0.5, 0.75, 2.0]);
+
+var profile = new Circle(0.1);
+
+var pipe = new PipeFromCurve(path, profile);
+
+Doc.add(pipe);
+```
+```javascript
+var path = new Path([['M', [-0.5, -0.75, 0.0]], 
+                     ['L', [0.5, 0.75, 2.0]]]);
 
 var profile = new Circle(0.1);
 
@@ -127,6 +137,16 @@ var pipe = new PipeFromCurve(path, profile);
 
 Doc.add(pipe);
 ```
+```javascript
+var path = new Path([['M', [-0.5, -0.75, 0.0]], 
+                     ['Q', [1.0, -1.0, 1.0], [0.5, 0.75, 2.0]]]);
+
+var profile = new Circle(0.1);
+
+var pipe = new PipeFromCurve(path, profile);
+
+Doc.add(pipe);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-08.png?raw=true"></br>
@@ -140,6 +160,16 @@ La commande courbe de Bézier cubique prend 3 paramètres : les 2 points de cont
 var path = new Path([]);
 path.moveTo([-0.5, -0.75, 0.0]);
 path.bezierC([1.0, -1.0, 0.75], [-1.0, 1.0, 1.25], [0.5, 0.75, 2.0]);
+
+var profile = new Circle(0.1);
+
+var pipe = new PipeFromCurve(path, profile);
+
+Doc.add(pipe);
+```
+```javascript
+var path = new Path([['M', [-0.5, -0.75, 0.0]], 
+                     ['C', [1.0, -1.0, 0.75], [-1.0, 1.0, 1.25], [0.5, 0.75, 2.0]]]);
 
 var profile = new Circle(0.1);
 
@@ -171,6 +201,16 @@ var pipe = new PipeFromCurve(path, profile);
 
 Doc.add(pipe);
 ```
+```javascript
+var path = new Path([['M', [-0.5, -0.75, 0.0]], 
+                     ['A', [2.0, 1.0], 0, 0, 0, [0.5, 0.75, 0.0]]]);
+
+var profile = new Circle(0.1);
+
+var pipe = new PipeFromCurve(path, profile);
+
+Doc.add(pipe);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-10.png?raw=true"></br>
@@ -183,6 +223,16 @@ Exemple avec décalage des axes de l'ellipse. Le paramètre 2 applique une rotat
 var path = new Path([]);
 path.moveTo([-0.5, -0.75, 0.0]);
 path.arc([2.0, 1.0], 20.0, 0, 0, [0.5, 0.75, 0.0]);
+
+var profile = new Circle(0.1);
+
+var pipe = new PipeFromCurve(path, profile);
+
+Doc.add(pipe);
+```
+```javascript
+var path = new Path([['M', [-0.5, -0.75, 0.0]], 
+                     ['A', [2.0, 1.0], 20.0, 0, 0, [0.5, 0.75, 0.0]]]);
 
 var profile = new Circle(0.1);
 
@@ -214,6 +264,16 @@ var pipe = new PipeFromCurve(path, profile);
 
 Doc.add(pipe);
 ```
+```javascript
+var path = new Path([['M', [-0.5, -0.75, 0.0]], 
+                     ['A', [2.0, 1.0], 0, 1, 0, [0.5, 0.75, 0.0]]]);
+
+var profile = new Circle(0.1);
+
+var pipe = new PipeFromCurve(path, profile);
+
+Doc.add(pipe);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-12.png?raw=true"></br>
@@ -226,6 +286,16 @@ Exemple de portion dessinée dans le sens horaire<br/><br/>
 var path = new Path([]);
 path.moveTo([-0.5, -0.75, 0.0]);
 path.arc([2.0, 1.0], 0, 0, 1, [0.5, 0.75, 0.0]);
+
+var profile = new Circle(0.1);
+
+var pipe = new PipeFromCurve(path, profile);
+
+Doc.add(pipe);
+```
+```javascript
+var path = new Path([['M', [-0.5, -0.75, 0.0]], 
+                     ['A', [2.0, 1.0], 0, 0, 1, [0.5, 0.75, 0.0]]]);
 
 var profile = new Circle(0.1);
 
@@ -247,6 +317,17 @@ var path = new Path([]);
 path.moveTo([-0.5, -0.75, 0.0]);
 path.bezierQ([1.0, -1.0, 1.0], [0.5, 0.75, 2.0]);
 path.close();
+
+var profile = new Circle(0.1);
+
+var pipe = new PipeFromCurve(path, profile);
+
+Doc.add(pipe);
+```
+```javascript
+var path = new Path([['M', [-0.5, -0.75, 0.0]], 
+                     ['Q', [1.0, -1.0, 1.0], [0.5, 0.75, 2.0]], 
+                     ['Z']]);
 
 var profile = new Circle(0.1);
 
