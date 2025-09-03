@@ -65,6 +65,11 @@ Aligner le long de l'axe y.<br/><br/>
 
 [Exemple]
 
+<br/>
+Il est possible d'ajouter des groupes à l'objet Stack. Chaque groupe sera traiter comme un objet à part entière.<br/><br/>
+
+[Exemple]
+
 ## Create instances on each point of a list
 
 Vous pouvez créer automatiquement des instances sur la base d'une liste de points avec la méthode instancesToPoints que possèdent tous les objets affichables.<br/>
