@@ -20,21 +20,37 @@ L'objet Translation prend 3 paramètres : le déplacement le long de l'axe x, le
 
 [Exemple]
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Transformations/transformations-01.png?raw=true"></br>
+</div>
+
 ## Rotation
 
 L'objet rotation prend 2 paramètres : l'angle de rotation (en degrés) et l'axe autour duquel effectuer la rotation.<br/>
 
 [Exemple]
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Transformations/transformations-02.png?raw=true"></br>
+</div>
+
 <br/>
 Rotation autour de l'axe y.<br/><br/>
 
 [Exemple]
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Transformations/transformations-03.png?raw=true"></br>
+</div>
+
 <br/>
 Rotation autour de l'axe x.<br/><br/>
 
 [Exemple]
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Transformations/transformations-04.png?raw=true"></br>
+</div>
 
 ## Scale
 
@@ -44,10 +60,18 @@ Si vous n'entrer qu'un seul paramètre, le même redimensionnement sera appliqu�
 
 [Exemple]
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Transformations/transformations-05.png?raw=true"></br>
+</div>
+
 <br/>
 Si vous entrez 3 paramètres, le première renseigne la mise à l'échelle selon l'axe x, le second renseigne la mise à l'échelle selon l'axe y et le troisième renseigne la mise à l'échelle selon l'axe z.<br/><br/>
 
 [Exemple]
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Transformations/transformations-06.png?raw=true"></br>
+</div>
 
 ## Appliquer les transformations à un groupe ou au document
 
@@ -57,7 +81,15 @@ Cas d'un groupe.<br/>
 
 [Exemple]
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Transformations/transformations-07.png?raw=true"></br>
+</div>
+
 <br/>
 Cas du document entier.<br/><br/>
 
-[Exeemple]
+[Exemple]
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Transformations/transformations-08.png?raw=true"></br>
+</div>
