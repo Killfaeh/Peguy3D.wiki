@@ -27,10 +27,10 @@ A common use of the multiscript approach is to create all materials used in the 
 <img src="https://github.com/Killfaeh/Peguy3D/raw/main/doc/04-materialsScript.png">
 </div></br>
 
-Then, to use others scripts in the project call them with the instruction loadScript('name-of-the-script'); for each additional script in the main script.</br>
+<!-- Then, to use others scripts in the project call them with the instruction loadScript('name-of-the-script'); for each additional script in the main script.</br> -->
 
 <!-- Plus besoin de l'instruction loadScript -->
 
-<div align="center">
+<!-- <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/raw/main/doc/05-includeScript.png">
-</div></br>
+</div></br> -->
