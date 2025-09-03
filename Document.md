@@ -2,7 +2,7 @@
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/icone-travaux.png?raw=true"></br>
 </div>
 
-Plusieurs opérations peuvent être appliquée au document entier.<br/><br/>
+Plusieurs opérations peuvent être appliquées au document entier.<br/>
 
 La plus courante est l'ajout d'objets ou de groupes d'objets à la scène avec la méthode add pour pouvoir les afficher.<br/>
 
