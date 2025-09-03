@@ -70,10 +70,6 @@ La commande move to prend un seul paramètre : le point de départ du chemin.<br
 
 [Exemple]
 
-<div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-07.png?raw=true"></br>
-</div>
-
 ### Line to
 
 La commande line to sert à tracer une ligne droite entre le point d'arrivée de la commande précédente et le point d'arrivée renseigné avec cette commande. Elle prend un seul paramètre : le point d'arrivée.<br/>
@@ -81,7 +77,7 @@ La commande line to sert à tracer une ligne droite entre le point d'arrivée de
 [Exemple]
 
 <div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-08.png?raw=true"></br>
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-07.png?raw=true"></br>
 </div>
 
 ### Quadratic Bézier curve
@@ -91,7 +87,7 @@ La commande courbe de Bézier quadratique prend 2 paramètres : le point de cont
 [Exemple]
 
 <div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-09.png?raw=true"></br>
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-08.png?raw=true"></br>
 </div>
 
 ### Cubic Bézier curve
@@ -101,7 +97,7 @@ La commande courbe de Bézier cubique prend 3 paramètres : les 2 points de cont
 [Exemple]
 
 <div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-10.png?raw=true"></br>
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-09.png?raw=true"></br>
 </div>
 
 ### Arc
@@ -112,7 +108,7 @@ Il prend 5 paramètres : le premier est un tableau 2D qui renseigne le rayon en 
 [Exemple de code]
 
 <div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-11.png?raw=true"></br>
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-10.png?raw=true"></br>
 </div>
 
 <br/>
@@ -121,7 +117,7 @@ Exemple sans décalage des axes de l'ellipse.<br/><br/>
 [Exemple]
 
 <div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-12.png?raw=true"></br>
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-11.png?raw=true"></br>
 </div>
 
 <br/>
@@ -130,7 +126,7 @@ Exemple avec décalage des axes de l'ellipse. Le paramètre 2 applique une rotat
 [Exemple]
 
 <div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-13.png?raw=true"></br>
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-12.png?raw=true"></br>
 </div>
 
 <!--<br/>
@@ -144,7 +140,7 @@ Exemple de portion dont l'angle est inférieur à 180°.<br/><br/>
 [Exemple]
 
 <div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-14.png?raw=true"></br>
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-13.png?raw=true"></br>
 </div>
 
 <br/>
@@ -153,7 +149,7 @@ Exemple de portion dont l'angle est supérieur à 180°.<br/><br/>
 [Exemple]
 
 <div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-15.png?raw=true"></br>
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-14.png?raw=true"></br>
 </div>
 
 <br/>
@@ -162,7 +158,7 @@ Exemple de portion dessinée dans le sens anti-horaire<br/><br/>
 [Exemple]
 
 <div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-16.png?raw=true"></br>
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-15.png?raw=true"></br>
 </div>
 
 <br/>
@@ -171,7 +167,7 @@ Exemple de portion dessinée dans le sens horaire<br/><br/>
 [Exemple]
 
 <div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-17.png?raw=true"></br>
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-16.png?raw=true"></br>
 </div>
 
 ### Close
@@ -181,5 +177,5 @@ Si le dernier point d'arrivé du chemin ne coïncide pas avec le point de dépar
 [Exemple de code]
 
 <div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-18.png?raw=true"></br>
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-17.png?raw=true"></br>
 </div>
