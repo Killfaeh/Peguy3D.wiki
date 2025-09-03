@@ -155,7 +155,7 @@ L'arc est une portion d'ellipse. C'est le type de commande le plus complexe.<br/
 Il prend 5 paramètres : le premier est un tableau 2D qui renseigne le rayon en x et le rayon en y de l'ellipse, le second est un angle entrée en degrés qui renseigne le décale des axes de l'ellipse par rapport aux axes x et y, le troisième vaut 0 ou 1 et renseigne si on dessine la portion dont l'angle est inférieur à 180° (0) ou la portion dont l'angle est supérieur à 180°, le quatrième vaut 0 ou 1 et renseigne si on trace l'arc dans le sens anti-horaire (0) ou dans le sens horaire (1), et enfin, le cinquième paramètre est un point 2D ou 3D qui renseigne le point d'arrivé de l'arc.<br/>
 
 <br/>
-Exemple sans décalage des axes de l'ellipse.<br/><br/>
+Exemple sans décalage des axes de l'ellipse, portion d'ellipse dont l'angle est inférieur à 180° et sens anti-horaire.<br/><br/>
 
 ```javascript
 var path = new Path([]);
