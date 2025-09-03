@@ -49,3 +49,14 @@ Si vous entrez 3 paramètres, le première renseigne la mise à l'échelle selon
 [Exemple]
 
 ## Appliquer les transformations à un groupe ou au document
+
+Les transformations ne sont pas applicable uniquement aux objets. Elles peuvent être appliquées à un groupe ou au document entier.<br/><br/>
+
+Cas d'un groupe.<br/>
+
+[Exemple]
+
+<br/>
+Cas du document entier.<br/><br/>
+
+[Exeemple]
