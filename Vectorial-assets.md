@@ -31,6 +31,10 @@ Click on the Ok button and the instruction which builds a 3D object from your ve
 ## Manage assets
 
 <div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-00.png?raw=true">
+</div>
+
+<div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-01.png?raw=true">
 </div>
 
