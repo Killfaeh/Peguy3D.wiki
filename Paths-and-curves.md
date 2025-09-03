@@ -95,3 +95,7 @@ Exemple de portion dessinée dans le sens horaire<br/><br/>
 [Exemple]
 
 ### Close
+
+Si le dernier point d'arrivé du chemin ne coïncide pas avec le point de départ entré avec la commande move to, vous pouvez le fermer avec la commande close qui tracera automatiquement une ligne droite entre les deux.<br/>
+
+[Exemple de code]
