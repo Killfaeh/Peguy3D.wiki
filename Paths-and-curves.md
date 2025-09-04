@@ -65,15 +65,41 @@ Doc.add(pipe);
 L'objet <i>Path</i> est une courbe composite qui peut comporter une suite de ligne droite, d'arc d'ellipse et de courbes de Bézier.<br/>
 Il prend un seul paramètre : la liste de portions du chemin qui sont nommées "commandes".<br/>
 Ces commandes peuvent être écrites sous 2 formes : sous forme de tableaux ou sous forme de fonctions.<br/>
-Sous la forme tableau, le premier élément indique le type de commande.
 
-[Code]
+```javascript
+var path = new Path([]);
+path.moveTo([0.0, 0.0, 0.0]);
+path.lineTo([0.5, 0.5, 1.0]);
+path.bezierQ([-1.0, 1.0, 2.5], [1.0, -1.2, 5.0]);
+path.bezierQ([1.5, -0.5, 6.0], [1.5, 0.0, 8.0]);
+
+var profile = new Circle(0.1);
+
+var pipe = new PipeFromCurve(path, profile);
+
+Doc.add(pipe);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-05.png?raw=true"></br>
 </div>
 
-[Code]
+<br/>
+Sous la forme tableau, le premier élément indique le type de commande.<br/><br/>
+
+```javascript
+var path = new Path([['M', [0.0, 0.0, 0.0]], 
+                     ['L', [0.5, 0.5, 1.0]], 
+                     ['Q', [-1.0, 1.0, 2.5], [1.0, -1.2, 5.0]], 
+                     ['Q', [1.5, -0.5, 6.0], [1.5, 0.0, 8.0]]]);
+
+var profile = new Circle(0.1);
+
+var pipe = new PipeFromCurve(path, profile);
+
+Doc.add(pipe);
+
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-06.png?raw=true"></br>
