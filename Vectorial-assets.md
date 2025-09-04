@@ -64,6 +64,13 @@ Vous pouvez saisir des mots clé (à séparer avec une virgule) et une descripti
 
 ## Insert code
 
+Lorsque votre bibliothèque d'assets vectoriels est alimentée, vous pouvez y accéder dans l'onglet vectorial assets du panneau de droite.<br/>
+
+[image]
+
+<br/>
+Recherchez et double cliquez sur l'asset qui vous intéresse et une popup d'options s'affiche.<br/><br/>
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-04.png?raw=true">
 </div>
