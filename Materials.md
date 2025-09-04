@@ -7,7 +7,7 @@ Vous pouvez créer des matériaux et les appliquer à vos objets. Ils sont simpl
 L'objet Material ne prend qu'un seul paramètre à sa création : son nom.<br/>
 Vous pouvez changer sa couleur de base avec la méthode baseColor. Les couleurs sont définies par des tableau de 3 nombres flottant dont la valeur va de 0.0 (noir) à 1.0 (blanc). Le premier nombre correspond au rouge, le second au vert et le troisième au bleu.<br/>
 La méthode specular permet de renseigner l'intensité des reflets. (0.0 pour un objet matte, jusqu'à 400.0 ou 500.0 pour les objets brillants. Il n'y a pas vraiment de limite, mais au-delà le reflet ne se voit plus tellement il est petit).<br/>
-La méthode specularColor permet de définir la couleur du reflet spéculaire.<br/><br/>
+La méthode specularColor permet de définir la couleur du reflet spéculaire.<br/>
 
 Exemple d'objet matte rouge.<br/>
 
