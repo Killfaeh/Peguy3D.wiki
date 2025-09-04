@@ -9,6 +9,7 @@ Le sous menu "Export" est disponible dans le menu "File".<br/>
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/Start/Export/export-01.png?raw=true"></br>
 </div>
 
-Vous avez le choix entre 2 formats d'export : 
--Le format Wavefront (.obj) est à privilégier si vous avez une majorité d'objets uniques et peu d'instances d'un même objet.
+<br/>
+Vous avez le choix entre 2 formats d'export : <br/>
+-Le format Wavefront (.obj) est à privilégier si vous avez une majorité d'objets uniques et peu d'instances d'un même objet.<br/>
 -Le format Collada (.dae) est à privilégier si vous avez un grand nombre d'instances des mêmes objets.
