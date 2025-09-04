@@ -28,7 +28,7 @@ A common use of the multiscript approach is to create all materials used in the 
 </div>
 
 <br/>
-Les scripts autres que main.js pouvant être exécutés dans un ordre aléatoire, il est recommandé de n'y lancer aucune exécution de fonction et de n'y écrire que des déclarations de variable et de fonctions. L'exécution des fonctions doit être lancée dans main.js qui s'exécute après tous les autres scripts.
+Les scripts autres que main.js pouvant être exécutés dans un ordre aléatoire, il est recommandé de n'y lancer aucune exécution de fonction et de n'y écrire que des déclarations de variables et de fonctions. L'exécution des fonctions doit être lancée dans main.js qui s'exécute après tous les autres scripts.
 
 <!-- Then, to use others scripts in the project call them with the instruction loadScript('name-of-the-script'); for each additional script in the main script.</br> -->
 
