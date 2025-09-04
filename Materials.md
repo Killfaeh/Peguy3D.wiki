@@ -52,5 +52,5 @@ Doc.add(sphere);
 ```
 
 <div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Materials/materials-02.png?raw=true"></br>
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Materials/materials-03.png?raw=true"></br>
 </div>
