@@ -29,7 +29,7 @@ Doc.add(sphere);
 </div>
 
 <br/>
-Exemple d'objet rouge brillant.<br/><br/>
+Exemple d'objet rouge brillant avec reflet blanc.<br/><br/>
 
 ```javascript
 var material = new Material('material-name');
