@@ -30,9 +30,14 @@ Click on the Ok button and the instruction which builds a 3D object from your ve
 
 ## Manage assets
 
+In the Assets menu, you can open and manage the vectors assets library.</br>
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-00.png?raw=true">
 </div>
+
+<br/>
+You can drag and drop SVG files to add assets in the library.</br><br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-01.png?raw=true">
