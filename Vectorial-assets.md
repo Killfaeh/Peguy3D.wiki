@@ -37,7 +37,7 @@ In the Assets menu, you can open and manage the vectors assets library.</br>
 </div>
 
 <br/>
-You can drag and drop SVG files to add assets in the library.</br><br/>
+You can drag and drop SVG files to add assets in the library.</br><br/><br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-01.png?raw=true">
