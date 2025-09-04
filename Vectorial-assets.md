@@ -2,32 +2,6 @@
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/icone-travaux.png?raw=true">
 </div>
 
-## Old
-
-In the Assets menu, you can open and manage the vectors assets library.</br>
-You can drag and drop SVG files to add assets in the library.</br>
-
-<div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/raw/main/doc/06-vectorialAssetsLibrary.png">
-</div></br>
-
-Then, you can access your vectors assets in the "Vectors assets" tab in the right panel.</br>
-
-<div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/raw/main/doc/07-vectorialAssetsLibraryQuickAccess.png">
-</div></br>
-
-Double click on the asset that interests you.</br>
-Then, select one object inside the asset and the type of 3D transformation you want to apply on it.</br>
-
-<div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/raw/main/doc/08-insertVectorialAsset.png">
-</div></br>
-
-Click on the Ok button and the instruction which builds a 3D object from your vectors asset will be pasted in your code.
-
-## New
-
 Certaines courbes sont trop difficiles à tracer en entrant des chiffres à la main et il peut s'avérer plus confortable de les dessiner à la main dans son logiciel de dessin vectoriel préféré. Péguy 3D propose donc une bibliothèque d'assets vectoriels que vous pouvez personnaliser avec vos propres fichiers SVG que vous pourrez réutiliser dans tous vos projets.<br/>
 
 <b>/!\ Notez que l'axe y en 2D est inversé par rapport à la 3D. Vos éléments vectoriels se retrouveront donc la tête en bas une fois importés dans votre projet 3D. Prenez le bien en compte en dessinant vos éléments vectoriels. /!\ </b> <br/>
