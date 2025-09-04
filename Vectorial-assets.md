@@ -71,15 +71,25 @@ Lorsque votre bibliothèque d'assets vectoriels est alimentée, vous pouvez y ac
 <br/>
 Recherchez et double cliquez sur l'asset qui vous intéresse et une popup d'options s'affiche.<br/><br/>
 
-Dans la partie de gauche est affiché un aperçu de l'asset original. Dans la partie de droite s'affiche une liste des sous objets de l'asset. Vous devez en sélectionner un en cliquant dessus.<br/>
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-13.png?raw=true">
+</div>
+
+<br/>
+Dans la partie de gauche est affiché un aperçu de l'asset original.<br/>
+Dans la partie de droite s'affiche une liste des sous objets de l'asset. Vous devez en sélectionner un en cliquant dessus.<br/>
 La liste déroulante "Insert as" vous permet de sélectionner les type d'objet que vous voulez générer à partir de l'objet vectoriel.<br/>
-L'option "Convert to code" indique sous quelle forme vous voulez écrire le code. Si l'option est décochée, le code se présentera sous forme d'appel à l'identifiant de l'asset, ce qui rendra votre projet dépendant de votre bibliothèque d'assets, vous ne pourrez donc pas le partager. Si l'option est cochée, l'objet vectoriel sera converti en objet Path, ce qui rendra votre code plus lourd, mais votre projet sera indépendant de votre bibliothèques d'assets et sera partageable.
+L'option "Convert to code" indique sous quelle forme vous voulez écrire le code. Si l'option est décochée, le code se présentera sous forme d'appel à l'identifiant de l'asset, ce qui rendra votre projet dépendant de votre bibliothèque d'assets, vous ne pourrez donc pas le partager. Si l'option est cochée, l'objet vectoriel sera converti en objet Path, ce qui rendra votre code plus lourd, mais votre projet sera indépendant de votre bibliothèques d'assets et sera partageable.<br/><br/>
+
+Cliquez sur ok et un block de code sera automatiquement collé dans votre projet.<br/><br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-04.png?raw=true">
 </div>
 
 ### Polygon
+
+Exemple de polygon généré via un appel d'identifiant.<br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-05.png?raw=true">
@@ -93,6 +103,9 @@ var polygon = new Polygon();
 
 polygon.loadFromAsset("1703159553020", "17031595530264");
 ```
+
+<br/>
+Exemple de polygon généré via un path autonome.<br/><br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-06.png?raw=true">
@@ -114,6 +127,8 @@ wire.bezierC([308.2164, 104.925], [393.4054, 34.94500000000001], [430.0474000000
 
 ### Path
 
+Exemple de path généré via un appel d'identifiant.<br/>
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-07.png?raw=true">
 </div>
@@ -128,6 +143,9 @@ path.loadFromAsset("1703159553020", "17031595530264");
 
 path.close();
 ```
+
+<br/>
+Exemple de path généré via un path autonome.<br/><br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-08.png?raw=true">
@@ -149,6 +167,8 @@ wire.bezierC([308.2164, 104.925], [393.4054, 34.94500000000001], [430.0474000000
 
 ### Extrusion
 
+Exemple d'extrusion générée via un appel d'identifiant.<br/>
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-09.png?raw=true">
 </div>
@@ -161,6 +181,9 @@ var extrusion = new Extrusion([], 2.0, "z");
 
 extrusion.loadFromAsset("1703159553020", "17031595530264");
 ```
+
+<br/>
+Exemple d'extrusion générée via un path autonome.<br/><br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-10.png?raw=true">
@@ -184,6 +207,8 @@ var extrusion = new Extrusion(wire.samplePoints(), 2.0, "z");
 
 ### Revolution
 
+Exemple de revolution générée via un appel d'identifiant.<br/>
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-11.png?raw=true">
 </div>
@@ -196,6 +221,9 @@ var revolution = new Revolution([], 32, 30.0);
 
 revolution.loadFromAsset("1703159553020", "17031595530264");
 ```
+
+<br/>
+Exemple de revolution générée via un path autonome.<br/><br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-12.png?raw=true">
