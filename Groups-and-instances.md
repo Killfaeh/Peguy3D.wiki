@@ -214,6 +214,23 @@ Doc.add(stack);
 </div>
 
 <br/>
+Vous pouvez aussi faire apparaître plusieurs fois le même objet en l'appelant autant de fois que vous le souhaitez dans la liste.<br/><br/>
+
+```javascript
+var cube = new Cube(1.0);
+var sphere = new Sphere(0.5);
+var cone = new Cone(1.0, 1.0);
+
+var stack = new Stack([cube, sphere, cube], "z", 1);
+
+Doc.add(stack);
+```
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-13.png?raw=true"></br>
+</div>
+
+<br/>
 Il est possible d'ajouter des groupes à l'objet Stack. Chaque groupe sera traiter comme un objet à part entière.<br/><br/>
 
 ```javascript
