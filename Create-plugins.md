@@ -16,7 +16,8 @@ Vous pouvez créer 2 types de plugins :<br/>
 -Les plugins simples qui se composent d'un unique script que vous pouvez écrire depuis n'importe quel éditeur de code (comme <i>simple-script-plugin.js</i> ici).<br/>
 -Les plugins complexes, qui sont structurés comme un projet Péguy 3D : un dossier, un fichier project.json, un script main.js et vos autres scripts (comme <i>multi-scripts-plugin</i> ici).<br/><br/>
 
-Dans le cas des plugins complexes, le script main.js n'est pas chargé lorsque le plugin est chargé dans Péguy 3D. N'y écrivez donc pas vos fonctionnalités. Le script main.js des plugins complexes sert à faire des tests lorsque vous êtes en train de les développer. Vous pouvez les exécutez en cliquant sur l'icône en double flèche comme pour un projet classique.<br/><br/>
+Dans le cas des plugins complexes, le script main.js n'est pas chargé lorsque le plugin est chargé dans Péguy 3D. N'y écrivez donc pas vos fonctionnalités.<br/>
+Le script main.js des plugins complexes sert à faire des tests lorsque vous êtes en train de les développer. Vous pouvez les exécutez en cliquant sur l'icône en double flèche comme pour un projet classique.<br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/Plugins/CreatePlugins/plugins-02.png?raw=true"></br>
