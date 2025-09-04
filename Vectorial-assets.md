@@ -43,9 +43,16 @@ You can drag and drop SVG files to add assets in the library.</br><br/><br/>
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-01.png?raw=true">
 </div>
 
+<br/>
+Vous pouvez ajouter des métadonnées à chacun de vos assets pour faciliter leur recherche.<br/>
+Pour cela, sélectionnez l'asset de votre choix, puis cliquez sur l'icône de crayon en bas à droite.<br/><br/><br/>
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-02.png?raw=true">
 </div>
+
+<br/>
+Vous pouvez saisir des mots clé (à séparer avec une virgule) et une description. Cliquez sur Ok pour enregistrer les modifications.<br/><br/><br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-03.png?raw=true">
