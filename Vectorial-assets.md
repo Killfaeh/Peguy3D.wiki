@@ -30,7 +30,7 @@ Click on the Ok button and the instruction which builds a 3D object from your ve
 
 Certaines courbes sont trop difficiles à tracer en entrant des chiffres à la main et il peut s'avérer plus confortable de les dessiner à la main dans son logiciel de dessin vectoriel préféré. Péguy 3D propose donc une bibliothèque d'assets vectoriels que vous pouvez personnaliser avec vos propres fichiers SVG que vous pourrez réutiliser dans tous vos projets.<br/>
 
-<b>/!\ Notez que l'axe y en 2D est inversé par rapport à la 3D. Vos éléments vectoriels se retrouveront donc la tête en bas une fois importés dans votre projet 3D. Prenez le bien en compte en dessinant vos éléments vectoriels. /!\</b> <br/>
+<b>/!\ Notez que l'axe y en 2D est inversé par rapport à la 3D. Vos éléments vectoriels se retrouveront donc la tête en bas une fois importés dans votre projet 3D. Prenez le bien en compte en dessinant vos éléments vectoriels. /!\ </b> <br/>
 
 ## Manage assets
 
