@@ -71,6 +71,10 @@ Lorsque votre bibliothèque d'assets vectoriels est alimentée, vous pouvez y ac
 <br/>
 Recherchez et double cliquez sur l'asset qui vous intéresse et une popup d'options s'affiche.<br/><br/>
 
+Dans la partie de gauche est affiché un aperçu de l'asset original. Dans la partie de droite s'affiche une liste des sous objets de l'asset. Vous devez en sélectionner un en cliquant dessus.<br/>
+La liste déroulante "Insert as" vous permet de sélectionner les type d'objet que vous voulez générer à partir de l'objet vectoriel.<br/>
+L'option "Convert to code" indique sous quelle forme vous voulez écrire le code. Si l'option est décochée, le code se présentera sous forme d'appel à l'identifiant de l'asset, ce qui rendra votre projet dépendant de votre bibliothèque d'assets, vous ne pourrez donc pas le partager. Si l'option est cochée, l'objet vectoriel sera converti en objet Path, ce qui rendra votre code plus lourd, mais votre projet sera indépendant de votre bibliothèques d'assets et sera partageable.
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-04.png?raw=true">
 </div>
