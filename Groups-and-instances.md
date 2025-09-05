@@ -319,4 +319,6 @@ Doc.add(spheres);
 
 [Code]
 
-[Image]
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-14.png?raw=true"></br>
+</div>
