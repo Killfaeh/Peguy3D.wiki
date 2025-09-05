@@ -1,6 +1,6 @@
 [Home](https://github.com/Killfaeh/Peguy3D/wiki)
 
-[Demos](https://github.com/Killfaeh/Peguy3D/wiki/Demos)
+[Gallery](https://github.com/Killfaeh/Peguy3D/wiki/Gallery)
 
 ### Start
 
