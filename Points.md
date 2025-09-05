@@ -241,7 +241,8 @@ Doc.add(instances);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-10.png?raw=true"></br>
 </div>
 
-Random.<br/>
+<br/>
+La méthode "random" la composante aléatoire de la position des points. Elle prend un seul paramètre : l'amplitude de la composante aléatoire. Si elle vaut 0.0, il n'y aura pas de composante aléatoire dans la position des points. Plus cette valeur sera élevée plus la position des points sera aléatoire.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.125);
@@ -257,7 +258,8 @@ Doc.add(instances);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-11.png?raw=true"></br>
 </div>
 
-Seed.<br/>
+<br/>
+La méthode "seed" permet de figer le schéma aléatoire pour pouvoir le reproduire à volonté. Elle prend un entier en paramètre. Elle doit être utilisée conjointement avec la méthode "random".<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.125);
@@ -321,7 +323,8 @@ Doc.add(instances);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-15.png?raw=true"></br>
 </div>
 
-Random.<br/>
+<br/>
+La méthode "random" la composante aléatoire de la position des points. Elle prend un seul paramètre : l'amplitude de la composante aléatoire. Si elle vaut 0.0, il n'y aura pas de composante aléatoire dans la position des points. Plus cette valeur sera élevée plus la position des points sera aléatoire.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.125);
@@ -337,7 +340,8 @@ Doc.add(instances);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-16.png?raw=true"></br>
 </div>
 
-Seed.<br/>
+<br/>
+La méthode "seed" permet de figer le schéma aléatoire pour pouvoir le reproduire à volonté. Elle prend un entier en paramètre. Elle doit être utilisée conjointement avec la méthode "random".<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.125);
