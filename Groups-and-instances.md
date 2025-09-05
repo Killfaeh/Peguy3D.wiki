@@ -313,6 +313,57 @@ Doc.add(spheres);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-12.png?raw=true"></br>
 </div>
 
+<br/>
+Les instances peuvent être créées le long d'une courbe. Le nombre d'instances correspond à la résolution de calcul des portions de courbe "Doc.resolution".<br/><br/>
+
+```javascript
+var cone = new Cone(0.5, 1.0);
+
+var circle = new Circle(5.0);
+
+var instances = cone.instancesToPoints(circle);
+
+Doc.add(instances);
+```
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-22.png?raw=true"></br>
+</div>
+
+<br/>
+Pour maîtriser le nombre de points sur la courbe, il faut utiliser la méthode samplePoints de la courbe.<br/><br/>
+
+```javascript
+var cone = new Cone(0.5, 1.0);
+
+var circle = new Circle(5.0);
+
+var instances = cone.instancesToPoints(circle.samplePoints(11));
+
+Doc.add(instances);
+```
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-23.png?raw=true"></br>
+</div>
+
+<br/>
+Ou avec la méthode samplePointsWithProperties combinée au paramètre d'alignement de la méthode instancesToPoints.<br/><br/>
+
+```javascript
+var cone = new Cone(0.5, 1.0);
+
+var circle = new Circle(5.0);
+
+var instances = cone.instancesToPoints(circle.samplePointsWithProperties(11), true);
+
+Doc.add(instances);
+```
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-24.png?raw=true"></br>
+</div>
+
 ### Collections
 
 L'objet Collection permet de créer une liste d'instances sur une liste de points qui duplique plusieurs objets au lieu d'un seul.<br/>
