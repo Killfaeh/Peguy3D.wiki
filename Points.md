@@ -40,6 +40,23 @@ var point = {
 
 ## Create points manually
 
+Vous pouvez créer vos listes de points manuellement dans des tableaux.<br/>
+
+```javascript
+var sphere = new Sphere(0.5);
+
+var points = [[-1.0, -1.0, -1.0], [1.0, -1.0, -1.0], [1.0, 1.0, -1.0], [-1.0, 1.0, -1.0],
+				[-1.0, -1.0, 1.0], [1.0, -1.0, 1.0], [1.0, 1.0, 1.0], [-1.0, 1.0, 1.0]];
+
+var spheres = sphere.instancesToPoints(points);
+
+Doc.add(spheres);
+```
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/icone-travaux.png?raw=true"></br>
+</div>
+
 ## Sample points on curves
 
 ### Simple way
