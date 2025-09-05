@@ -114,7 +114,7 @@ Seed.<br/>
 
 Align.<br/>
 
-### Fibonacci Lattice
+<!--### Fibonacci Lattice
 
 Base.<br/>
 
@@ -122,4 +122,4 @@ Random.<br/>
 
 Seed.<br/>
 
-Align.<br/>
+Align.<br/>-->
