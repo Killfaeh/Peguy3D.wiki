@@ -68,7 +68,15 @@ Doc.add(spheres);
 
 ## Sample points on curves
 
-### Simple way
+Vous pouvez générer une liste de points à partir d'une courbe.<br/>
+La méthode samplePoints permet d'extraire des points sous la forme tableau.<br/>
+La méthode samplePointsWithProperties permet d'extraire des points sous la forme dictionnaire.
+
+### Array mode
+
+La méthode samplePoints prend un seul paramètre. Il est facultatif. Il s'agit d'un entier.<br/>
+Si vous le renseignez le nombre de points générés correspondra au nombre entré.<br/>
+Si vous ne le renseignez pas, le nombre de points générés s'appuiera sur la valeur de Doc.resolution. Si la courbe est composée de n portions alors vous obtiendrez n*Doc.resolution points.<br/>
 
 ```javascript
 var cone = new Cone(0.5, 1.0);
@@ -86,7 +94,11 @@ Doc.add(instances);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-02.png?raw=true"></br>
 </div>
 
-### With tangent and normal information
+### Dictionary mode
+
+La méthode samplePointsWithProperties prend un seul paramètre. Il est facultatif. Il s'agit d'un entier.<br/>
+Si vous le renseignez le nombre de points générés correspondra au nombre entré.<br/>
+Si vous ne le renseignez pas, le nombre de points générés s'appuiera sur la valeur de Doc.resolution. Si la courbe est composée de n portions alors vous obtiendrez n*Doc.resolution points.<br/>
 
 ```javascript
 var cone = new Cone(0.5, 1.0);
@@ -106,11 +118,14 @@ Doc.add(instances);
 
 ## Points patterns
 
-Concept<br/>
+Péguy 3D propose des objets qui génèrent des motifs de points. Ces objets peuvent être passés en paramètre à la méthode "instancesToPoints" des objets affichables et des collections.<br/>
 
 ### Grid
 
-Base.<br/>
+L'objet "GridPattern" prend 7 paramètres lors de sa création.<br/>
+Les 3 premiers paramètres renseignent les dimensions de la grille.<br/>
+Les paramètres 4 à 6 renseignent le nombre de points le de l'axe x, de l'axe y et de l'axe z.<br/>
+Le dernier paramètre permet d'indiquer si les points doivent être positionnés en quinconce ou non.<br/>
 
 ```javascript
 var sphere = new Sphere(0.25);
@@ -125,7 +140,8 @@ Doc.add(instances);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-04.png?raw=true"></br>
 </div>
 
-Quinconce.<br/>
+<br/>
+Exemple de positionnement en quinconce.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.25);
@@ -140,7 +156,8 @@ Doc.add(instances);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-05.png?raw=true"></br>
 </div>
 
-Random.<br/>
+<br/>
+La méthode "random" la composante aléatoire de la position des points. Elle prend un seul paramètre : l'amplitude de la composante aléatoire. Si elle vaut 0.0, il n'y aura pas de composante aléatoire dans la position des points. Plus cette valeur sera élevée plus la position des points sera aléatoire.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.25);
@@ -156,7 +173,8 @@ Doc.add(instances);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-06.png?raw=true"></br>
 </div>
 
-Seed.<br/>
+<br/>
+La méthode "seed" permet de figer le schéma aléatoire pour pouvoir le reproduire à volonté. Elle prend un entier en paramètre. Elle doit être utilisée conjointement avec la méthode "random".<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.25);
@@ -173,7 +191,8 @@ Doc.add(instances);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-07.png?raw=true"></br>
 </div>
 
-2D<br/>
+<br/>
+Si vous voulez générer une grille en 2D il suffit de mettre le nombre de points le long de l'un des axes à 1.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.25);
