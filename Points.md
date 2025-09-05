@@ -70,11 +70,19 @@ Doc.add(spheres);
 
 ### Simple way
 
+```javascript
+
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-02.png?raw=true"></br>
 </div>
 
 ### With tangent and normal information
+
+```javascript
+
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-03.png?raw=true"></br>
@@ -88,11 +96,19 @@ Concept<br/>
 
 Base.<br/>
 
+```javascript
+
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-04.png?raw=true"></br>
 </div>
 
 Quinconce.<br/>
+
+```javascript
+
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-05.png?raw=true"></br>
@@ -100,17 +116,29 @@ Quinconce.<br/>
 
 Random.<br/>
 
+```javascript
+
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-06.png?raw=true"></br>
 </div>
 
 Seed.<br/>
 
+```javascript
+
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-07.png?raw=true"></br>
 </div>
 
 2D<br/>
+
+```javascript
+
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-08.png?raw=true"></br>
@@ -122,11 +150,19 @@ Seed.<br/>
 
 Mode cercle.<br/>
 
+```javascript
+
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-09.png?raw=true"></br>
 </div>
 
 Mode ellipse.<br/>
+
+```javascript
+
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-10.png?raw=true"></br>
@@ -134,17 +170,29 @@ Mode ellipse.<br/>
 
 Random.<br/>
 
+```javascript
+
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-11.png?raw=true"></br>
 </div>
 
 Seed.<br/>
 
+```javascript
+
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-12.png?raw=true"></br>
 </div>
 
 Align.<br/>
+
+```javascript
+
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-13.png?raw=true"></br>
@@ -154,11 +202,19 @@ Align.<br/>
 
 Mode sphere.<br/>
 
+```javascript
+
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-14.png?raw=true"></br>
 </div>
 
 Mode ellipsoïde.<br/>
+
+```javascript
+
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-15.png?raw=true"></br>
@@ -166,17 +222,29 @@ Mode ellipsoïde.<br/>
 
 Random.<br/>
 
+```javascript
+
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-16.png?raw=true"></br>
 </div>
 
 Seed.<br/>
 
+```javascript
+
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-17.png?raw=true"></br>
 </div>
 
 Align.<br/>
+
+```javascript
+
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-18.png?raw=true"></br>
