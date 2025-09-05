@@ -485,7 +485,7 @@ collection.weights([2, 1]);
 
 var circle = new Circle(5.0);
 
-var instances = collection.instancesToPoints(circle.samplePoints(10));
+var instances = collection.instancesToPoints(circle.samplePoints(9));
 
 Doc.add(instances);
 ```
@@ -507,7 +507,7 @@ collection.random(true);
 
 var circle = new Circle(5.0);
 
-var instances = collection.instancesToPoints(circle.samplePoints(10));
+var instances = collection.instancesToPoints(circle.samplePoints(9));
 
 Doc.add(instances);
 ```
@@ -530,7 +530,7 @@ collection.seed(84);
 
 var circle = new Circle(5.0);
 
-var instances = collection.instancesToPoints(circle.samplePoints(10));
+var instances = collection.instancesToPoints(circle.samplePoints(9));
 
 Doc.add(instances);
 ```
