@@ -317,35 +317,148 @@ Doc.add(spheres);
 
 ...
 
-[Code]
+```javascript
+var sphere = new Sphere(0.5);
+var cube = new Cube(0.75);
+
+var collection = new Collection([sphere, cube]);
+
+var points = [[-1.0, -1.0, -1.0], [1.0, -1.0, -1.0], [1.0, 1.0, -1.0], [-1.0, 1.0, -1.0],
+				[-1.0, -1.0, 1.0], [1.0, -1.0, 1.0], [1.0, 1.0, 1.0], [-1.0, 1.0, 1.0]];
+
+
+var instances = collection.instancesToPoints(points);
+
+Doc.add(instances);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-14.png?raw=true"></br>
 </div>
 
+```javascript
+var sphere = new Sphere(0.5);
+var cube = new Cube(0.75);
+
+var collection = new Collection([sphere, cube]);
+
+var circle = new Circle(5.0);
+
+var instances = collection.instancesToPoints(circle);
+
+Doc.add(instances);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-15.png?raw=true"></br>
 </div>
+
+```javascript
+var sphere = new Sphere(0.5);
+var cube = new Cube(0.75);
+
+var collection = new Collection([sphere, cube]);
+
+var circle = new Circle(5.0);
+
+var instances = collection.instancesToPoints(circle.samplePoints(11));
+
+Doc.add(instances);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-16.png?raw=true"></br>
 </div>
 
+```javascript
+var sphere = new Sphere(0.5);
+var cube = new Cube(0.75);
+
+var collection = new Collection([sphere, cube]);
+collection.random(true);
+
+var circle = new Circle(5.0);
+
+var instances = collection.instancesToPoints(circle.samplePoints(11));
+
+Doc.add(instances);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-17.png?raw=true"></br>
 </div>
+
+```javascript
+var sphere = new Sphere(0.5);
+var cube = new Cube(0.75);
+
+var collection = new Collection([sphere, cube]);
+collection.random(true);
+collection.seed(84);
+
+var circle = new Circle(5.0);
+
+var instances = collection.instancesToPoints(circle.samplePoints(11));
+
+Doc.add(instances);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-18.png?raw=true"></br>
 </div>
 
+```javascript
+var sphere = new Sphere(0.5);
+var cube = new Cube(0.75);
+
+var collection = new Collection([sphere, cube]);
+collection.weights([2, 1]);
+
+var circle = new Circle(5.0);
+
+var instances = collection.instancesToPoints(circle.samplePoints(10));
+
+Doc.add(instances);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-19.png?raw=true"></br>
 </div>
 
+```javascript
+var sphere = new Sphere(0.5);
+var cube = new Cube(0.75);
+
+var collection = new Collection([sphere, cube]);
+collection.weights([2, 1]);
+collection.random(true);
+
+var circle = new Circle(5.0);
+
+var instances = collection.instancesToPoints(circle.samplePoints(10));
+
+Doc.add(instances);
+```
+
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-20.png?raw=true"></br>
 </div>
+
+```javascript
+var sphere = new Sphere(0.5);
+var cube = new Cube(0.75);
+
+var collection = new Collection([sphere, cube]);
+collection.weights([2, 1]);
+collection.random(true);
+collection.seed(84);
+
+var circle = new Circle(5.0);
+
+var instances = collection.instancesToPoints(circle.samplePoints(10));
+
+Doc.add(instances);
+```
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-21.png?raw=true"></br>
