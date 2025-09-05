@@ -7,9 +7,9 @@
 1. [Create points manually](#create-points-manually)
 2. [Sample points on curves](#sample-points-on-curves)
 3. [Points patterns](#points-patterns)
-3.1. [Grid](#grid)
-3.2. [Fibonnacci](#fibonnacci)
-3.3. [Fibonacci Lattice](#fibonacci-lattice)
+3. 1. [Grid](#grid)
+3. 2. [Fibonnacci](#fibonnacci)
+3. 3. [Fibonacci Lattice](#fibonacci-lattice)
 
 Les points ne sont pas des objets affichables mais sont utiles pour diverses opérations : tracer des polygones, tracer des courbes, dupliquer des objets...<br/>
 
