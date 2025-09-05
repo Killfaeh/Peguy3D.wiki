@@ -71,7 +71,15 @@ Doc.add(spheres);
 ### Simple way
 
 ```javascript
+var cone = new Cone(0.5, 1.0);
 
+var circle = new Circle(5.0);
+
+var points = circle.samplePoints(10);
+
+var instances = cone.instancesToPoints(points);
+
+Doc.add(instances);
 ```
 
 <div align="center">
@@ -81,7 +89,15 @@ Doc.add(spheres);
 ### With tangent and normal information
 
 ```javascript
+var cone = new Cone(0.5, 1.0);
 
+var circle = new Circle(5.0);
+
+var points = circle.samplePointsWithProperties(10);
+
+var instances = cone.instancesToPoints(points, true);
+
+Doc.add(instances);
 ```
 
 <div align="center">
@@ -97,7 +113,12 @@ Concept<br/>
 Base.<br/>
 
 ```javascript
+var sphere = new Sphere(0.25);
 
+var pointsList = new GridPattern(10.0, 10.0, 10.0, 5, 5, 5, false);
+
+var instances = sphere.instancesToPoints(pointsList);
+Doc.add(instances);
 ```
 
 <div align="center">
@@ -107,7 +128,12 @@ Base.<br/>
 Quinconce.<br/>
 
 ```javascript
+var sphere = new Sphere(0.25);
 
+var pointsList = new GridPattern(10.0, 10.0, 10.0, 5, 5, 5, true);
+
+var instances = sphere.instancesToPoints(pointsList);
+Doc.add(instances);
 ```
 
 <div align="center">
@@ -117,7 +143,13 @@ Quinconce.<br/>
 Random.<br/>
 
 ```javascript
+var sphere = new Sphere(0.25);
 
+var pointsList = new GridPattern(10.0, 10.0, 10.0, 5, 5, 5, false);
+pointsList.random(1.0);
+
+var instances = sphere.instancesToPoints(pointsList);
+Doc.add(instances);
 ```
 
 <div align="center">
@@ -127,7 +159,14 @@ Random.<br/>
 Seed.<br/>
 
 ```javascript
+var sphere = new Sphere(0.25);
 
+var pointsList = new GridPattern(10.0, 10.0, 10.0, 5, 5, 5, false);
+pointsList.random(1.0);
+pointsList.seed(35);
+
+var instances = sphere.instancesToPoints(pointsList);
+Doc.add(instances);
 ```
 
 <div align="center">
@@ -137,7 +176,12 @@ Seed.<br/>
 2D<br/>
 
 ```javascript
+var sphere = new Sphere(0.25);
 
+var pointsList = new GridPattern(10.0, 10.0, 10.0, 5, 5, 1, false);
+
+var instances = sphere.instancesToPoints(pointsList);
+Doc.add(instances);
 ```
 
 <div align="center">
@@ -151,7 +195,12 @@ Seed.<br/>
 Mode cercle.<br/>
 
 ```javascript
+var sphere = new Sphere(0.125);
 
+var pointsList = new FibonacciPattern(5.0, 100);
+
+var instances = sphere.instancesToPoints(pointsList);
+Doc.add(instances);
 ```
 
 <div align="center">
@@ -161,7 +210,12 @@ Mode cercle.<br/>
 Mode ellipse.<br/>
 
 ```javascript
+var sphere = new Sphere(0.125);
 
+var pointsList = new FibonacciPattern([5.0, 2.5], 100);
+
+var instances = sphere.instancesToPoints(pointsList);
+Doc.add(instances);
 ```
 
 <div align="center">
@@ -171,7 +225,13 @@ Mode ellipse.<br/>
 Random.<br/>
 
 ```javascript
+var sphere = new Sphere(0.125);
 
+var pointsList = new FibonacciPattern(5.0, 100);
+pointsList.random(0.5);
+
+var instances = sphere.instancesToPoints(pointsList);
+Doc.add(instances);
 ```
 
 <div align="center">
@@ -181,7 +241,14 @@ Random.<br/>
 Seed.<br/>
 
 ```javascript
+var sphere = new Sphere(0.125);
 
+var pointsList = new FibonacciPattern(5.0, 100);
+pointsList.random(0.5);
+pointsList.seed(52);
+
+var instances = sphere.instancesToPoints(pointsList);
+Doc.add(instances);
 ```
 
 <div align="center">
@@ -191,7 +258,12 @@ Seed.<br/>
 Align.<br/>
 
 ```javascript
+var cone = new Cone(0.125, 0.5);
 
+var pointsList = new FibonacciPattern(5.0, 100);
+
+var instances = cone.instancesToPoints(pointsList, true);
+Doc.add(instances);
 ```
 
 <div align="center">
@@ -203,7 +275,12 @@ Align.<br/>
 Mode sphere.<br/>
 
 ```javascript
+var sphere = new Sphere(0.125);
 
+var pointsList = new FibonacciPattern([5.0, 5.0, 5.0], 100);
+
+var instances = sphere.instancesToPoints(pointsList);
+Doc.add(instances);
 ```
 
 <div align="center">
@@ -213,7 +290,12 @@ Mode sphere.<br/>
 Mode ellipsoïde.<br/>
 
 ```javascript
+var sphere = new Sphere(0.125);
 
+var pointsList = new FibonacciPattern([5.0, 3.0, 2.5], 100);
+
+var instances = sphere.instancesToPoints(pointsList);
+Doc.add(instances);
 ```
 
 <div align="center">
@@ -223,7 +305,13 @@ Mode ellipsoïde.<br/>
 Random.<br/>
 
 ```javascript
+var sphere = new Sphere(0.125);
 
+var pointsList = new FibonacciPattern([5.0, 5.0, 5.0], 100);
+pointsList.random(0.2);
+
+var instances = sphere.instancesToPoints(pointsList);
+Doc.add(instances);
 ```
 
 <div align="center">
@@ -233,7 +321,14 @@ Random.<br/>
 Seed.<br/>
 
 ```javascript
+var sphere = new Sphere(0.125);
 
+var pointsList = new FibonacciPattern([5.0, 5.0, 5.0], 100);
+pointsList.random(0.2);
+pointsList.seed(52);
+
+var instances = sphere.instancesToPoints(pointsList);
+Doc.add(instances);
 ```
 
 <div align="center">
@@ -243,7 +338,12 @@ Seed.<br/>
 Align.<br/>
 
 ```javascript
+var cone = new Cone(0.125, 0.5);
 
+var pointsList = new FibonacciPattern([5.0, 5.0, 5.0], 100);
+
+var instances = cone.instancesToPoints(pointsList, true);
+Doc.add(instances);
 ```
 
 <div align="center">
