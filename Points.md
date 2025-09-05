@@ -213,11 +213,10 @@ L'objet "FibonacciPattern" permet de générer des points répartis sur la base 
 Cet objet propose un mode 2D et un mode 3D.<br/>
 Il prend 2 paramètres lors de sa création : <br/>
 -Le ou les rayons du motif : s'il s'agit d'un tableau 3D, le motif sera réparti sur un ellipsoïde dont les rayons sont les valeur du tableau.<br/>
--Le nombre de points.<br/>
+-Le nombre de points.<br/><br/>
 
 **On 2D disc**
 
-<br/>
 Si le paramètre rayon est un nombre flottant, le motif sera inscrit dans un cercle de rayon indiqué<br/><br/>
 
 ```javascript
