@@ -140,7 +140,7 @@ Doc.add(instances);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-04.png?raw=true"></br>
 </div>
 
-<br/>
+<br/><br/>
 Exemple de positionnement en quinconce.<br/><br/>
 
 ```javascript
@@ -156,7 +156,7 @@ Doc.add(instances);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-05.png?raw=true"></br>
 </div>
 
-<br/>
+<br/><br/>
 La méthode "random" la composante aléatoire de la position des points. Elle prend un seul paramètre : l'amplitude de la composante aléatoire. Si elle vaut 0.0, il n'y aura pas de composante aléatoire dans la position des points. Plus cette valeur sera élevée plus la position des points sera aléatoire.<br/><br/>
 
 ```javascript
@@ -217,7 +217,7 @@ Il prend 2 paramètres lors de sa création : <br/>
 
 **On 2D disc**
 
-<br/><br/>
+<br/>
 Si le paramètre rayon est un nombre flottant, le motif sera inscrit dans un cercle de rayon indiqué<br/><br/>
 
 ```javascript
@@ -298,11 +298,11 @@ Doc.add(instances);
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-13.png?raw=true"></br>
-</div>
+</div><br/>
 
 **On 3D sphere**
 
-<br/><br/>
+<br/>
 Si le paramètre rayon est un tableau 3D, le motif sera réparti sur un ellipsoïde dont les rayons sont les valeur du tableau.<br/>
 Si tous les nombres ont la même valeur, l'ellipsoïde sera une sphère.<br/><br/>
 
