@@ -2,9 +2,9 @@
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/icone-travaux.png?raw=true"></br>
 </div>
 
-Les points ne sont pas des objets affichables mais sont utiles pour diverses opérations : tracer des polygones, tracer des courbes, dupliquer des objets...<br/><br/>
+Les points ne sont pas des objets affichables mais sont utiles pour diverses opérations : tracer des polygones, tracer des courbes, dupliquer des objets...<br/>
 
-Un point peut être décrit sous 2 formes : <br/><br/>
+Un point peut être décrit sous 2 formes : <br/>
 
 Sous forme de tableau de nombres flottants pour simplement définir une position.<br/>
 Ce tableau peut être de taille 2 (pour la 2D) ou de taille 3 (pour la 3D).<br/>
