@@ -8,6 +8,7 @@
 2. [Group](#Group)
 3. [Stack](#stack)
 4. [Create instances on each point of a list](#create-instances-on-each-point-of-a-list)
+5. [Collection](#collection)
 
 ## Instance
 
@@ -382,7 +383,7 @@ Doc.add(instances);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-25.png?raw=true"></br>
 </div>
 
-### Collections
+## Collections
 
 L'objet Collection permet de créer une liste d'instances sur une liste de points qui duplique plusieurs objets au lieu d'un seul.<br/>
 Il prend un seul paramètre à sa création : la liste des objets originaux.<br/>
