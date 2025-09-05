@@ -298,11 +298,10 @@ Doc.add(instances);
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-13.png?raw=true"></br>
-</div><br/><br/><br/>
+</div><br/><br/>
 
 **On 3D sphere**
 
-<br/>
 Si le paramètre rayon est un tableau 3D, le motif sera réparti sur un ellipsoïde dont les rayons sont les valeur du tableau.<br/>
 Si tous les nombres ont la même valeur, l'ellipsoïde sera une sphère.<br/><br/>
 
