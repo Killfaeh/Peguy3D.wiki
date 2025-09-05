@@ -18,7 +18,7 @@ var point = [x, y, z];
 ```
 
 Sous forme de dictionnaire.<br/>
-Cette forme est généralement extraite des courbes avec la méthode "samplePointsWithProperties" et permet d'accompagner le point d'informations utiles pour l'alignement, le lissage ou encore le mapping de textures.<br/><br/>
+Cette forme est généralement extraite des courbes avec la méthode "samplePointsWithProperties" et permet d'accompagner le point d'informations utiles pour l'alignement, le lissage ou encore le mapping de textures.<br/>
 
 **point** : Position du point<br/>
 **tangent** : Tangente à cette position<br/>
