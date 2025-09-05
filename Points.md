@@ -100,6 +100,8 @@ Random.<br/>
 
 Seed.<br/>
 
+Align.<br/>
+
 **On 3D sphere**
 
 Mode sphere.<br/>
