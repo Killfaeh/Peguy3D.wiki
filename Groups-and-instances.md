@@ -312,3 +312,11 @@ Doc.add(spheres);
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-12.png?raw=true"></br>
 </div>
+
+### Collections
+
+...
+
+[Code]
+
+[Image]
