@@ -8,7 +8,7 @@
 2. [Group](#Group)
 3. [Stack](#stack)
 4. [Create instances on each point of a list](#create-instances-on-each-point-of-a-list)
-5. [Collection](#collection)
+5. [Collections](#collections)
 
 ## Instance
 
