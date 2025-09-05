@@ -63,14 +63,22 @@ Doc.add(spheres);
 ```
 
 <div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/icone-travaux.png?raw=true"></br>
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-01.png?raw=true"></br>
 </div>
 
 ## Sample points on curves
 
 ### Simple way
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-02.png?raw=true"></br>
+</div>
+
 ### With tangent and normal information
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-03.png?raw=true"></br>
+</div>
 
 ## Points patterns
 
@@ -80,13 +88,33 @@ Concept<br/>
 
 Base.<br/>
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-04.png?raw=true"></br>
+</div>
+
 Quinconce.<br/>
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-05.png?raw=true"></br>
+</div>
 
 Random.<br/>
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-06.png?raw=true"></br>
+</div>
+
 Seed.<br/>
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-07.png?raw=true"></br>
+</div>
+
 2D<br/>
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-08.png?raw=true"></br>
+</div>
 
 ### Fibonnacci
 
@@ -94,25 +122,65 @@ Seed.<br/>
 
 Mode cercle.<br/>
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-09.png?raw=true"></br>
+</div>
+
 Mode ellipse.<br/>
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-10.png?raw=true"></br>
+</div>
 
 Random.<br/>
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-11.png?raw=true"></br>
+</div>
+
 Seed.<br/>
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-12.png?raw=true"></br>
+</div>
+
 Align.<br/>
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-13.png?raw=true"></br>
+</div>
 
 **On 3D sphere**
 
 Mode sphere.<br/>
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-14.png?raw=true"></br>
+</div>
+
 Mode ellipsoïde.<br/>
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-15.png?raw=true"></br>
+</div>
 
 Random.<br/>
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-16.png?raw=true"></br>
+</div>
+
 Seed.<br/>
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-17.png?raw=true"></br>
+</div>
+
 Align.<br/>
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-18.png?raw=true"></br>
+</div>
 
 <!--### Fibonacci Lattice
 
