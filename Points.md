@@ -2,6 +2,42 @@
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/icone-travaux.png?raw=true"></br>
 </div>
 
+Les points ne sont pas des objets affichables mais sont utiles pour diverses opérations : tracer des polygones, tracer des courbes, dupliquer des objets...<br/><br/>
+
+Un point peut être décrit sous 2 formes : <br/><br/>
+
+Sous forme de tableau de nombres flottants pour simplement définir une position.<br/>
+Ce tableau peut être de taille 2 (pour la 2D) ou de taille 3 (pour la 3D).<br/>
+
+```javascript
+var x = 1.0;
+var y = 0.5;
+var z = 2.0;
+
+var point = [x, y, z];
+```
+
+Sous forme de dictionnaire.<br/>
+Cette forme est généralement extraite des courbes avec la méthode "samplePointsWithProperties" et permet d'accompagner le point d'informations utiles pour l'alignement, le lissage ou encore le mapping de textures.<br/><br/>
+
+**point** : Position du point<br/>
+**tangent** : Tangente à cette position<br/>
+**normal** : Normale à cette position<br/>
+**angle** : Angle formé avec le point précédent et le point suivant<br/>
+**smooth** : Indique si on doit lisser les normales de l'objet que l'on génère<br/>
+**t** : Position le long de la courbe dont le point est extrait.
+
+```javascript
+var point = {
+    point: [0.0, 0.0, 0.0], 
+    tangent: [1.0, 0.0, 0.0],
+    normal: [0.0, 0.0, 1.0],
+    angle: Math.PI,
+    smooth: false,
+    t: 0.5
+};
+```
+
 ## Create points manually
 
 ## Sample points on curves
