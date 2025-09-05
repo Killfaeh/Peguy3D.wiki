@@ -338,7 +338,7 @@ var cone = new Cone(0.5, 1.0);
 
 var circle = new Circle(5.0);
 
-var instances = cone.instancesToPoints(circle.samplePoints(11));
+var instances = cone.instancesToPoints(circle.samplePoints(10));
 
 Doc.add(instances);
 ```
@@ -355,7 +355,7 @@ var cone = new Cone(0.5, 1.0);
 
 var circle = new Circle(5.0);
 
-var instances = cone.instancesToPoints(circle.samplePointsWithProperties(11), true);
+var instances = cone.instancesToPoints(circle.samplePointsWithProperties(10), true);
 
 Doc.add(instances);
 ```
@@ -419,7 +419,7 @@ var collection = new Collection([sphere, cube]);
 
 var circle = new Circle(5.0);
 
-var instances = collection.instancesToPoints(circle.samplePoints(11));
+var instances = collection.instancesToPoints(circle.samplePoints(10));
 
 Doc.add(instances);
 ```
@@ -440,7 +440,7 @@ collection.random(true);
 
 var circle = new Circle(5.0);
 
-var instances = collection.instancesToPoints(circle.samplePoints(11));
+var instances = collection.instancesToPoints(circle.samplePoints(10));
 
 Doc.add(instances);
 ```
@@ -462,7 +462,7 @@ collection.seed(84);
 
 var circle = new Circle(5.0);
 
-var instances = collection.instancesToPoints(circle.samplePoints(11));
+var instances = collection.instancesToPoints(circle.samplePoints(10));
 
 Doc.add(instances);
 ```
