@@ -315,7 +315,9 @@ Doc.add(spheres);
 
 ### Collections
 
-...
+L'objet Collection permet de créer une liste d'instances sur une liste de points qui duplique plusieurs objets au lieu d'un seul.<br/>
+Il prend un seul paramètre à sa création : la liste des objets originaux.<br/>
+L'objet collection propose la méthode instancesToPoints comme les objets affichables.<br/>
 
 ```javascript
 var sphere = new Sphere(0.5);
@@ -335,6 +337,9 @@ Doc.add(instances);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-14.png?raw=true"></br>
 </div>
 
+<br/>
+Duplication des instances sur une courbe.<br/><br/>
+
 ```javascript
 var sphere = new Sphere(0.5);
 var cube = new Cube(0.75);
@@ -351,6 +356,9 @@ Doc.add(instances);
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-15.png?raw=true"></br>
 </div>
+
+<br/>
+Duplication des instances sur des points extraits d'une courbe.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.5);
@@ -369,6 +377,9 @@ Doc.add(instances);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-16.png?raw=true"></br>
 </div>
 
+<br/>
+On peut demander à la collection de sélectionner un objet de façon aléatoire pour chaque instance avec la méthode random.<br/><br/>
+
 ```javascript
 var sphere = new Sphere(0.5);
 var cube = new Cube(0.75);
@@ -386,6 +397,9 @@ Doc.add(instances);
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-17.png?raw=true"></br>
 </div>
+
+<br/>
+La sélection aléatoire des objets pour chaque instance peut être figée en fixant une graine avec la méthode seed.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.5);
@@ -406,6 +420,11 @@ Doc.add(instances);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-18.png?raw=true"></br>
 </div>
 
+<br/>
+On peut définir des poids pour chaque objet pour modifier leur taux d'apparition avec la méthode weights.<br/><br/>
+
+Sans sélection aléatoire.<br/><br/>
+
 ```javascript
 var sphere = new Sphere(0.5);
 var cube = new Cube(0.75);
@@ -423,6 +442,9 @@ Doc.add(instances);
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-19.png?raw=true"></br>
 </div>
+
+<br/>
+Avec sélection aléatoire.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.5);
@@ -442,6 +464,9 @@ Doc.add(instances);
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-20.png?raw=true"></br>
 </div>
+
+<br/>
+Sélection aléatoire figée.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.5);
