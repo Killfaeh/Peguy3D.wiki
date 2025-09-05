@@ -217,7 +217,7 @@ Il prend 2 paramètres lors de sa création : <br/>
 
 **On 2D disc**
 
-<br/>
+<br/><br/>
 Si le paramètre rayon est un nombre flottant, le motif sera inscrit dans un cercle de rayon indiqué<br/><br/>
 
 ```javascript
@@ -302,7 +302,7 @@ Doc.add(instances);
 
 **On 3D sphere**
 
-<br/>
+<br/><br/>
 Si le paramètre rayon est un tableau 3D, le motif sera réparti sur un ellipsoïde dont les rayons sont les valeur du tableau.<br/>
 Si tous les nombres ont la même valeur, l'ellipsoïde sera une sphère.<br/><br/>
 
