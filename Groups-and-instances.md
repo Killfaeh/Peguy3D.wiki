@@ -364,6 +364,24 @@ Doc.add(instances);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-24.png?raw=true"></br>
 </div>
 
+<br/>
+Vous pouvez appliquer une rotation à votre objet avant de créer ses instances. Cela permet de modifier leur manière de s'aligner avec la courbe.<br/><br/>
+
+```javascript
+var cone = new Cone(0.5, 1.0);
+cone.add(new Rotation(-90.0, 'y'));
+
+var circle = new Circle(5.0);
+
+var instances = cone.instancesToPoints(circle.samplePointsWithProperties(10), true);
+
+Doc.add(instances);
+```
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/GroupsAndInstances/groups-instances-25.png?raw=true"></br>
+</div>
+
 ### Collections
 
 L'objet Collection permet de créer une liste d'instances sur une liste de points qui duplique plusieurs objets au lieu d'un seul.<br/>
