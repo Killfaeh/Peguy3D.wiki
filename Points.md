@@ -298,7 +298,7 @@ Doc.add(instances);
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-13.png?raw=true"></br>
-</div><br/>
+</div><br/><br/><br/>
 
 **On 3D sphere**
 
