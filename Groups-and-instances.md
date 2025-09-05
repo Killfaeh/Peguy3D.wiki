@@ -326,7 +326,6 @@ var collection = new Collection([sphere, cube]);
 var points = [[-1.0, -1.0, -1.0], [1.0, -1.0, -1.0], [1.0, 1.0, -1.0], [-1.0, 1.0, -1.0],
 				[-1.0, -1.0, 1.0], [1.0, -1.0, 1.0], [1.0, 1.0, 1.0], [-1.0, 1.0, 1.0]];
 
-
 var instances = collection.instancesToPoints(points);
 
 Doc.add(instances);
