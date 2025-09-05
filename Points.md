@@ -212,12 +212,13 @@ Doc.add(instances);
 L'objet "FibonacciPattern" permet de générer des points répartis sur la base d'une suite de Fibonacci.<br/>
 Cet objet propose un mode 2D et un mode 3D.<br/>
 Il prend 2 paramètres lors de sa création : <br/>
--Le ou les rayons du motif : <br/>
+-Le ou les rayons du motif : s'il s'agit d'un tableau 3D, le motif sera réparti sur un ellipsoïde dont les rayons sont les valeur du tableau.<br/>
 -Le nombre de points.<br/>
 
 **On 2D disc**
 
-Mode cercle.<br/>
+<br/>
+Si le paramètre rayon est un nombre flottant, le motif sera inscrit dans un cercle de rayon indiqué<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.125);
@@ -232,7 +233,8 @@ Doc.add(instances);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-09.png?raw=true"></br>
 </div>
 
-Mode ellipse.<br/>
+<br/>
+Si le paramètre rayon est un tableau 2D, le motif sera inscrit dans une ellipse dont les rayons sont les valeur du tableau<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.125);
@@ -282,7 +284,8 @@ Doc.add(instances);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-12.png?raw=true"></br>
 </div>
 
-Align.<br/>
+<br/>
+Orienter les instances vers l'extérieur du cercle.<br/><br/>
 
 ```javascript
 var cone = new Cone(0.125, 0.5);
@@ -299,7 +302,9 @@ Doc.add(instances);
 
 **On 3D sphere**
 
-Mode sphere.<br/>
+<br/>
+Si le paramètre rayon est un tableau 3D, le motif sera réparti sur un ellipsoïde dont les rayons sont les valeur du tableau.<br/>
+Si tous les nombres ont la même valeur, l'ellipsoïde sera une sphère.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.125);
@@ -314,7 +319,8 @@ Doc.add(instances);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-14.png?raw=true"></br>
 </div>
 
-Mode ellipsoïde.<br/>
+<br/>
+Exemple d'ellipsoïde.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.125);
@@ -364,7 +370,8 @@ Doc.add(instances);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-17.png?raw=true"></br>
 </div>
 
-Align.<br/>
+<br/>
+Orienter les instances vers l'extérieur de la sphère.<br/><br/>
 
 ```javascript
 var cone = new Cone(0.125, 0.5);
