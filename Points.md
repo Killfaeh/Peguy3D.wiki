@@ -65,12 +65,46 @@ Doc.add(spheres);
 
 ## Points patterns
 
+Concept<br/>
+
 ### Grid
+
+Base.<br/>
+
+Quinconce.<br/>
+
+Random.<br/>
+
+Seed.<br/>
+
+2D<br/>
 
 ### Fibonnacci
 
 **On 2D disc**
 
+Mode cercle.<br/>
+
+Mode ellipse.<br/>
+
+Random.<br/>
+
+Seed.<br/>
+
 **On 3D sphere**
 
+Mode sphere.<br/>
+
+Mode ellipsoïde.<br/>
+
+Random.<br/>
+
+Seed.<br/>
+
 ### Fibonacci Lattice
+
+Base.<br/>
+
+Random.<br/>
+
+Seed.<br/>
