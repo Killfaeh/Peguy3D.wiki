@@ -140,7 +140,7 @@ Doc.add(instances);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-04.png?raw=true"></br>
 </div>
 
-<br/><br/>
+<br/>
 Exemple de positionnement en quinconce.<br/><br/>
 
 ```javascript
