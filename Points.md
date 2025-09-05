@@ -209,6 +209,12 @@ Doc.add(instances);
 
 ### Fibonnacci
 
+L'objet "FibonacciPattern" permet de générer des points répartis sur la base d'une suite de Fibonacci.<br/>
+Cet objet propose un mode 2D et un mode 3D.<br/>
+Il prend 2 paramètres lors de sa création : <br/>
+-Le ou les rayons du motif : <br/>
+-Le nombre de points.<br/>
+
 **On 2D disc**
 
 Mode cercle.<br/>
