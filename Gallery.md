@@ -8,6 +8,10 @@ Voici quelques exemples de projets réalisés avec Péguy 3D.<br/>
 
 Concept art réalisé pour le [challenge numéro 17 de Digital Painting School](https://digitalpainting.school/challenges/17-stardiscovery).<br/>
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/Gallery/sci-fi-city.jpg?raw=true"></br>
+</div>
+
 ## Manor of the dark baron of the swamps
 
 Concept art réalisé pour le [challenge numéro 19 de Digital Painting School](https://digitalpainting.school/challenges/19-dark-vs-light).<br/>
