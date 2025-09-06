@@ -1,7 +1,7 @@
 Here is how looks the interface.</br>
 
 <div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/raw/main/demos/quickStartDemoScreenshot.png">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/Start/BasicUse/interface-01.png?raw=true">
 </div></br>
 
 A Péguy 3D project is a directory containing a file named project.json and a file named main.js. 
@@ -16,7 +16,7 @@ Double click on the label or simple click on the copy/paste icon of the row whic
 To add a script in your project, you have to click on the add file icon on the left top, near the double arrow. </br>
 
 <div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/raw/main/doc/02-addScript.png">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/Start/BasicUse/interface-03.png?raw=true">
 </div></br>
 
 Then, enter a name and click on the Ok button.</br>
@@ -24,7 +24,7 @@ Then, enter a name and click on the Ok button.</br>
 A common use of the multiscript approach is to create all materials used in the project and store them appart.</br>
 
 <div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/raw/main/doc/04-materialsScript.png">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/Start/BasicUse/interface-02.png?raw=true">
 </div>
 
 <br/>
