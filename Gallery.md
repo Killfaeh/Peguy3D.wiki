@@ -16,3 +16,7 @@ Concept art réalisé pour le [challenge numéro 17 de Digital Painting School](
 
 Concept art réalisé pour le [challenge numéro 19 de Digital Painting School](https://digitalpainting.school/challenges/19-dark-vs-light).<br/>
 Cette participation a été citée dans les [mentions spéciales](https://youtu.be/i0h2MyIUug4?t=854).<br/>
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/Gallery/haunted-castle.jpg?raw=true"></br>
+</div>
