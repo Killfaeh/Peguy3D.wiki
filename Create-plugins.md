@@ -2,22 +2,22 @@
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/icone-travaux.png?raw=true"></br>
 </div>
 
-Au fur et à mesure que vous utiliserez Péguy 3D, vous créerez des fonctionnalités personnalisées que vous voudrez réutiliser dans plusieurs projets.<br/>
-Copier coller vos fonctions d'un projet à l'autre n'est pas pratique. C'est pourquoi Péguy 3D propose un système de plugins pour vous permettre de les stocker dans un seul endroit et les réutiliser autant de fois que vous le souhaitez facilement.<br/>
+As you use Péguy 3D, you will create custom features that you will want to reuse in multiple projects.<br/>
+Copying and pasting your functions from one project to another is not practical. That's why Péguy 3D offers a plugin system that allows you to store them in one place and reuse them as many times as you want with ease.<br/>
 
-Tous vos plugins doivent être enregistrés dans le dossier <i>~/Documents/Peguy/3D/PlugIns/</i>, ainsi, ils seront chargés automatiquement à chaque lancement de Péguy 3D.<br/>
+All your plugins must be saved in the folder <i>~/Documents/Peguy/3D/PlugIns/</i>, so that they will be loaded automatically each time Péguy 3D is launched.<br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/Plugins/CreatePlugins/plugins-01.png?raw=true"></br>
 </div>
 
 <br/>
-Vous pouvez créer 2 types de plugins :<br/>
--Les plugins simples qui se composent d'un unique script que vous pouvez écrire depuis n'importe quel éditeur de code (comme <i>simple-script-plugin.js</i> ici).<br/>
--Les plugins complexes, qui sont structurés comme un projet Péguy 3D : un dossier, un fichier project.json, un script main.js et vos autres scripts (comme <i>multi-scripts-plugin</i> ici).<br/><br/>
+You can create two types of plugins:<br/>
+-Simple plugins that consist of a single script that you can write from any code editor (such as <i>simple-script-plugin.js</i> here).<br/>
+-Complex plugins, which are structured like a Péguy 3D project: a folder, a project.json file, a main.js script, and your other scripts (such as <i>multi-scripts-plugin</i> here).<br/><br/>
 
-Dans le cas des plugins complexes, le script main.js n'est pas chargé lorsque le plugin est chargé dans Péguy 3D. N'y écrivez donc pas vos fonctionnalités.<br/>
-Le script main.js des plugins complexes sert à faire des tests lorsque vous êtes en train de les développer. Vous pouvez les exécutez en cliquant sur l'icône en double flèche comme pour un projet classique.<br/>
+In the case of complex plugins, the main.js script is not loaded when the plugin is loaded into Péguy 3D. Therefore, do not write your features there.<br/>
+The main.js script for complex plugins is used to run tests while you are developing them. You can run them by clicking on the double arrow icon, just like for a standard project.<br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/Plugins/CreatePlugins/plugins-02.png?raw=true"></br>
