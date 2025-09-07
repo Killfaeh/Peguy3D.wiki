@@ -294,7 +294,7 @@ Doc.add(instances);
 </div>
 
 <br/>
-Orienter les instances vers l'extérieur du cercle.<br/><br/>
+Orient the instances outside the circle.<br/><br/>
 
 ```javascript
 var cone = new Cone(0.125, 0.5);
@@ -379,7 +379,7 @@ Doc.add(instances);
 </div>
 
 <br/>
-Orienter les instances vers l'extérieur de la sphère.<br/><br/>
+Orient the instances outside the sphere.<br/><br/>
 
 ```javascript
 var cone = new Cone(0.125, 0.5);
