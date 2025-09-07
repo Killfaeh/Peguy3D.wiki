@@ -2,9 +2,9 @@
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/icone-travaux.png?raw=true"></br>
 </div>
 
-Plusieurs opérations peuvent être appliquées au document entier.<br/>
+Several operations can be applied to the entire scene.<br/>
 
-La plus courante est l'ajout d'objets ou de groupes d'objets à la scène avec la méthode add pour pouvoir les afficher.<br/>
+The most common is to add objects or groups of objects to the scene using the add method in order to display them.<br/>
 
 ```javascript
 var cube = new Cube(1.0);
@@ -27,7 +27,7 @@ Doc.add([cube, sphere, cylinder, cone]);
 </div>
 
 <br/>
-La seconde est l'application de transformations appliquées à la scène entière.<br/><br/>
+The second is the application of transformations applied to the entire scene.<br/><br/>
 
 ```javascript
 var cube = new Cube(1.0);
@@ -53,10 +53,10 @@ Doc.add(new Scale(0.5, 0.25, 0.75));
 </div>
 
 <br/>
-Et enfin, il faut savoir que pour le calcul d'objets et de courbes qui ne sont pas rectiligne une résolution est sélectionnée par défaut. Plus elle est élevée, plus les courbes seront lisses, plus elle est faible, plus les points seront visibles.<br/>
-Cette résolution vaut 32 par défaut. Vous pouvez la modifier en changeant la valeur de Doc.resolution.<br/><br/>
+Finally, it is important to note that for the calculation of objects and curves that are not straight lines, a resolution is selected by default. The higher it is, the smoother the curves will be; the lower it is, the more visible the points will be.<br/>
+This resolution default value is 32. You can change it by modifying the value of <i>Doc.resolution</i>.<br/><br/>
 
-Résolution par défaut (32).<br/><br/>
+Default resolution (32).<br/><br/>
 
 ```javascript
 var sphere = new Sphere(1.0);
@@ -69,7 +69,7 @@ Doc.add(sphere);
 </div>
 
 <br/>
-Résolution personnalisée de 6.<br/><br/>
+Custom resolution of 6.<br/><br/>
 
 ```javascript
 Doc.resolution = 6;
