@@ -116,6 +116,7 @@ Doc.add(instances);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-03.png?raw=true"></br>
 </div>
 
+<!--
 ### Get one point
 
 ### Get one tangent
@@ -123,6 +124,7 @@ Doc.add(instances);
 ### Get one normal
 
 ### Get total length
+-->
 
 ## Points patterns
 
