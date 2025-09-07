@@ -1,3 +1,5 @@
+# Péguy 3D documentation
+
 [Gallery](https://github.com/Killfaeh/Peguy3D/wiki/Gallery)
 
 ## Start
