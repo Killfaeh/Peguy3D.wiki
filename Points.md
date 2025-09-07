@@ -116,6 +116,14 @@ Doc.add(instances);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Points/points-03.png?raw=true"></br>
 </div>
 
+### Get one point
+
+### Get one tangent
+
+### Get one normal
+
+### Get total length
+
 ## Points patterns
 
 Péguy 3D propose des objets qui génèrent des motifs de points. Ces objets peuvent être passés en paramètre à la méthode "instancesToPoints" des objets affichables et des collections.<br/>
