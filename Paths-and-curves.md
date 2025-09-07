@@ -370,13 +370,60 @@ Doc.add(pipe);
 
 La méthode symetry prend un seul paramètre : le plan par rapport auquel on crée la version symétrique de l'objet path.
 
+```javascript
+var path = new Path();
+path.moveTo([0.0, 0.0, 0.0]);
+path.bezierQ([-1.9, 1.0, 0.125], [-2.0, 0.0, 0.25]);
+path.bezierQ([-0.2, -1.0, 0.125], [1.0, 0.0, -0.25]);
+
+var symetricPath = path.symetry('yz');
+
+var profile = new Circle(0.1);
+
+var pipe1 = new PipeFromCurve(path, profile);
+Doc.add(pipe1);
+
+var pipe2 = new PipeFromCurve(symetricPath, profile);
+Doc.add(pipe2);
+```
+
 ### Reverse
 
 Les paths ont un sens de tracé. Parfois le sens de tracé d'un objet path ne convient pas. Pour ne pas devoir le réécrire en sens inverse, l'objet path propose la méthode reverse.<br/>
 
+```javascript
+var path = new Path();
+path.moveTo([0.0, 0.0, 0.0]);
+path.bezierQ([-1.9, 1.0, 0.125], [-2.0, 0.0, 0.25]);
+path.bezierQ([-0.2, -1.0, 0.125], [1.0, 0.0, -0.25]);
+
+var reversePath = path.reverse();
+
+var profile = new Circle(0.1);
+
+var pipe = new PipeFromCurve(reversePath, profile);
+
+Doc.add(pipe);
+```
+
 ### Repeat
 
 La méthode repeat permet de créer un motif répétitif. Le seul paramètre renseigne le nombre de fois que le motif est répété.
+
+```javascript
+var path = new Path();
+path.moveTo([0.0, 0.0, 0.0]);
+path.arc([1.0, 3.0], 0, 0, 0, [1.0, 0.0, 1.0]);
+path.arc([1.0, 2.0], 0, 0, 1, [-1.0, 0.0, 2.0]);
+path.arc([1.0, 2.0], 0, 0, 0, [2.0, 0.0, 3.0]);
+
+var repeatPath = path.repeat(5);
+
+var profile = new Circle(0.1);
+
+var pipe = new PipeFromCurve(repeatPath, profile);
+Doc.add(pipe);
+```
 
 ### Concatenation
 
