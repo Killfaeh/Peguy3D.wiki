@@ -11,12 +11,12 @@
 3. 2. [Fibonnacci](#fibonnacci)
 3. 3. [Fibonacci Lattice](#fibonacci-lattice)
 
-Les points ne sont pas des objets affichables mais sont utiles pour diverses opérations : tracer des polygones, tracer des courbes, dupliquer des objets...<br/>
+Points are not displayable objects but are useful for various operations: drawing polygons, drawing curves, duplicating objects, etc.<br/>
 
-Un point peut être décrit sous 2 formes : <br/>
+A point can be described in two ways: <br/>
 
-Sous forme de tableau de nombres flottants pour simplement définir une position.<br/>
-Ce tableau peut être de taille 2 (pour la 2D) ou de taille 3 (pour la 3D).<br/>
+In the form of a table of floating point numbers to simply define a position.<br/>
+This table can be size 2 (for 2D) or size 3 (for 3D).<br/>
 
 ```javascript
 var x = 1.0;
@@ -26,15 +26,15 @@ var z = 2.0;
 var point = [x, y, z];
 ```
 
-Sous forme de dictionnaire.<br/>
-Cette forme est généralement extraite des courbes avec la méthode "samplePointsWithProperties" et permet d'accompagner le point d'informations utiles pour l'alignement, le lissage ou encore le mapping de textures.<br/>
+In dictionary form.<br/>
+This way is generally extracted from curves using the <i>samplePointsWithProperties</i> method and provides useful information for alignment, smoothing, or texture mapping.<br/>
 
-**point** : Position du point<br/>
-**tangent** : Tangente à cette position<br/>
-**normal** : Normale à cette position<br/>
-**angle** : Angle formé avec le point précédent et le point suivant<br/>
-**smooth** : Indique si on doit lisser les normales de l'objet que l'on génère<br/>
-**t** : Position le long de la courbe dont le point est extrait.
+**point** : Point position<br/>
+**tangent** : Tangent to this position<br/>
+**normal** : Normal in this position<br/>
+**angle** : Angle formed with the previous point and the next point<br/>
+**smooth** : Indicates whether to smooth the normals of the object being generated.<br/>
+**t** : Position along the curve from which the point is extracted. Varies between 0.0 and 1.0.
 
 ```javascript
 var point = {
@@ -49,7 +49,7 @@ var point = {
 
 ## Create points manually
 
-Vous pouvez créer vos listes de points manuellement dans des tableaux.<br/>
+You can create your point lists manually in tables.<br/>
 
 ```javascript
 var sphere = new Sphere(0.5);
@@ -68,15 +68,15 @@ Doc.add(spheres);
 
 ## Sample points on curves
 
-Vous pouvez générer une liste de points à partir d'une courbe.<br/>
-La méthode samplePoints permet d'extraire des points sous la forme tableau.<br/>
-La méthode samplePointsWithProperties permet d'extraire des points sous la forme dictionnaire.
+You can generate a list of points from a curve.<br/>
+The <i>samplePoints</i> method allows you to extract points in the form of an array.<br/>
+The <i>samplePointsWithProperties</i> method allows you to extract points in dictionary form.
 
 ### Array mode
 
-La méthode samplePoints prend un seul paramètre. Il est facultatif. Il s'agit d'un entier.<br/>
-Si vous le renseignez le nombre de points générés correspondra au nombre entré.<br/>
-Si vous ne le renseignez pas, le nombre de points générés s'appuiera sur la valeur de Doc.resolution. Si la courbe est composée de n portions alors vous obtiendrez n*Doc.resolution points.<br/>
+The <i>samplePoints</i> method takes a single parameter. It is optional. It is an integer.<br/>
+If you enter it, the number of points generated will correspond to the number entered.<br/>
+If you do not use this parameter, the number of points generated will be based on the value of <i>Doc.resolution</i>. If the curve consists of n parts, then you will obtain <i>n*Doc.resolution</i> points.<br/>
 
 ```javascript
 var cone = new Cone(0.5, 1.0);
@@ -96,9 +96,9 @@ Doc.add(instances);
 
 ### Dictionary mode
 
-La méthode samplePointsWithProperties prend un seul paramètre. Il est facultatif. Il s'agit d'un entier.<br/>
-Si vous le renseignez le nombre de points générés correspondra au nombre entré.<br/>
-Si vous ne le renseignez pas, le nombre de points générés s'appuiera sur la valeur de Doc.resolution. Si la courbe est composée de n portions alors vous obtiendrez n*Doc.resolution points.<br/>
+The <i>samplePointsWithProperties</i> method takes a single parameter. It is optional. It is an integer.<br/>
+If you enter it, the number of points generated will correspond to the number entered.<br/>
+If you do not use this parameter, the number of points generated will be based on the value of <i>Doc.resolution</i>. If the curve consists of n parts, then you will obtain <i>n*Doc.resolution</i> points.<br/>
 
 ```javascript
 var cone = new Cone(0.5, 1.0);
@@ -128,14 +128,14 @@ Doc.add(instances);
 
 ## Points patterns
 
-Péguy 3D propose des objets qui génèrent des motifs de points. Ces objets peuvent être passés en paramètre à la méthode "instancesToPoints" des objets affichables et des collections.<br/>
+Péguy 3D offers objects that generate dot patterns. These objects can be passed as parameters to the <i>instancesToPoints</i> method of displayable objects and collections.<br/>
 
 ### Grid
 
-L'objet "GridPattern" prend 7 paramètres lors de sa création.<br/>
-Les 3 premiers paramètres renseignent les dimensions de la grille.<br/>
-Les paramètres 4 à 6 renseignent le nombre de points le de l'axe x, de l'axe y et de l'axe z.<br/>
-Le dernier paramètre permet d'indiquer si les points doivent être positionnés en quinconce ou non.<br/>
+The <i>GridPattern</i> object takes 7 parameters when it is created.<br/>
+The first three parameters specify the dimensions of the grid.<br/>
+Parameters 4 to 6 specify the number of points along the x-axis, y-axis, and z-axis.<br/>
+The last parameter allows you to specify whether the points should be staggered or not.<br/>
 
 ```javascript
 var sphere = new Sphere(0.25);
@@ -151,7 +151,7 @@ Doc.add(instances);
 </div>
 
 <br/>
-Exemple de positionnement en quinconce.<br/><br/>
+Example of staggered positioning.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.25);
@@ -167,7 +167,7 @@ Doc.add(instances);
 </div>
 
 <br/><br/>
-La méthode "random" la composante aléatoire de la position des points. Elle prend un seul paramètre : l'amplitude de la composante aléatoire. Si elle vaut 0.0, il n'y aura pas de composante aléatoire dans la position des points. Plus cette valeur sera élevée plus la position des points sera aléatoire.<br/><br/>
+The <i>random</i> method determines the random component of the position of the points. It takes a single parameter: the amplitude of the random component. If it is 0.0, there will be no random component in the position of the points. The higher this value, the more random the position of the points will be.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.25);
@@ -184,7 +184,7 @@ Doc.add(instances);
 </div>
 
 <br/>
-La méthode "seed" permet de figer le schéma aléatoire pour pouvoir le reproduire à volonté. Elle prend un entier en paramètre. Elle doit être utilisée conjointement avec la méthode "random".<br/><br/>
+The <i>seed</i> method allows the random pattern to be frozen so that it can be reproduced at will. It takes an integer as a parameter. It must be used in conjunction with the <i>random</i> method.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.25);
@@ -202,7 +202,7 @@ Doc.add(instances);
 </div>
 
 <br/>
-Si vous voulez générer une grille en 2D il suffit de mettre le nombre de points le long de l'un des axes à 1.<br/><br/>
+If you want to generate a 2D grid, simply set the number of points along one of the axes to 1.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.25);
@@ -219,15 +219,15 @@ Doc.add(instances);
 
 ### Fibonnacci
 
-L'objet "FibonacciPattern" permet de générer des points répartis sur la base d'une suite de Fibonacci.<br/>
-Cet objet propose un mode 2D et un mode 3D.<br/>
-Il prend 2 paramètres lors de sa création : <br/>
--Le ou les rayons du motif : s'il s'agit d'un tableau 3D, le motif sera réparti sur un ellipsoïde dont les rayons sont les valeur du tableau.<br/>
--Le nombre de points.<br/><br/>
+The <i>FibonacciPattern</i> object allows you to generate points distributed based on the Fibonacci sequence.<br/>
+This object offers a 2D mode and a 3D mode.<br/>
+It takes two parameters when it is created: <br/>
+-The radius or radii of the pattern: if it is a 3D table, the pattern will be distributed over an ellipsoid whose radii are the values in the table.<br/>
+-The number of points.<br/><br/>
 
 **On 2D disc**
 
-Si le paramètre rayon est un nombre flottant, le motif sera inscrit dans un cercle de rayon indiqué<br/><br/>
+If the radius parameter is a floating point number, the pattern will be drawn in a circle with the specified radius.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.125);
@@ -243,7 +243,7 @@ Doc.add(instances);
 </div>
 
 <br/>
-Si le paramètre rayon est un tableau 2D, le motif sera inscrit dans une ellipse dont les rayons sont les valeur du tableau<br/><br/>
+If the radius parameter is a 2D array, the pattern will be inscribed in an ellipse whose radii are the values in the array.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.125);
@@ -259,7 +259,7 @@ Doc.add(instances);
 </div>
 
 <br/>
-La méthode "random" la composante aléatoire de la position des points. Elle prend un seul paramètre : l'amplitude de la composante aléatoire. Si elle vaut 0.0, il n'y aura pas de composante aléatoire dans la position des points. Plus cette valeur sera élevée plus la position des points sera aléatoire.<br/><br/>
+The <i>random</i> method determines the random component of the position of the points. It takes a single parameter: the amplitude of the random component. If it is 0.0, there will be no random component in the position of the points. The higher this value, the more random the position of the points will be.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.125);
@@ -276,7 +276,7 @@ Doc.add(instances);
 </div>
 
 <br/>
-La méthode "seed" permet de figer le schéma aléatoire pour pouvoir le reproduire à volonté. Elle prend un entier en paramètre. Elle doit être utilisée conjointement avec la méthode "random".<br/><br/>
+The <i>seed</i> method allows the random pattern to be frozen so that it can be reproduced at will. It takes an integer as a parameter. It must be used in conjunction with the <i>random</i> method.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.125);
@@ -311,8 +311,8 @@ Doc.add(instances);
 
 **On 3D sphere**
 
-Si le paramètre rayon est un tableau 3D, le motif sera réparti sur un ellipsoïde dont les rayons sont les valeur du tableau.<br/>
-Si tous les nombres ont la même valeur, l'ellipsoïde sera une sphère.<br/><br/>
+If the radius parameter is a 3D array, the pattern will be distributed over an ellipsoid whose radii are the values in the array.<br/>
+If all numbers have the same value, the ellipsoid will be a sphere.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.125);
@@ -328,7 +328,7 @@ Doc.add(instances);
 </div>
 
 <br/>
-Exemple d'ellipsoïde.<br/><br/>
+Example of an ellipsoid.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.125);
@@ -344,7 +344,7 @@ Doc.add(instances);
 </div>
 
 <br/>
-La méthode "random" la composante aléatoire de la position des points. Elle prend un seul paramètre : l'amplitude de la composante aléatoire. Si elle vaut 0.0, il n'y aura pas de composante aléatoire dans la position des points. Plus cette valeur sera élevée plus la position des points sera aléatoire.<br/><br/>
+The <i>random</i> method determines the random component of the position of the points. It takes a single parameter: the amplitude of the random component. If it is 0.0, there will be no random component in the position of the points. The higher this value, the more random the position of the points will be.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.125);
@@ -361,7 +361,7 @@ Doc.add(instances);
 </div>
 
 <br/>
-La méthode "seed" permet de figer le schéma aléatoire pour pouvoir le reproduire à volonté. Elle prend un entier en paramètre. Elle doit être utilisée conjointement avec la méthode "random".<br/><br/>
+The <i>seed</i> method allows the random pattern to be frozen so that it can be reproduced at will. It takes an integer as a parameter. It must be used in conjunction with the <i>random</i> method.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.125);
