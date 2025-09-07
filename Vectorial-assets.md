@@ -2,9 +2,9 @@
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/icone-travaux.png?raw=true">
 </div>
 
-Certaines courbes sont trop difficiles à tracer en entrant des chiffres à la main et il peut s'avérer plus confortable de les dessiner à la main dans son logiciel de dessin vectoriel préféré. Péguy 3D propose donc une bibliothèque d'assets vectoriels que vous pouvez personnaliser avec vos propres fichiers SVG que vous pourrez réutiliser dans tous vos projets.<br/>
+Some curves are too difficult to draw by entering numbers manually, and it may be easier to draw them by hand in your favorite vector drawing software. Péguy 3D offers a library of vector assets that you can customize with your own SVG files, which you can reuse in all your projects.<br/>
 
-<b>/!\ Notez que l'axe y en 2D est inversé par rapport à la 3D. Vos éléments vectoriels se retrouveront donc la tête en bas une fois importés dans votre projet 3D. Prenez le bien en compte en dessinant vos éléments vectoriels. /!\ </b> <br/>
+<b>/!\ Note that the y-axis in 2D is reversed compared to 3D. Your vector elements will therefore be upside down once imported into your 3D project. Take this into account when drawing your vector elements. /!\ </b> <br/>
 
 ## Manage assets
 
@@ -22,15 +22,15 @@ You can drag and drop SVG files to add assets in the library.</br><br/><br/>
 </div>
 
 <br/>
-Vous pouvez ajouter des métadonnées à chacun de vos assets pour faciliter leur recherche.<br/>
-Pour cela, sélectionnez l'asset de votre choix, puis cliquez sur l'icône de crayon en bas à droite.<br/><br/><br/>
+You can add metadata to each of your assets to make them easier to find.<br/>
+To do this, select the asset of your choice, then click on the pencil icon at the bottom right.<br/><br/><br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-02.png?raw=true">
 </div>
 
 <br/>
-Vous pouvez saisir des mots clé (à séparer avec une virgule) et une description. Cliquez sur Ok pour enregistrer les modifications.<br/><br/><br/>
+You can enter keywords (separated by commas) and a description. Click OK to save your changes.<br/><br/><br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-03.png?raw=true">
@@ -38,24 +38,24 @@ Vous pouvez saisir des mots clé (à séparer avec une virgule) et une descripti
 
 ## Insert code
 
-Lorsque votre bibliothèque d'assets vectoriels est alimentée, vous pouvez y accéder dans l'onglet vectorial assets du panneau de droite.<br/>
+Once your vector assets library is populated, you can access it in the vector assets tab of the right-hand panel.<br/>
 
 [image]
 
 <br/>
-Recherchez et double cliquez sur l'asset qui vous intéresse et une popup d'options s'affiche.<br/><br/>
+Search for and double-click on the asset you are interested in, and a pop-up window with options will appear.<br/><br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-13.png?raw=true">
 </div>
 
 <br/>
-Dans la partie de gauche est affiché un aperçu de l'asset original.<br/>
-Dans la partie de droite s'affiche une liste des sous objets de l'asset. Vous devez en sélectionner un en cliquant dessus.<br/>
-La liste déroulante "Insert as" vous permet de sélectionner les type d'objet que vous voulez générer à partir de l'objet vectoriel.<br/>
-L'option "Convert to code" indique sous quelle forme vous voulez écrire le code. Si l'option est décochée, le code se présentera sous forme d'appel à l'identifiant de l'asset, ce qui rendra votre projet dépendant de votre bibliothèque d'assets, vous ne pourrez donc pas le partager. Si l'option est cochée, l'objet vectoriel sera converti en objet Path, ce qui rendra votre code plus lourd, mais votre projet sera indépendant de votre bibliothèques d'assets et sera partageable.<br/><br/>
+The left side shows a preview of the original asset.<br/>
+The right-hand side displays a list of the asset's sub-objects. Select one by clicking on it.<br/>
+The <i>Insert as</i> drop-down list allows you to select the type of object you want to generate from the vector object.<br/>
+The <i>Convert to code</i> option indicates the format in which you want to write the code. If the option is unchecked, the code will be presented as a call to the asset identifier, which will make your project dependent on your asset library, meaning you will not be able to share it. If the option is checked, the vector object will be converted to a <i>Path</i> object, which will make your code heavier, but your project will be independent of your asset libraries and will be shareable.<br/><br/>
 
-Cliquez sur ok et un block de code sera automatiquement collé dans votre projet.<br/><br/>
+Click OK and a block of code will be automatically pasted into your project.<br/><br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-04.png?raw=true">
@@ -63,7 +63,7 @@ Cliquez sur ok et un block de code sera automatiquement collé dans votre projet
 
 ### Polygon
 
-Exemple de polygon généré via un appel d'identifiant.<br/>
+Example of a polygon generated via an identifier call.<br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-05.png?raw=true">
@@ -79,7 +79,7 @@ polygon.loadFromAsset("1703159553020", "17031595530264");
 ```
 
 <br/>
-Exemple de polygon généré via un path autonome.<br/><br/>
+Example of a polygon generated via an autonomous path.<br/><br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-06.png?raw=true">
@@ -101,7 +101,7 @@ wire.bezierC([308.2164, 104.925], [393.4054, 34.94500000000001], [430.0474000000
 
 ### Path
 
-Exemple de path généré via un appel d'identifiant.<br/>
+Example of a path generated via an identifier call.<br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-07.png?raw=true">
@@ -119,7 +119,7 @@ path.close();
 ```
 
 <br/>
-Exemple de path généré via un path autonome.<br/><br/>
+Example of a path generated via a standalone path.<br/><br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-08.png?raw=true">
@@ -141,7 +141,7 @@ wire.bezierC([308.2164, 104.925], [393.4054, 34.94500000000001], [430.0474000000
 
 ### Extrusion
 
-Exemple d'extrusion générée via un appel d'identifiant.<br/>
+Example of extrusion generated via an identifier call.<br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-09.png?raw=true">
@@ -157,7 +157,7 @@ extrusion.loadFromAsset("1703159553020", "17031595530264");
 ```
 
 <br/>
-Exemple d'extrusion générée via un path autonome.<br/><br/>
+Example of extrusion generated via an autonomous path.<br/><br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-10.png?raw=true">
@@ -181,7 +181,7 @@ var extrusion = new Extrusion(wire.samplePoints(), 2.0, "z");
 
 ### Revolution
 
-Exemple de revolution générée via un appel d'identifiant.<br/>
+Example of a revolution generated via an identifier call.<br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-11.png?raw=true">
@@ -197,7 +197,7 @@ revolution.loadFromAsset("1703159553020", "17031595530264");
 ```
 
 <br/>
-Exemple de revolution générée via un path autonome.<br/><br/>
+Example of a revolution generated via an autonomous path.<br/><br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/VectorialAssets/vertorial-assets-12.png?raw=true">
