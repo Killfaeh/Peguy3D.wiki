@@ -368,8 +368,17 @@ Doc.add(pipe);
 
 ### Symetry
 
+La méthode symetry prend un seul paramètre : le plan par rapport auquel on crée la version symétrique de l'objet path.
+
 ### Reverse
 
-### Concat
+Les paths ont un sens de tracé. Parfois le sens de tracé d'un objet path ne convient pas. Pour ne pas devoir le réécrire en sens inverse, l'objet path propose la méthode reverse.<br/>
 
 ### Repeat
+
+La méthode repeat permet de créer un motif répétitif. Le seul paramètre renseigne le nombre de fois que le motif est répété.
+
+### Concatenation
+
+Vous pouvez concaténer plusieurs objets Path en passant une liste de path en paramètre à la création d'un nouvel objet Path.<br/>
+Si le point d'arrivée du path précédent ne coïncide par avec le point de départ du path suivant, une ligne droite est créée entre les 2.
