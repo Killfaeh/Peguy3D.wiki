@@ -34,7 +34,7 @@ sudo apt install npm
 
 ## Download and extract the archive
 
-Download the project archive via this Google Drive link : [https://drive.google.com/file/d/1JluslFJJaTQf5iry-0sbnD6rftSw0af1/view?usp=sharing](https://drive.google.com/file/d/1JluslFJJaTQf5iry-0sbnD6rftSw0af1/view?usp=sharing)<br/>
+Download the project archive via this Google Drive link : [https://drive.google.com/file/d/1Drlo52vBj-gclfU7BPNi0jauseG5C2UQ/view?usp=sharing](https://drive.google.com/file/d/1Drlo52vBj-gclfU7BPNi0jauseG5C2UQ/view?usp=sharing)<br/>
 Then, extract it.
 
 <div align="center">
