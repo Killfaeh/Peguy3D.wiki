@@ -417,7 +417,7 @@ path.arc([1.0, 3.0], 0, 0, 0, [1.0, 0.0, 1.0]);
 path.arc([1.0, 2.0], 0, 0, 1, [-1.0, 0.0, 2.0]);
 path.arc([1.0, 2.0], 0, 0, 0, [2.0, 0.0, 3.0]);
 
-var repeatPath = path.repeat(5);
+var repeatPath = path.repeat(3);
 
 var profile = new Circle(0.1);
 
@@ -429,3 +429,24 @@ Doc.add(pipe);
 
 Vous pouvez concaténer plusieurs objets Path en passant une liste de path en paramètre à la création d'un nouvel objet Path.<br/>
 Si le point d'arrivée du path précédent ne coïncide par avec le point de départ du path suivant, une ligne droite est créée entre les 2.
+
+```javascript
+var part1 = new Path([]);
+part1.moveTo([0.066, 0.27, 0.0]);
+part1.bezierC([-0.06, 0.06, 0.0], [0.13, -0.06, 0.0], [0.27, 0.09, 0.0]);
+
+var part2 = new Path([]);
+part2.moveTo([0.45, 0.134, 0.0]);
+part2.bezierC([0.67, 0.016, 0.0], [0.8, 0.12, 0.0], [0.59, 0.35, 0.0]);
+
+var part3 = new Path([]);
+part3.moveTo([0.43, 0.51]);
+part3.bezierC([0.37, 0.76, 0.0], [0.11, 0.71, 0.0], [0.15, 0.45, 0.0]);
+
+var path = new Path([part1, part2, part3]);
+
+var profile = new Circle(0.01);
+
+var pipe = new PipeFromCurve(path, profile);
+Doc.add(pipe);
+```
