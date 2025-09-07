@@ -2,21 +2,21 @@
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/icone-travaux.png?raw=true"></br>
 </div>
 
-Les transformations permettent de déplacer, faire pivoter ou même redimensionner des objets ou des groupes d'objets.<br/>
-Il existe 3 types de transformations : la translation, la rotation et le changement d'échelle.<br/>
-Les transformation se présentent sous forme d'objets que l'on peut ajouter au objets ou groupes via la méthode add.<br/>
-Vous pouvez cumuler autant de transformations que vous voulez sur un même objet ou un même groupe.
+Transformations allow you to move, rotate, or even resize objects or groups of objects.<br/>
+There are three types of transformations: translation, rotation, and scaling.<br/>
+Transformations are represented as objects that can be added to objects or groups using the <i>add</i> method.<br/>
+You can apply as many transformations as you want to the same object or group.
 
 ## Table of Contents
 
 1. [Translation](#translation)
 2. [Rotation](#rotation)
 3. [Scale](#scale)
-4. [Appliquer les transformations à un groupe ou au document](#appliquer-les-transformations-à-un-groupe-ou-au-document)
+4. [Apply transformations to a group or to the scene](#apply-transformations-to-a-group-or-to-the-scene)
 
 ## Translation
 
-L'objet Translation prend 3 paramètres : le déplacement le long de l'axe x, le déplacement le long de l'axe y et le déplacement le long de l'axe z.<br/>
+The Translation object takes three parameters: the displacement along the x-axis, the displacement along the y-axis, and the displacement along the z-axis.<br/>
 
 ```javascript
 var cube = new Cube(1.0);
@@ -32,7 +32,7 @@ Doc.add(cube);
 
 ## Rotation
 
-L'objet rotation prend 2 paramètres : l'angle de rotation (en degrés) et l'axe autour duquel effectuer la rotation.<br/>
+The rotation object takes two parameters: the rotation angle (in degrees) and the axis around which to rotate.<br/>
 
 ```javascript
 var cube = new Cube(1.0);
@@ -47,7 +47,7 @@ Doc.add(cube);
 </div>
 
 <br/>
-Rotation autour de l'axe y.<br/><br/>
+Rotation around the y-axis.<br/><br/>
 
 ```javascript
 var cube = new Cube(1.0);
@@ -62,7 +62,7 @@ Doc.add(cube);
 </div>
 
 <br/>
-Rotation autour de l'axe x.<br/><br/>
+Rotation around the x-axis.<br/><br/>
 
 ```javascript
 var cube = new Cube(1.0);
@@ -78,9 +78,9 @@ Doc.add(cube);
 
 ## Scale
 
-L'objet Scale peut prendre un ou 3 paramètres.<br/><br/>
+The Scale object can take one or three parameters.<br/><br/>
 
-Si vous n'entrer qu'un seul paramètre, le même redimensionnement sera appliqué sur les trois axes (x, y et z).<br/>
+If you enter only one parameter, the same resizing will be applied to all three axes (x, y, and z).<br/>
 
 ```javascript
 var cube = new Cube(1.0);
@@ -95,7 +95,7 @@ Doc.add(cube);
 </div>
 
 <br/>
-Si vous entrez 3 paramètres, le première renseigne la mise à l'échelle selon l'axe x, le second renseigne la mise à l'échelle selon l'axe y et le troisième renseigne la mise à l'échelle selon l'axe z.<br/><br/>
+If you enter three parameters, the first specifies the scaling along the x-axis, the second specifies the scaling along the y-axis, and the third specifies the scaling along the z-axis.<br/><br/>
 
 ```javascript
 var cube = new Cube(1.0);
@@ -109,11 +109,11 @@ Doc.add(cube);
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Transformations/transformations-06.png?raw=true"></br>
 </div>
 
-## Appliquer les transformations à un groupe ou au document
+## Apply transformations to a group or to the scene
 
-Les transformations ne sont pas applicable uniquement aux objets. Elles peuvent être appliquées à un groupe ou au document entier.<br/><br/>
+Transformations are not only applicable to objects. They can be applied to a group or to the entire scene.<br/><br/>
 
-Cas d'un groupe.<br/>
+Case of a group.<br/>
 
 ```javascript
 var cube = new Cube(1.0);
@@ -141,7 +141,7 @@ Doc.add(group);
 </div>
 
 <br/>
-Cas du document entier.<br/><br/>
+Case of the entire scene.<br/><br/>
 
 ```javascript
 var cube = new Cube(1.0);
