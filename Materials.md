@@ -2,14 +2,14 @@
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/icone-travaux.png?raw=true"></br>
 </div>
 
-Vous pouvez créer des matériaux et les appliquer à vos objets. Ils sont simples mais vous permettent de dégrossir le travail si vous voulez en créer de plus évolués dans un autre logiciel de 3D après export. Il ne vous restera qu'à les modifier sans avoir à perdre du temps à les attribuer.<br/><br/>
+You can create materials and apply them to your objects. They are simple but allow you to rough out your work if you want to create more advanced shders in another 3D software program after exporting. All you have to do is modify them without wasting time assigning them.<br/><br/>
 
-L'objet Material ne prend qu'un seul paramètre à sa création : son nom.<br/>
-Vous pouvez changer sa couleur de base avec la méthode baseColor. Les couleurs sont définies par des tableau de 3 nombres flottant dont la valeur va de 0.0 (noir) à 1.0 (blanc). Le premier nombre correspond au rouge, le second au vert et le troisième au bleu.<br/>
-La méthode specular permet de renseigner l'intensité des reflets. (0.0 pour un objet matte, jusqu'à 400.0 ou 500.0 pour les objets brillants. Il n'y a pas vraiment de limite, mais au-delà le reflet ne se voit plus tellement il est petit).<br/>
-La méthode specularColor permet de définir la couleur du reflet spéculaire.<br/>
+The <i>Material</i> object takes only one parameter when it is created: its name.<br/>
+You can change its base color using the <i>baseColor</i> method. Colors are defined by tables of 3 floating point numbers ranging in value from 0.0 (black) to 1.0 (white). The first number corresponds to red, the second to green, and the third to blue.<br/>
+The <i>specular</i> method allows you to specify the intensity of reflections. (0.0 for a matte object, up to 400.0 or 500.0 for shiny objects. There isn't really a limit, but beyond that point, the reflection is so small that it can no longer be seen.)<br/>
+The <i>specularColor</i> method allows you to define the color of the specular reflection.<br/>
 
-Exemple d'objet matte rouge.<br/>
+Example of a red matte object.<br/>
 
 ```javascript
 var material = new Material('material-name');
@@ -29,7 +29,7 @@ Doc.add(sphere);
 </div>
 
 <br/>
-Exemple d'objet rouge brillant avec reflet blanc.<br/><br/>
+Example of a shiny red object with a white reflection.<br/><br/>
 
 ```javascript
 var material = new Material('material-name');
@@ -49,7 +49,7 @@ Doc.add(sphere);
 </div>
 
 <br/>
-Exemple d'objet rouge brillant avec reflet jaune.<br/><br/>
+Example of a shiny red object with a yellow reflection.<br/><br/>
 
 ```javascript
 var material = new Material('material-name');
