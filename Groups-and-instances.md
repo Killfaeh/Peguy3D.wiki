@@ -12,7 +12,7 @@
 
 ## Instance
 
-Les instances permettent d'afficher un même objet plusieurs fois à des positions et tailles différentes au lieu de créer plusieurs objets différents. Cela permet d'économiser de la mémoire.<br/>
+Instances allow you to display the same object multiple times in different positions and sizes instead of creating several different objects. This saves memory.<br/>
 
 ```javascript
 var sphere = Sphere(0.5);
@@ -32,9 +32,9 @@ Doc.add(instance2);
 
 ## Group
 
-Les groupes permettent de regrouper un ensemble objets (ou groupes) et de leur appliquer des transformations en une seules fois.<br/><br/>
+Groups allow you to group together a set of objects (or groups) and apply transformations to them all at once.<br/><br/>
 
-Vous pouvez ajouter des objets à un groupe lors de sa création.<br/>
+You can add items to a group when you create it.<br/>
 
 ```javascript
 var sphere = Sphere(0.5);
@@ -56,7 +56,7 @@ Doc.add(group);
 </div>
 
 <br/>
-Ou les ajouter dans un second temps.<br/><br/>
+Or add them later.<br/><br/>
 
 ```javascript
 var sphere = Sphere(0.5);
@@ -80,8 +80,8 @@ Doc.add(group);
 
 ## Stack
 
-L'objet Stack est une sorte de groupe qui a la particularité d'empiler automatiquement les objets que vous lui passez en paramètre.<br/>
-Il prend 3 paramètres : la liste des objets à empiler, l'axe le long duquel effectuer l'empilement et un drapeau qui indique comment ferrer l'empilement (-1 : côté négatif, 0 centré, 1: côté positif).<br/><br/>
+The <i>Stack</i> object is a kind of group that has the particularity of automatically stacking the objects that you pass to it as parameters.<br/>
+It takes three parameters: the list of objects to stack, the axis along which to stack, and a flag that indicates how to stack (-1: negative side, 0: centered, 1: positive side).<br/><br/>
 
 ```javascript
 var cube = new Cube(1.0);
@@ -98,7 +98,7 @@ Doc.add(stack);
 </div>
 
 <br/>
-Il est possible d'ajouter les éléments après la création de l'objet Stack.<br/><br/>
+It is possible to add elements after creating the <i>Stack</i> object.<br/><br/>
 
 ```javascript
 var cube = new Cube(1.0);
@@ -128,7 +128,7 @@ Doc.add(stack);
 </div>
 
 <br/>
-Vous pouvez appliquer des transformations sur un objet Stack comme sur n'importe quel groupe.<br/><br/>
+You can apply transformations to a Stack object just like you would to any group.<br/><br/>
 
 ```javascript
 var cube = new Cube(1.0);
@@ -147,7 +147,7 @@ Doc.add(stack);
 </div>
 
 <br/>
-Ferrer du côté négatif.<br/><br/>
+Negative side.<br/><br/>
 
 ```javascript
 var cube = new Cube(1.0);
@@ -164,7 +164,7 @@ Doc.add(stack);
 </div>
 
 <br/>
-Centrer.<br/><br/>
+Center.<br/><br/>
 
 ```javascript
 var cube = new Cube(1.0);
@@ -181,7 +181,7 @@ Doc.add(stack);
 </div>
 
 <br/>
-Aligner le long de l'axe x.<br/><br/>
+Align along the x-axis.<br/><br/>
 
 ```javascript
 var cube = new Cube(1.0);
@@ -198,7 +198,7 @@ Doc.add(stack);
 </div>
 
 <br/>
-Aligner le long de l'axe y.<br/><br/>
+Align along the y-axis.<br/><br/>
 
 ```javascript
 var cube = new Cube(1.0);
@@ -215,7 +215,7 @@ Doc.add(stack);
 </div>
 
 <br/>
-Vous pouvez aussi faire apparaître plusieurs fois le même objet en l'appelant autant de fois que vous le souhaitez dans la liste.<br/><br/>
+You can also display the same object multiple times by calling it as many times as you want in the list.<br/><br/>
 
 ```javascript
 var cube = new Cube(1.0);
@@ -232,7 +232,7 @@ Doc.add(stack);
 </div>
 
 <br/>
-Il est possible d'ajouter des groupes à l'objet Stack. Chaque groupe sera traiter comme un objet à part entière.<br/><br/>
+It is possible to add groups to the Stack object. Each group will be treated as an object.<br/><br/>
 
 ```javascript
 var objectsList = [];
@@ -293,11 +293,11 @@ Doc.add(stack);
 </div>
 
 <br/>
-L'idée de base lorsque j'ai créé cet objet, c'était de pouvoir empiler les étages d'une tour rapidement.
+The basic idea when I created this object was to be able to stack the floors of a tower quickly.
 
 ## Create instances on each point of a list
 
-Vous pouvez créer automatiquement des instances sur la base d'une liste de points avec la méthode instancesToPoints que possèdent tous les objets affichables.<br/>
+You can automatically create instances based on a list of points using the <i>instancesToPoints</i> method, which is available for all displayable objects.<br/>
 
 ```javascript
 var sphere = new Sphere(0.5);
@@ -315,7 +315,7 @@ Doc.add(spheres);
 </div>
 
 <br/>
-Les instances peuvent être créées le long d'une courbe. Le nombre d'instances correspond à la résolution de calcul des portions de courbe "Doc.resolution".<br/><br/>
+Instances can be created along a curve. The number of instances corresponds to the calculation resolution of the curve segments <i>Doc.resolution.</i><br/><br/>
 
 ```javascript
 var cone = new Cone(0.5, 1.0);
@@ -332,7 +332,7 @@ Doc.add(instances);
 </div>
 
 <br/>
-Pour maîtriser le nombre de points sur la courbe, il faut utiliser la méthode samplePoints de la courbe.<br/><br/>
+To control the number of points on the curve, use the curve's <i>samplePoints</i> method.<br/><br/>
 
 ```javascript
 var cone = new Cone(0.5, 1.0);
@@ -349,7 +349,7 @@ Doc.add(instances);
 </div>
 
 <br/>
-Ou avec la méthode samplePointsWithProperties combinée au paramètre d'alignement de la méthode instancesToPoints.<br/><br/>
+Or with the <i>samplePointsWithProperties</i> method combined with the alignment parameter of the <i>instancesToPoints</i> method.<br/><br/>
 
 ```javascript
 var cone = new Cone(0.5, 1.0);
@@ -366,7 +366,7 @@ Doc.add(instances);
 </div>
 
 <br/>
-Vous pouvez appliquer une rotation à votre objet avant de créer ses instances. Cela permet de modifier leur manière de s'aligner avec la courbe.<br/><br/>
+You can rotate your object before creating its instances. This allows you to change the way they align with the curve.<br/><br/>
 
 ```javascript
 var cone = new Cone(0.5, 1.0);
@@ -385,9 +385,9 @@ Doc.add(instances);
 
 ## Collections
 
-L'objet Collection permet de créer une liste d'instances sur une liste de points qui duplique plusieurs objets au lieu d'un seul.<br/>
-Il prend un seul paramètre à sa création : la liste des objets originaux.<br/>
-L'objet collection propose la méthode instancesToPoints comme les objets affichables.<br/>
+The <i>Collection</i> object allows you to create a list of instances on a list of points that duplicates multiple objects instead of just one.<br/>
+It takes a single parameter when created: the list of original objects.<br/>
+The <i>Collection</i> object offers the <i>instancesToPoints</i> method, just like displayable objects.<br/>
 
 ```javascript
 var sphere = new Sphere(0.5);
@@ -408,7 +408,7 @@ Doc.add(instances);
 </div>
 
 <br/>
-Duplication des instances sur une courbe.<br/><br/>
+Duplication of instances on a curve.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.5);
@@ -428,7 +428,7 @@ Doc.add(instances);
 </div>
 
 <br/>
-Duplication des instances sur des points extraits d'une courbe.<br/><br/>
+Duplication of instances on points extracted from a curve.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.5);
@@ -448,7 +448,7 @@ Doc.add(instances);
 </div>
 
 <br/>
-On peut demander à la collection de sélectionner un objet de façon aléatoire pour chaque instance avec la méthode random.<br/><br/>
+You can make the collection to select an object randomly for each instance using the <i>random</i> method.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.5);
@@ -469,7 +469,7 @@ Doc.add(instances);
 </div>
 
 <br/>
-La sélection aléatoire des objets pour chaque instance peut être figée en fixant une graine avec la méthode seed.<br/><br/>
+The random selection of objects for each instance can be fixed using the <i>seed</i> method.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.5);
@@ -491,7 +491,7 @@ Doc.add(instances);
 </div>
 
 <br/>
-On peut définir des poids pour chaque objet pour modifier leur taux d'apparition avec la méthode weights.<br/><br/>
+Weights can be defined for each object to modify their appearance rate using the <i>weights</i> method.<br/><br/>
 
 Sans sélection aléatoire.<br/><br/>
 
@@ -514,7 +514,7 @@ Doc.add(instances);
 </div>
 
 <br/>
-Avec sélection aléatoire.<br/><br/>
+With random selection.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.5);
@@ -536,7 +536,7 @@ Doc.add(instances);
 </div>
 
 <br/>
-Sélection aléatoire figée.<br/><br/>
+Random selection frozen.<br/><br/>
 
 ```javascript
 var sphere = new Sphere(0.5);
