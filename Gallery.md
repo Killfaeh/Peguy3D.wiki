@@ -16,6 +16,18 @@ Concept art réalisé pour le [challenge numéro 17 de Digital Painting School](
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/Gallery/3D-buildings-temples-lighthouses.png?raw=true"></br>
 </div>
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/Gallery/capture-temple-1.png?raw=true"></br>
+</div>
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/Gallery/capture-temple-2.png?raw=true"></br>
+</div>
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/Gallery/capture-light-house-1.png?raw=true"></br>
+</div>
+
 ## Manor of the dark baron of the swamps
 
 Concept art réalisé pour le [challenge numéro 19 de Digital Painting School](https://digitalpainting.school/challenges/19-dark-vs-light).<br/>
@@ -23,4 +35,8 @@ Cette participation a été citée dans les [mentions spéciales](https://youtu.
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/Gallery/haunted-castle.jpg?raw=true"></br>
+</div>
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/Gallery/capture-haunted-castle.png?raw=true"></br>
 </div>
