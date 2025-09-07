@@ -34,11 +34,11 @@ sudo apt install npm
 
 ## Download and extract the archive
 
-Download the project archive via this Google Drive link : [https://drive.google.com/file/d/1_TKQqvfn-6rx_mmNWef_ONcEg_WtZAoQ/view?usp=sharing](https://drive.google.com/file/d/1_TKQqvfn-6rx_mmNWef_ONcEg_WtZAoQ/view?usp=sharing)</br>
+Download the project archive via this Google Drive link : [https://drive.google.com/file/d/1_TKQqvfn-6rx_mmNWef_ONcEg_WtZAoQ/view?usp=sharing](https://drive.google.com/file/d/1_TKQqvfn-6rx_mmNWef_ONcEg_WtZAoQ/view?usp=sharing)<br/>
 Then, extract it.
 
 <div align="center">
-<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/Start/Installation/00-installation.png"></br>
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/Start/Installation/00-installation.png"><br/>
 </div>
 <div align="center">
 Archive content
