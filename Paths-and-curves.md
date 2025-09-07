@@ -2,14 +2,14 @@
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/icone-travaux.png?raw=true"></br>
 </div>
 
-Les chemins et autres éléments de type courbe ne sont pas des éléments affichables mais servent de guide pour dessiner d'autres formes (comme des extrusions, des révolutions ou des tuyaux...).
+Paths and other curve-type elements are not displayable elements but serve as guides for drawing other shapes (such as extrusions, revolutions, or pipes, etc.).
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-01.jpg?raw=true"></br>
 </div>
 
 <br/>
-La plupart des éléments 2D héritent de l'objet Path et peuvent donc aussi servir de guide pour dessiner des éléments 3D (comme le cercle, l'ellipse ou le carré...).<br/><br/>
+Most 2D elements inherit from the Path object and can therefore also be used as guides for drawing 3D elements (such as circles, ellipses, squares, etc.).<br/><br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-02.jpg?raw=true"></br>
@@ -23,8 +23,8 @@ La plupart des éléments 2D héritent de l'objet Path et peuvent donc aussi ser
 
 ## Line
 
-L'objet <i>Line</i> prend 2 paramètres à sa création : le point de départ et le point d'arrivé.<br/>
-C'est points peuvent aussi bien être des points 2D que des points 3D. Si vous entrez des points 2D, la ligne sera dessinée dans le plan xy.<br/>
+The <i>Line</i> object takes two parameters when it is created: the starting point and the ending point.<br/>
+These points can be either 2D or 3D points. If you enter 2D points, the line will be drawn in the xy plane.<br/>
 
 ```javascript
 var line = new Line([-1.0, -1.0, 0.0], [1.0, 1.0, 1.0]);
@@ -42,9 +42,9 @@ Doc.add(pipe);
 
 ## Polyline
 
-L'objet <i>Polyline</i> prend un seul paramètre à sa création : une liste de points.<br/>
-Le polyline dessine des lignes droites entre chaque points passé en paramètre.<br/>
-Les points peuvent aussi bien être des points 2D que des points 3D. Si vous entrez des points 2D, la figure sera dessinée dans le plan xy.<br/>
+The <i>Polyline</i> object takes a single parameter when it is created: a list of points.<br/>
+The <i>Polyline</i> draws straight lines between each point passed as a parameter.<br/>
+Points can be either 2D points or 3D points. If you enter 2D points, the figure will be drawn in the <i>xy</i> plane.<br/>
 
 ```javascript
 var polyline = new Polyline([[-1.0, -1.0, 0.5], [1.0, -1.0, 1.0], [0.0, 1.0, 1.5], [-1.0, -1.0, 2.0]]);
@@ -62,9 +62,9 @@ Doc.add(pipe);
 
 ## Path
 
-L'objet <i>Path</i> est une courbe composite qui peut comporter une suite de ligne droite, d'arc d'ellipse et de courbes de Bézier.<br/>
-Il prend un seul paramètre : la liste de portions du chemin qui sont nommées "commandes".<br/>
-Ces commandes peuvent être écrites sous 2 formes : sous forme de tableaux ou sous forme de fonctions.<br/>
+The <i>Path</i> object is a composite curve that can include a sequence of straight lines, elliptical arcs, and Bézier curves.<br/>
+It takes a single parameter: the list of portions of the path that are named <i>commands</i>.<br/>
+These commands can be written in two forms: as tables or as functions.<br/>
 
 ```javascript
 var path = new Path([]);
@@ -85,7 +85,7 @@ Doc.add(pipe);
 </div>
 
 <br/>
-Sous la forme tableau, le premier élément indique le type de commande.<br/><br/>
+In table form, the first element indicates the type of command.<br/><br/>
 
 ```javascript
 var path = new Path([['M', [0.0, 0.0, 0.0]], 
@@ -107,8 +107,8 @@ Doc.add(pipe);
 
 ### Move to
 
-La commande move to sert à renseigner le point de départ d'un chemin. La première commande du chemin doit toujours être un "move to".<br/>
-La commande move to prend un seul paramètre : le point de départ du chemin.<br/>
+The <i>move to</i> command is used to specify the starting point of a path. The first command in the path must always be a <i>move to</i>.<br/>
+The <i>move to</i> command takes a single parameter: the starting point of the path.<br/>
 
 ```javascript
 var path = new Path([]);
@@ -120,7 +120,7 @@ var path = new Path([['M', [-0.5, -0.75, 0.0]]]);
 
 ### Line to
 
-La commande line to sert à tracer une ligne droite entre le point d'arrivée de la commande précédente et le point d'arrivée renseigné avec cette commande. Elle prend un seul paramètre : le point d'arrivée.<br/>
+The <i>line to</i> command is used to draw a straight line between the end point of the previous command and the end point specified with this command. It takes a single parameter: the arrival point.<br/>
 
 ```javascript
 var path = new Path([]);
@@ -150,7 +150,7 @@ Doc.add(pipe);
 
 ### Quadratic Bézier curve
 
-La commande courbe de Bézier quadratique prend 2 paramètres : le point de contrôle qui agit sur la courbure et le point d'arrivée. Le point de départ est le point d'arrivée de la commande précédente.<br/>
+The quadratic Bézier curve command takes two parameters: the control point that affects the curvature and the end point. The starting point is the end point of the previous command.<br/>
 
 ```javascript
 var path = new Path([]);
@@ -180,7 +180,7 @@ Doc.add(pipe);
 
 ### Cubic Bézier curve
 
-La commande courbe de Bézier cubique prend 3 paramètres : les 2 points de contrôle qui agissent sur la courbure et le point d'arrivée. Le point de départ est le point d'arrivée de la commande précédente.<br/>
+The cubic Bézier curve command takes three parameters: the two control points that affect the curvature and the end point. The starting point is the end point of the previous command.<br/>
 
 ```javascript
 var path = new Path([]);
@@ -210,11 +210,11 @@ Doc.add(pipe);
 
 ### Arc
 
-L'arc est une portion d'ellipse. C'est le type de commande le plus complexe.<br/>
-Il prend 5 paramètres : le premier est un tableau 2D qui renseigne le rayon en x et le rayon en y de l'ellipse, le second est un angle entrée en degrés qui renseigne le décale des axes de l'ellipse par rapport aux axes x et y, le troisième vaut 0 ou 1 et renseigne si on dessine la portion dont l'angle est inférieur à 180° (0) ou la portion dont l'angle est supérieur à 180°, le quatrième vaut 0 ou 1 et renseigne si on trace l'arc dans le sens anti-horaire (0) ou dans le sens horaire (1), et enfin, le cinquième paramètre est un point 2D ou 3D qui renseigne le point d'arrivé de l'arc.<br/>
+The arc is a portion of an ellipse. It is the most complex type of command.<br/>
+It takes five parameters: the first is a 2D array that specifies the x-radius and y-radius of the ellipse; the second is an angle entered in degrees that specifies the offset of the ellipse's axes relative to the x and y axes; the third is 0 or 1 and specifies whether to draw the portion whose angle is less than 180° (0) or the portion whose angle is greater than 180°, the fourth is 0 or 1 and specifies whether to draw the arc counterclockwise (0) or clockwise (1), and finally, the fifth parameter is a 2D or 3D point that specifies the end point of the arc.<br/>
 
 <br/>
-Exemple sans décalage des axes de l'ellipse, portion d'ellipse dont l'angle est inférieur à 180° et sens anti-horaire.<br/><br/>
+Example without offset of the ellipse axes, portion of an ellipse with an angle less than 180° and counterclockwise direction.<br/><br/>
 
 ```javascript
 var path = new Path([]);
@@ -243,7 +243,7 @@ Doc.add(pipe);
 </div>
 
 <br/>
-Exemple avec décalage des axes de l'ellipse. Le paramètre 2 applique une rotation autour de l'axe z.<br/><br/>
+Example with offset ellipse axes. Parameter 2 applies a rotation around the z-axis.<br/><br/>
 
 ```javascript
 var path = new Path([]);
@@ -272,12 +272,12 @@ Doc.add(pipe);
 </div>
 
 <!--<br/>
-Le paramètre 2 peut aussi être un tableau à 2 nombres : le premier renseigne la rotation de l'ellipse autour de l'axe z, le second renseigne la rotation autour de l'axe constitué par le point de départ et le point d'arrivée.<br/><br/>
+Parameter 2 can also be a table with two numbers: the first indicates the rotation of the ellipse around the z-axis, and the second indicates the rotation around the axis formed by the starting point and the ending point.<br/><br/>
 
 [Exemple]-->
 
 <br/>
-Exemple de portion dont l'angle est supérieur à 180°.<br/><br/>
+Example of a portion with an angle greater than 180°.<br/><br/>
 
 ```javascript
 var path = new Path([]);
@@ -306,7 +306,7 @@ Doc.add(pipe);
 </div>
 
 <br/>
-Exemple de portion dessinée dans le sens horaire<br/><br/>
+Example of a portion drawn clockwise.<br/><br/>
 
 ```javascript
 var path = new Path([]);
@@ -336,7 +336,7 @@ Doc.add(pipe);
 
 ### Close
 
-Si le dernier point d'arrivé du chemin ne coïncide pas avec le point de départ entré avec la commande move to, vous pouvez le fermer avec la commande close qui tracera automatiquement une ligne droite entre les deux.<br/>
+If the last point on the path does not coincide with the starting point entered with the move to command, you can close it with the close command, which will automatically draw a straight line between the two.<br/>
 
 ```javascript
 var path = new Path([]);
@@ -368,7 +368,7 @@ Doc.add(pipe);
 
 ### Symetry
 
-La méthode symetry prend un seul paramètre : le plan par rapport auquel on crée la version symétrique de l'objet path.
+The <i>symetry</i> method takes a single parameter: the plane relative to which the symmetrical version of the path object is created.
 
 ```javascript
 var path = new Path();
@@ -393,7 +393,7 @@ Doc.add(pipe2);
 
 ### Reverse
 
-Les paths ont un sens de tracé. Parfois le sens de tracé d'un objet path ne convient pas. Pour ne pas devoir le réécrire en sens inverse, l'objet path propose la méthode reverse.<br/>
+Paths have a direction of travel. Sometimes the direction of travel of a path object is not appropriate. To avoid having to rewrite it in reverse, the path object offers the reverse method.<br/>
 
 ```javascript
 var path = new Path();
@@ -416,7 +416,7 @@ Doc.add(pipe);
 
 ### Repeat
 
-La méthode repeat permet de créer un motif répétitif. Le seul paramètre renseigne le nombre de fois que le motif est répété.
+The repeat method allows you to create a repeating pattern. The only parameter specifies the number of times the pattern is repeated.
 
 ```javascript
 var path = new Path();
@@ -439,8 +439,8 @@ Doc.add(pipe);
 
 ### Concatenation
 
-Vous pouvez concaténer plusieurs objets Path en passant une liste de path en paramètre à la création d'un nouvel objet Path.<br/>
-Si le point d'arrivée du path précédent ne coïncide par avec le point de départ du path suivant, une ligne droite est créée entre les 2.
+You can concatenate multiple <i>Path</i> objects by passing a list of paths as a parameter when creating a new <i>Path</i> object.<br/>
+If the end point of the previous path does not coincide with the starting point of the next path, a straight line is created between the two.
 
 ```javascript
 var part1 = new Path([]);
