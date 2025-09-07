@@ -387,6 +387,10 @@ var pipe2 = new PipeFromCurve(symetricPath, profile);
 Doc.add(pipe2);
 ```
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-15.png?raw=true"></br>
+</div>
+
 ### Reverse
 
 Les paths ont un sens de tracé. Parfois le sens de tracé d'un objet path ne convient pas. Pour ne pas devoir le réécrire en sens inverse, l'objet path propose la méthode reverse.<br/>
@@ -406,6 +410,10 @@ var pipe = new PipeFromCurve(reversePath, profile);
 Doc.add(pipe);
 ```
 
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-16.png?raw=true"></br>
+</div>
+
 ### Repeat
 
 La méthode repeat permet de créer un motif répétitif. Le seul paramètre renseigne le nombre de fois que le motif est répété.
@@ -424,6 +432,10 @@ var profile = new Circle(0.1);
 var pipe = new PipeFromCurve(repeatPath, profile);
 Doc.add(pipe);
 ```
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-17.png?raw=true"></br>
+</div>
 
 ### Concatenation
 
@@ -450,3 +462,7 @@ var profile = new Circle(0.01);
 var pipe = new PipeFromCurve(path, profile);
 Doc.add(pipe);
 ```
+
+<div align="center">
+<img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-18.png?raw=true"></br>
+</div>
