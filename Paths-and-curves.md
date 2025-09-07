@@ -365,3 +365,11 @@ Doc.add(pipe);
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/CodingWithPeguy3D/Path/path-curve-14.png?raw=true"></br>
 </div>
+
+### Symetry
+
+### Reverse
+
+### Concat
+
+### Repeat
