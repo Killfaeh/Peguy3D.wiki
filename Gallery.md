@@ -7,7 +7,7 @@ Here are some examples of projects completed with Péguy 3D.<br/>
 ## Néo-Chnef 2
 
 Concept art created for [Digital Painting School challenge number 17](https://digitalpainting.school/challenges/17-stardiscovery).<br/>
-The project that generated the buildings in this illustration is available among the [demos].(https://github.com/Killfaeh/Peguy3D/tree/main/demos/buildingsGenerator).
+The project that generated the buildings in this illustration is available among the [demos](https://github.com/Killfaeh/Peguy3D/tree/main/demos/buildingsGenerator).
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/Gallery/sci-fi-city.jpg?raw=true"></br>
@@ -32,7 +32,7 @@ The project that generated the buildings in this illustration is available among
 ## Manor of the dark baron of the swamps
 
 Concept art created for [Digital Painting School challenge number 19](https://digitalpainting.school/challenges/19-dark-vs-light).<br/>
-This participation was mentioned in the [special mentions].(https://youtu.be/i0h2MyIUug4?t=854).<br/>
+This participation was mentioned in the [special mentions](https://youtu.be/i0h2MyIUug4?t=854).<br/>
 
 <div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/Gallery/haunted-castle.jpg?raw=true"></br>
