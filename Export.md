@@ -1,6 +1,6 @@
-<div align="center">
+<!--<div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/icone-travaux.png?raw=true"></br>
-</div>
+</div>-->
 
 Once your project is complete and generated, you can export it so that you can reuse it in other 3D software such as Blender.<br/>
 The <i>Export</i> submenu is available in the <i>File</i> menu.<br/>
