@@ -1,6 +1,6 @@
-<div align="center">
+<!--<div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/icone-travaux.png?raw=true"></br>
-</div>
+</div>-->
 
 You can create materials and apply them to your objects. They are simple but allow you to rough out your work if you want to create more advanced shders in another 3D software program after exporting. All you have to do is modify them without wasting time assigning them.<br/><br/>
 
