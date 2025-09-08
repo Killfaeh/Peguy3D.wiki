@@ -1,6 +1,6 @@
-<div align="center">
+<!--<div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/icone-travaux.png?raw=true"></br>
-</div>
+</div>-->
 
 Transformations allow you to move, rotate, or even resize objects or groups of objects.<br/>
 There are three types of transformations: translation, rotation, and scaling.<br/>
