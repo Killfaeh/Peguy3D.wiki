@@ -1,6 +1,6 @@
-<div align="center">
+<!--<div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/icone-travaux.png?raw=true"></br>
-</div>
+</div>-->
 
 Several operations can be applied to the entire scene.<br/>
 
