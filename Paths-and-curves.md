@@ -1,6 +1,6 @@
-<div align="center">
+<!--<div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/icone-travaux.png?raw=true"></br>
-</div>
+</div>-->
 
 Paths and other curve-type elements are not displayable elements but serve as guides for drawing other shapes (such as extrusions, revolutions, or pipes, etc.).
 
