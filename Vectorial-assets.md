@@ -1,6 +1,6 @@
-<div align="center">
+<!--<div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/icone-travaux.png?raw=true">
-</div>
+</div>-->
 
 Some curves are too difficult to draw by entering numbers manually, and it may be easier to draw them by hand in your favorite vector drawing software. Péguy 3D offers a library of vector assets that you can customize with your own SVG files, which you can reuse in all your projects.<br/>
 
