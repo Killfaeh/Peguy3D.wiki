@@ -1,6 +1,6 @@
-<div align="center">
+<!--<div align="center">
 <img src="https://github.com/Killfaeh/Peguy3D/blob/main/Wiki/icone-travaux.png?raw=true"></br>
-</div>
+</div>-->
 
 As you use Péguy 3D, you will create custom features that you will want to reuse in multiple projects.<br/>
 Copying and pasting your functions from one project to another is not practical. That's why Péguy 3D offers a plugin system that allows you to store them in one place and reuse them as many times as you want with ease.<br/>
